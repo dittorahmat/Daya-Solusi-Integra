@@ -67,7 +67,7 @@ Jika salah satu kriteria di atas tidak terpenuhi, penguji wajib menggunakan rent
 
 ## Metodologi Pengambilan Sampel: Random, Stratifikasi, dan Systematic Sampling
 
-Selain kuantitas sampel, teknik pemilihan populasi memegang peran krusial:
+Selain kuantitas sampel, teknik pemilihan populasi memegang peran penting:
 
 ### 1. Simple Random Sampling
 Setiap transaksi dalam daftar populasi memiliki peluang sama untuk terpilih. Pendekatan ini ideal untuk kontrol kas kecil atau verifikasi faktur rutin.

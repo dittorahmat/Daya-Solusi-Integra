@@ -38,7 +38,7 @@ featured: false
 2. **Kepatuhan Terhadap Regulasi**: Pencegahan manipulasi pos keuangan, perlindungan aset perusahaan, serta keterbukaan informasi publik.
 3. **Penyusunan Laporan untuk Kepentingan Eksternal**: Memastikan laporan keuangan tahunan bebas dari salah saji material, baik yang disebabkan oleh kekeliruan (*error*) maupun kecurangan (*fraud*).
 
-Bagi ekosistem Badan Usaha Milik Negara (BUMN), ICOFR bukan sekadar fungsi kepatuhan administratif, melainkan pilar utama transparansi dalam menjaga aset negara dan meningkatkan nilai pemegang saham.
+Bagi ekosistem Badan Usaha Milik Negara (BUMN), ICOFR berfungsi sebagai pilar utama transparansi untuk menjaga aset negara dan meningkatkan nilai pemegang saham.
 
 ---
 
@@ -46,7 +46,7 @@ Bagi ekosistem Badan Usaha Milik Negara (BUMN), ICOFR bukan sekadar fungsi kepat
 
 Pada November 2024, Kementerian BUMN resmi mengundangkan **Regulasi Nomor SK-5/DKU.MBU/11/2024** tentang Pedoman Penerapan Pengendalian Internal atas Pelaporan Keuangan di Lingkungan BUMN.
 
-Beberapa poin penegasan krusial dalam regulasi ini antara lain:
+Beberapa poin penegasan utama dalam regulasi ini antara lain:
 - **Wajib Diterapkan Seluruh Entitas**: Berlaku bagi seluruh BUMN induk, anak perusahaan strategis, serta perusahaan afiliasi yang dikonsolidasikan.
 - **Standarisasi Notasi Proses Bisnis (Lampiran 3)**: Penggambaran seluruh alur operasional keuangan wajib menggunakan diagram alur proses bisnis (*Business Process Mapping* / BPM) dengan simbol baku yang seragam, sebagaimana diulas lengkap pada [Bedah Juknis SK-5/DKU.MBU/11/2024](/blog/bedah-juknis-sk5-dku-mbu-11-2024-icofr-bumn).
 - **Pengujian Efektivitas Operasi (Tabel 22)**: Standarisasi formula batas sampel pengujian (*Test of Operating Effectiveness* / TOE) agar seragam di seluruh klaster BUMN, yang dapat disimulasikan menggunakan [Kalkulator Sampel TOE SK-5](/kalkulator-sampel-toe).

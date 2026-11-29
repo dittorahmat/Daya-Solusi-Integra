@@ -154,6 +154,23 @@ function runLintTaste() {
       });
     }
 
+    // Audit berkas blog markdown terhadap pola AI-ism (humanizer guardrail)
+    const blogDir = path.join(process.cwd(), 'src', 'content', 'blog');
+    const blogFiles = fs.existsSync(blogDir) ? getAllFiles(blogDir, ['.md']) : [];
+    const BANNED_BLOG_AI_PATTERN = /\b(bukan sekadar|krusial|komprehensif|sinergi)\b/i;
+    for (const filePath of blogFiles) {
+      const relativePath = path.relative(process.cwd(), filePath);
+      const lines = fs.readFileSync(filePath, 'utf-8').split('\n');
+      lines.forEach((line, index) => {
+        if (BANNED_BLOG_AI_PATTERN.test(line) && !line.includes('// taste-ignore')) {
+          console.error(
+            `❌ [Blog AI-ism (Humanizer)] di ${relativePath}:${index + 1}\n   ${line.trim()}`
+          );
+          violationCount++;
+        }
+      });
+    }
+
     // Audit CSS rules (melarang penggunaan hardcoded hex di luar deklarasi @theme)
     if (fs.existsSync(INDEX_CSS)) {
       const cssContent = fs.readFileSync(INDEX_CSS, 'utf-8');

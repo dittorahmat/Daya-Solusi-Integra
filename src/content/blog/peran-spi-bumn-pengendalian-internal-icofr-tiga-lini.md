@@ -2,7 +2,7 @@
 id: "peran-spi-bumn-pengendalian-internal-icofr-tiga-lini"
 title: "Peran Strategis Satuan Pengawasan Intern (SPI) BUMN dalam Siklus ICOFR dan Model Tiga Lini"
 slug: "peran-spi-bumn-pengendalian-internal-icofr-tiga-lini"
-excerpt: "Pahami peran krusial Satuan Pengawasan Intern (SPI) BUMN sebagai Lini 3 dalam siklus kepatuhan ICOFR SK-5: independensi audit internal, pengujian independen sebelum asersi direksi, reviu kewajaran HPS pengadaan, dan pemantauan Corrective Action Plan."
+excerpt: "Pahami peran utama Satuan Pengawasan Intern (SPI) BUMN sebagai Lini 3 dalam siklus kepatuhan ICOFR SK-5: independensi audit internal, pengujian independen sebelum asersi direksi, reviu kewajaran HPS pengadaan, dan pemantauan Corrective Action Plan."
 category: "Tata Kelola & Kepatuhan"
 author: "Humbul Kristiawan"
 authorRole: "Principal Partner & Senior GRC Advisor"
@@ -28,7 +28,7 @@ featured: false
 
 ## Posisi Mandiri SPI dalam Kerangka Regulasi PER-2/MBU/03/2023 dan SK-5
 
-Dalam tata kelola BUMN modern, [Satuan Pengawasan Intern (SPI)](/glosarium/spi) memegang peranan krusial sebagai pilar pertahanan terakhir (*third line of defense*) perusahaan. Berdasarkan **Peraturan Menteri BUMN Nomor PER-2/MBU/03/2023** dan **Pedoman Teknis SK-5/DKU.MBU/11/2024**, SPI berkedudukan langsung di bawah Direktur Utama dan bertanggung jawab secara fungsional kepada Dewan Komisaris melalui Komite Audit.
+Dalam tata kelola BUMN modern, [Satuan Pengawasan Intern (SPI)](/glosarium/spi) memegang peranan penting sebagai pilar pertahanan terakhir (*third line of defense*) perusahaan. Berdasarkan **Peraturan Menteri BUMN Nomor PER-2/MBU/03/2023** dan **Pedoman Teknis SK-5/DKU.MBU/11/2024**, SPI berkedudukan langsung di bawah Direktur Utama dan bertanggung jawab secara fungsional kepada Dewan Komisaris melalui Komite Audit.
 
 Tantangan utama yang dihadapi SPI saat ini adalah memastikan keandalan pengendalian internal atas pelaporan keuangan ([ICOFR](/glosarium/icofr)) di seluruh unit operasional dan anak perusahaan, sebelum laporan tahunan diaudit oleh Badan Pemeriksa Keuangan (BPK) atau Kantor Akuntan Publik (KAP).
 

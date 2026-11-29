@@ -19,14 +19,14 @@ featured: false
 > 3. **Prasyarat Lolos ke TOE**: Pengujian efektivitas operasi tahunan ([TOE](/glosarium/toe)) hanya boleh dilaksanakan jika pengujian rancangan ([TOD](/glosarium/tod)) melalui walkthrough telah dinyatakan efektif tanpa defisiensi rancang.
 
 ## Daftar Isi
-- [Mengapa Walkthrough Bukan Sekadar Membaca SOP](#mengapa-walkthrough-bukan-sekadar-membaca-sop)
-- [Perbedaan Krusial: Walkthrough (Test of One) vs Pengujian Efektivitas Operasi (TOE)](#perbedaan-krusial-walkthrough-test-of-one-vs-pengujian-efektivitas-operasi-toe)
+- [Mengapa Walkthrough Berbeda dari Sekadar Membaca SOP](#mengapa-walkthrough-berbeda-dari-sekadar-membaca-sop)
+- [Perbedaan Walkthrough (Test of One) vs Pengujian Efektivitas Operasi (TOE)](#perbedaan-walkthrough-test-of-one-vs-pengujian-efektivitas-operasi-toe)
 - [Tujuh Langkah Standar Prosedur Walkthrough Lini 2](#tujuh-langkah-standar-prosedur-walkthrough-lini-2)
 - [Tabel Elemen Bukti Wajib Kertas Kerja Walkthrough Berstandar SPKN](#tabel-elemen-bukti-wajib-kertas-kerja-walkthrough-berstandar-spkn)
 - [Kesalahan Umum Pelaksanaan Walkthrough di BUMN](#kesalahan-umum-pelaksanaan-walkthrough-di-bumn)
 - [Digitalisasi Kertas Kerja Walkthrough pada Platform GRC Integra](#digitalisasi-kertas-kerja-walkthrough-pada-platform-grc-integra)
 
-## Mengapa Walkthrough Bukan Sekadar Membaca SOP
+## Mengapa Walkthrough Berbeda dari Sekadar Membaca SOP
 
 Dalam praktik audit konvensional di BUMN, tim evaluasi kerap terjebak pada asumsi bahwa jika sebuah Standard Operating Procedure (SOP) telah ditandatangani oleh Direksi, maka pengendalian internal otomatis berjalan efektif. Asumsi ini adalah penyebab utama runtuhnya akuntabilitas saat diperiksa oleh BPK RI atau Kantor Akuntan Publik (KAP).
 
@@ -34,7 +34,7 @@ Dalam praktik audit konvensional di BUMN, tim evaluasi kerap terjebak pada asums
 
 Regulasi **SK-5/DKU.MBU/11/2024 Bab IV** menegaskan bahwa pengujian efektivitas rancangan (*Test of Design* / [TOD](/glosarium/tod)) wajib dilakukan melalui penelusuran satu transaksi tunggal (*Test of One*) dari titik awal pemicu transaksi hingga pencatatannya di laporan keuangan konsolidasi.
 
-## Perbedaan Krusial: Walkthrough (Test of One) vs Pengujian Efektivitas Operasi (TOE)
+## Perbedaan Walkthrough (Test of One) vs Pengujian Efektivitas Operasi (TOE)
 
 Banyak praktisi Lini 1 yang mencampuradukkan antara walkthrough dan pengujian efektivitas operasi. Pemahaman yang jernih sangat menentukan efisiensi kerja tim:
 
@@ -80,7 +80,7 @@ Contoh implementasi penelusuran transaksi pengadaan dapat dipelajari pada [Conto
 Berdasarkan pengalaman asistensi audit Daya Solusi Integra di berbagai BUMN holding, berikut adalah jebakan yang sering memicu temuan:
 - **Melakukan Walkthrough di Ruang Rapat**: Tim penguji hanya mendengarkan presentasi lisan Lini 1 tanpa memeriksa sistem live (*no evidence inspection*).
 - **Ketiadaan Lampiran Bukti Autentik**: Kertas kerja hanya mencatat "Telah diperiksa dan sesuai", yang langsung ditolak oleh BPK karena tidak memiliki *supporting evidence*.
-- **Waktu yang Terlalu Singkat**: Menekan jadwal walkthrough menjadi 1-2 jam per siklus bisnis. Walkthrough komprehensif satu siklus (seperti Purchase-to-Pay) membutuhkan minimal setengah hingga satu hari kerja.
+- **Waktu yang Terlalu Singkat**: Menekan jadwal walkthrough menjadi 1-2 jam per siklus bisnis. Walkthrough menyeluruh untuk satu siklus (seperti Purchase-to-Pay) membutuhkan minimal setengah hingga satu hari kerja.
 
 ## Digitalisasi Kertas Kerja Walkthrough pada Platform GRC Integra
 

@@ -35,7 +35,7 @@ Dalam evaluasi kepatuhan pengendalian internal atas pelaporan keuangan (*Interna
 
 Menurut konsep tata kelola COSO dan petunjuk teknis **Regulasi Kementerian BUMN Nomor SK-5/DKU.MBU/11/2024**, **compensating control** (kontrol kompensasi) adalah pengendalian pengganti yang berfungsi memperkecil risiko salah saji material hingga ke tingkat yang dapat diterima (*acceptable low level*), ketika kontrol pencegahan langsung tidak dapat diterapkan atau ditemukan cacat desain (*design gap*).
 
-Secara fundamental, kontrol kompensasi bukan pembenaran atas kelemahan sistem, melainkan instrumen pengendalian penyeimbang (*detective control*) yang diuji secara ketat agar suatu temuan defisiensi tidak meningkat statusnya menjadi *Significant Deficiency* atau *Material Weakness*. Pelajari definisi terminologinya secara terstruktur di halaman [Glosarium Compensating Control](/glosarium/compensating-control).
+Kontrol kompensasi berfungsi sebagai instrumen pengendalian penyeimbang (*detective control*) yang diuji secara ketat agar suatu temuan defisiensi tidak meningkat statusnya menjadi *Significant Deficiency* atau *Material Weakness*. Pelajari definisi terminologinya secara terstruktur di halaman [Glosarium Compensating Control](/glosarium/compensating-control).
 
 ---
 
@@ -89,7 +89,7 @@ Agar kontrol kompensasi memiliki kekuatan hukum saat diuji oleh auditor, korpora
 ## FAQ Seputar Compensating Control BUMN
 
 ### Apakah compensating control menghilangkan status temuan defisiensi?
-Tidak. Kontrol kompensasi tidak menghapus defisiensi primer, melainkan memitigasi dampaknya agar tidak berkembang menjadi *Material Weakness*. Status temuan tetap dicatat dalam *Management Letter* dengan rekomendasi perbaikan jangka panjang.
+Tidak. Kontrol kompensasi hanya memitigasi dampak defisiensi primer agar tidak berkembang menjadi *Material Weakness*, tanpa menghapus temuan aslinya. Status temuan tetap dicatat dalam *Management Letter* dengan rekomendasi perbaikan jangka panjang.
 
 ### Siapa yang berhak menyetujui penerapan kontrol kompensasi di BUMN?
 Rancangan kontrol kompensasi wajib dievaluasi oleh Tim Manajemen Risiko (Lini 2) dan disetujui secara formal oleh Kepala Satuan Pengawasan Intern (SPI) serta Direktur Keuangan sebelum diberlakukan dalam kertas kerja tahun buku berjalan.

@@ -74,7 +74,7 @@ Pada unit kerja regional atau anak perusahaan BUMN dengan struktur personel terb
 2. **Automated Audit Logs**: Penguncian log transaksi sistem yang dikirimkan secara otomatis ke tim Satuan Pengawasan Intern ([SPI BUMN](/glosarium/spi)) tanpa dapat diubah oleh pelaksana.
 3. **Threshold Dual Authorization**: Penetapan aturan limit nilai transaksi di mana setiap nilai di atas ambang tertentu wajib meminta persetujuan fisik kedua dari direksi.
 
-Penting dicatat: Kontrol kompensasi harus dibuktikan operasionalnya melalui pengujian sampel berkala ([TOE](/glosarium/toe)), bukan sekadar kebijakan di atas kertas.
+Penting dicatat: Kontrol kompensasi harus dibuktikan operasionalnya melalui pengujian sampel berkala ([TOE](/glosarium/toe)), tidak cukup hanya sebagai kebijakan di atas kertas.
 
 ## Otomasi Pengawasan SoD Menggunakan Platform GRC Integra
 

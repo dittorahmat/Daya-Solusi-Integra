@@ -86,7 +86,7 @@ Diterapkan saat BUMN melakukan implementasi modul baru atau migrasi sistem ERP b
 Pengujian ITAC difokuskan pada logika program terkonfigurasi. Tiga tipologi utama pengujian ITAC meliputi:
 
 1. **Kontrol Validasi Input (Input Validation Controls)**: Memastikan kelengkapan dan keakuratan data saat pertama kali dimasukkan. Contoh: field tanggal transaksi tidak boleh diisi tanggal masa depan, nomor faktur pajak wajib sesuai format numerik DJP, dan pembatasan batas kredit pelanggan.
-2. **Kontrol Pemrosesan dan Matching Otomatis (Processing Controls)**: Sistem secara otomatis mencocokkan data dari berbagai dokumen sebelum memproses jurnal. Contoh paling krusial pada siklus pengadaan adalah *Three-Way Matching* (mencocokkan kuantitas dan harga antara Purchase Order, Goods Receipt, dan Vendor Invoice dalam batas toleransi 0 persen).
+2. **Kontrol Pemrosesan dan Matching Otomatis (Processing Controls)**: Sistem secara otomatis mencocokkan data dari berbagai dokumen sebelum memproses jurnal. Contoh paling utama pada siklus pengadaan adalah *Three-Way Matching* (mencocokkan kuantitas dan harga antara Purchase Order, Goods Receipt, dan Vendor Invoice dalam batas toleransi 0 persen).
 3. **Pemeriksaan Duplikasi dan Urutan (Sequence and Duplicate Checks)**: Sistem menolak input nomor invoice vendor yang sama untuk mencegah pembayaran ganda (*double payment*).
 
 ## Tabel Matriks Komparasi dan Checklist Pengujian ITGC vs ITAC

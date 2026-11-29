@@ -93,7 +93,7 @@ Tahap puncak dari siklus kepatuhan adalah penandatanganan asersi Direksi sesuai 
 
 Fitur ini menghemat ratusan jam kerja koordinasi audit:
 - **Read-Only Auditor Workspace**: Akses khusus bagi Kantor Akuntan Publik (KAP Tier-1), BPK, dan BPKP untuk meninjau metodologi, bukti kerja, dan kertas kerja RCM secara mandiri.
-- **Export Komprehensif**: Kemampuan mengekspor berkas pengujian ke dalam format PDF standar audit negara dan matriks pelaporan lengkap.
+- **Export Lengkap**: Kemampuan mengekspor berkas pengujian ke dalam format PDF standar audit negara dan matriks pelaporan lengkap.
 
 ---
 
@@ -111,8 +111,8 @@ Fitur ini menghemat ratusan jam kerja koordinasi audit:
 
 ## FAQ Seputar Fitur Aplikasi ICOFR BUMN
 
-### Apa fitur aplikasi ICOFR yang paling krusial untuk BUMN?
-Fitur paling krusial adalah kalkulator sampel otomatis Tabel 22 dan pemetaan proses bisnis notasi resmi Lampiran 3 SK-5. Kedua modul ini memastikan jumlah sampel pengujian TOE dapat dipertanggungjawabkan secara hukum di hadapan BPK dan KAP.
+### Apa fitur aplikasi ICOFR yang paling penting untuk BUMN?
+Fitur paling penting adalah kalkulator sampel otomatis Tabel 22 dan pemetaan proses bisnis notasi resmi Lampiran 3 SK-5. Kedua modul ini memastikan jumlah sampel pengujian TOE dapat dipertanggungjawabkan secara hukum di hadapan BPK dan KAP.
 
 ### Mengapa aplikasi ICOFR berbasis spreadsheet rawan ditolak auditor?
 Spreadsheet tidak memiliki immutable audit trail dan pemisahan tugas (*Segregation of Duties*) antara Lini 1 (pemilik kontrol) dan Lini 2 (penguji). Tanpa jejak audit sistem yang terkunci, kertas kerja audit rentan diragukan integritasnya.
@@ -124,6 +124,6 @@ Ya, [GRC Integra](/platform/grc-integra) dirancang khusus sebagai solusi siklus 
 
 ## Kesimpulan: Implementasikan Aplikasi ICOFR Berstandar Resmi
 
-Memilih aplikasi ICOFR bukan sekadar mendigitalkan kertas kerja, melainkan membangun benteng pertahanan tata kelola korporasi yang kokoh. Platform **GRC Integra** dari Daya Solusi Integra dirancang khusus untuk memenuhi seluruh 7 fitur kunci di atas, mendampingi BUMN mengamankan asersi manajemen dengan reputasi tanpa cela.
+Memilih aplikasi ICOFR berarti membangun sistem tata kelola korporasi yang terukur. Platform **GRC Integra** dari Daya Solusi Integra dirancang khusus untuk memenuhi seluruh 7 fitur kunci di atas, mendampingi BUMN mengamankan asersi manajemen dengan reputasi tanpa cela.
 
 Ingin melihat langsung bagaimana modul BPM, kalkulator sampel Tabel 22, dan alur asersi bekerja? [Jadwalkan Live Demo GRC Integra](/platform/grc-integra) bersama tim konsultan kami atau hubungi kami di [Layanan Konsultansi ICOFR BUMN](/layanan/icofr-bumn) untuk pendampingan implementasi dan evaluasi kesiapan kepatuhan organisasi Anda.

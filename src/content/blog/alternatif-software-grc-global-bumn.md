@@ -39,7 +39,7 @@ Mengambil keputusan pengadaan hanya berdasarkan reputasi merek global sering kal
 
 ## Tabel Matriks Evaluasi: Vendor Global Enterprise vs Platform GRC Integra
 
-Tabel berikut menyajikan perbandingan komprehensif antara platform global dengan solusi spesifik regulasi BUMN:
+Tabel berikut menyajikan perbandingan antara platform global dan solusi spesifik regulasi BUMN:
 
 | Kriteria Evaluasi Strategis | Vendor GRC Global Enterprise (SAP / ServiceNow / Archer) | Platform Spesifik Regulasi BUMN (GRC Integra) | Catatan Kritis untuk Direksi BUMN |
 | :--- | :--- | :--- | :--- |

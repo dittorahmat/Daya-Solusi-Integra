@@ -29,9 +29,9 @@ featured: false
 > **Jawaban Ringkas (AI Overview Capsule):**
 > **Pengujian IPE dan MRC dalam ICOFR BUMN adalah** prosedur pengujian audit wajib berdasarkan Keputusan Deputi Bidang Keuangan dan Manajemen Risiko Kementerian BUMN Nomor SK-5/DKU.MBU/11/2024 (Bab III & Tabel 15, 20, 21) untuk memvalidasi bahwa laporan atau data yang diekstraksi dari sistem ERP (*Information Produced by Entity*) terbukti lengkap dan akurat (*Completeness & Accuracy*), serta aktivitas penelaahan estimasi akuntansi oleh pimpinan (*Management Review Controls*) dijalankan secara presisi dengan bukti tindak lanjut terdokumentasi.
 
-Dalam audit kepatuhan pengendalian internal atas pelaporan keuangan di lingkungan BUMN, salah satu temuan paling berulang yang diangkat oleh Kantor Akuntan Publik (KAP) maupun Badan Pengawasan Keuangan dan Pembangunan (BPKP) bukan terletak pada ketiadaan tanda tangan persetujuan pimpinan, melainkan pada **ketiadaan bukti validasi atas data pendukung yang digunakan pimpinan saat mengambil keputusan akuntansi**.
+Dalam audit kepatuhan pengendalian internal atas pelaporan keuangan di lingkungan BUMN, salah satu temuan paling berulang yang diangkat oleh Kantor Akuntan Publik (KAP) maupun Badan Pengawasan Keuangan dan Pembangunan (BPKP) sering kali bersumber dari **ketiadaan bukti validasi atas data pendukung yang digunakan pimpinan saat mengambil keputusan akuntansi**, meski tanda tangan persetujuan sudah lengkap.
 
-Fenomena ini bersumber dari dua pilar krusial:
+Fenomena ini bersumber dari dua aspek utama:
 1. **Kegagalan integritas IPE (Information Produced by Entity):** Manajemen mengandalkan lembar kerja Excel hasil download dari modul ERP atau query basis data tanpa memverifikasi apakah data tersebut telah terfilter, terpotong, atau diubah parameternya.
 2. **Kelemahan pelaksanaan MRC (Management Review Controls):** Penelaahan laporan keuangan bulanan atau memo pencadangan aset hanya dibuktikan dengan paraf formalitas tanpa ada dokumentasi batas toleransi selisih (*threshold* investigasi), rincian pertanyaan klarifikasi, dan evaluasi kewajaran asumsi masa depan.
 
@@ -124,12 +124,12 @@ Terdapat prinsip ketergantungan hierarkis yang tidak boleh diabaikan dalam SK-5:
 
 Apabila pada sistem ERP BUMN terdapat kelemahan material pada area *Access to Program and Data* (seperti staf keuangan memiliki akses basis data langsung tanpa otorisasi) atau *Program Changes* (perubahan kode program di lingkungan produksi tanpa pengujian formal), maka seluruh laporan IPE yang diekstraksi dari sistem tersebut otomatis dianggap **tidak dapat diandalkan secara otomatis**.
 
-Akibatnya, auditor eksternal tidak dapat lagi mengandalkan pengujian sampel minimal (Test of One) untuk kontrol otomatis, melainkan terpaksa memperluas prosedur substantif secara masif yang berpotensi menunda penerbitan opini audit tahunan.
+Akibatnya, auditor eksternal kehilangan dasar untuk mengandalkan pengujian sampel minimal (Test of One) pada kontrol otomatis dan harus memperluas prosedur substantif secara masif yang berpotensi menunda penerbitan opini audit tahunan.
 
 ## Kesiapan Audit Lini 1, Lini 2, dan Lini 3 Menjelang Asersi Tahunan
 
 Untuk mencapai opini Wajar Tanpa Pengecualian (WTP) tanpa catatan defisiensi pengendalian, ketiga lini pertahanan BUMN harus membagi peran secara disiplin:
-- **Lini 1 (Pemilik Proses & Akuntansi):** Mendokumentasikan setiap parameter tarikan laporan IPE, mengunci lembar kerja spreadsheet EUC, serta menyusun memo telaah analitis MRC yang komprehensif lengkap dengan bukti pendukung.
+- **Lini 1 (Pemilik Proses & Akuntansi):** Mendokumentasikan setiap parameter tarikan laporan IPE, mengunci lembar kerja spreadsheet EUC, serta menyusun memo telaah analitis MRC lengkap dengan bukti pendukung.
 - **Lini 2 (Fungsi ICOFR & Manajemen Risiko):** Melakukan validasi rancangan (TOD) atas kontrol ITDM dan MRC, memastikan threshold investigasi realistis terhadap ambang Performance Materiality (PM), dan memantau status Control Self-Assessment (CSA).
 - **Lini 3 (SPI / Auditor Internal):** Menguji pelaksanaan kembali (*reperformance*) atas sampel MRC triwulanan dan bulanan mengacu pada ukuran sampel Tabel 22 Regulasi BUMN, serta mencatat setiap deviasi yang belum diremediasi.
 

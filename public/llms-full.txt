@@ -415,6 +415,11 @@ Dalam melakukan Test of Operating Effectiveness (TOE) untuk kontrol manual tanpa
 - Ringkasan: Apa itu RCM (Risk and Control Matrix) dalam audit BUMN? Analisis kritis risiko kepatuhan RCM manual berbasis spreadsheet Excel vs platform GRC terdedikasi sesuai SK-5/2024.
 - Tautan: https://dsintegra.co.id/blog/risiko-rcm-excel-vs-software-grc-bumn
 
+### Risk Maturity Index BUMN: Skala Penilaian, Dimensi & Keterkaitan SK-5 ICOFR
+- Kategori: Regulasi & Standar
+- Ringkasan: Panduan lengkap Risk Maturity Index (RMI) BUMN sesuai PER-2/MBU/03/2023 dan SK-5/DKU.MBU/11/2024: 5 level kematangan, 5 dimensi penilaian, serta langkah menaikkan skor kesiapan audit.
+- Tautan: https://dsintegra.co.id/blog/risk-maturity-index-bumn-sk5
+
 ### Scoping Akun Signifikan dan Konsolidasi ICOFR Holding-Anak BUMN: Materialitas dan Eliminasi
 - Kategori: Tata Kelola & GRC
 - Ringkasan: Metode scoping top-down ICOFR untuk holding BUMN: kapan anak perusahaan wajib ikut SK-5, materialitas kuantitatif dan kualitatif, eliminasi antar perusahaan, serta model operasi Lini 1/2/3 holding versus anak.

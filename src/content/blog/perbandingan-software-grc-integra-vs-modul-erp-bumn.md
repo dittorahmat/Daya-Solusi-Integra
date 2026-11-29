@@ -2,7 +2,7 @@
 id: "perbandingan-software-grc-integra-vs-modul-erp-bumn"
 title: "Perbandingan Software GRC: Platform Spesifik Regulasi BUMN SK-5 vs Modul GRC Tambahan ERP Global"
 slug: "perbandingan-software-grc-integra-vs-modul-erp-bumn"
-excerpt: "Panduan komprehensif bagi Komite Audit dan Divisi TI BUMN dalam mengevaluasi pemilihan perangkat lunak tata kelola: komparasi 5 dimensi antara platform GRC terdedikasi native SK-5 dengan modul tambahan ERP global."
+excerpt: "Panduan bagi Komite Audit dan Divisi TI BUMN dalam mengevaluasi pemilihan perangkat lunak tata kelola: komparasi 5 dimensi antara platform GRC terdedikasi native SK-5 dengan modul tambahan ERP global."
 category: "Solusi Digital"
 author: "Humbul Kristiawan"
 authorRole: "Principal Partner & Senior GRC Advisor"

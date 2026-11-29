@@ -46,7 +46,7 @@ KAK yang baik membalik logika itu: ia mengikat metodologi sebagai kewajiban kont
 
 Struktur minimal KAK TOR konsultan ICOFR terdiri dari tujuh bagian. Setiap bagian memiliki fungsi pengendalian tersendiri: menghilangkannya berarti membuka celah yang akan dipersoalkan SPI atau BPK di kemudian hari.
 
-**1. Latar belakang dan dasar hukum.** Cantumkan mandat penerapan pengendalian internal atas pelaporan keuangan pada BUMN, ketentuan SK-5/DKU.MBU/11/2024 sebagai petunjuk teknis, serta pedoman tata kelola PER-2/MBU/03/2023. Nyatakan secara eksplisit bahwa keluaran pekerjaan adalah kesiapan asersi manajemen yang ditandatangani Direktur Utama dan Direktur Keuangan: bukan sekadar laporan aktivitas konsultan.
+**1. Latar belakang dan dasar hukum.** Cantumkan mandat penerapan pengendalian internal atas pelaporan keuangan pada BUMN, ketentuan SK-5/DKU.MBU/11/2024 sebagai petunjuk teknis, serta pedoman tata kelola PER-2/MBU/03/2023. Nyatakan secara eksplisit bahwa keluaran pekerjaan adalah kesiapan asersi manajemen yang ditandatangani Direktur Utama dan Direktur Keuangan, di luar laporan aktivitas konsultan.
 
 **2. Maksud dan tujuan.** Bedakan tujuan kepatuhan (memenuhi SK-5), tujuan penjaminan (keyakinan memadai atas keandalan pelaporan keuangan), dan tujuan perbaikan (penurunan defisiensi pengendalian). Tujuan yang terukur memungkinkan panitia menilai keberhasilan kontrak, misalnya target penurunan significant deficiency pada tahun berjalan sebagaimana dibahas pada [panduan agregasi dan remediasi defisiensi](/blog/significant-deficiency-vs-material-weakness-icofr-remediasi).
 
@@ -130,7 +130,7 @@ Panitia sering mengeluh penawaran yang masuk tidak dapat dibandingkan apel-ke-ap
 
 Kesalahan pertama adalah ruang lingkup tanpa volume. KAK menyebut "pengujian TOE seluruh kontrol" tanpa melampirkan matriks scoping berisi jumlah entitas, jumlah key control, dan estimasi sampel per frekuensi. Setiap penyedia lalu menebak volumenya sendiri: yang optimistis menawar murah, yang realistis menawar mahal, dan panitia membandingkan dua angka untuk dua pekerjaan berbeda. Solusinya: lampirkan matriks asumsi volume sebagai bagian tak terpisahkan dari KAK, sinkron dengan [HPS berbasis komponen](/blog/panduan-hps-pengadaan-icofr-bumn) yang memakai asumsi yang sama.
 
-Kesalahan kedua adalah deliverable tanpa format. KAK meminta "laporan hasil pengujian" tanpa menetapkan format kertas kerja, kolom RCM, atau template deficiency sheet. Pemenang menyerahkan narasi bebas yang tidak dapat diuji SPI, lalu sengketa serah terima berlarut. Solusinya: tetapkan format keluaran di KAK: kolom RCM, lima elemen kertas kerja, dan template re-testing log: sehingga yang dinilai bukan ketebalan laporan melainkan keterujiannya.
+Kesalahan kedua adalah deliverable tanpa format. KAK meminta "laporan hasil pengujian" tanpa menetapkan format kertas kerja, kolom RCM, atau template deficiency sheet. Pemenang menyerahkan narasi bebas yang tidak dapat diuji SPI, lalu sengketa serah terima berlarut. Solusinya: tetapkan format keluaran di KAK: kolom RCM, lima elemen kertas kerja, dan template re-testing log: sehingga yang dinilai adalah keterujiannya, bukan ketebalan laporan.
 
 Kesalahan ketiga adalah mencampur jasa dan lisensi dalam satu angka tanpa rincian sub-pagu. Akibatnya panitia tidak dapat menilai apakah penawaran murah berasal dari efisiensi jasa atau dari lisensi yang dipangkas fiturnya (tanpa modul Tabel 22, tanpa audit trail). Solusinya: wajibkan rincian sub-pagu jasa dan sub-pagu platform di dalam penawaran biaya, walau paketnya bundel.
 
@@ -148,6 +148,6 @@ Kerangka dua halaman ini sengaja ringkas: TOR yang tebal tetapi generik kalah be
 
 ## Dari KAK yang presisi ke tender yang kompetitif
 
-KAK yang presisi menghasilkan tiga efek berantai: penyedia kompeten berani menawar karena bebannya terukur, evaluasi teknis memiliki dasar menolak metodologi lemah, dan HPS sinkron karena pagu dihitung dari komponen yang sama dengan ruang lingkup. Pada titik itu tender bukan lagi lotre harga, melainkan seleksi metodologi.
+KAK yang presisi menghasilkan tiga efek berantai: penyedia kompeten berani menawar karena bebannya terukur, evaluasi teknis memiliki dasar menolak metodologi lemah, dan HPS sinkron karena pagu dihitung dari komponen yang sama dengan ruang lingkup. Pada titik itu tender berubah menjadi seleksi metodologi yang adil.
 
 Bagi panitia yang membutuhkan titik awal dokumen, telaah [halaman panduan KAK TOR ICOFR](/panduan-kak-tor-icofr) untuk kerangka acuan yang siap diadaptasi, periksa kualifikasi vendor yang mensyaratkan arsitektur data dan pengalaman sejenis, dan pastikan fondasi regulasinya mutakhir melalui [pusat regulasi BUMN](/regulasi). Setelah KAK ditetapkan, pelajari [cara menilai penawaran teknis 70/30](/blog/evaluasi-penawaran-teknis-icofr-bobot-70-30) agar evaluasi tahan sanggahan, dan gunakan [checklist kualifikasi vendor](/blog/syarat-kualifikasi-vendor-grc-bumn-pengalaman) untuk menyaring kelayakan sebelum penilaian. KAK yang mengikat metodologi sebagai kewajiban kontrak adalah KAK yang membuat panitia, SPI, dan auditor berada di pihak yang sama: pihak yang pekerjaannya selesai tepat waktu.

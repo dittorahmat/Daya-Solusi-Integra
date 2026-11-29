@@ -47,7 +47,7 @@ Berdasarkan Bab V Halaman 63 s.d. 65 SK-5/DKU.MBU/11/2024, penentuan tingkat def
 
 ## Evaluasi Kemungkinan (Likelihood) Terjadinya Salah Saji
 
-Likelihood dalam evaluasi DoD tidak mengukur apakah salah saji telah nyata terjadi di pembukuan, melainkan mengukur probabilitas bahwa rancangan atau operasi kontrol yang cacat dapat meloloskan salah saji tanpa terdeteksi.
+Likelihood dalam evaluasi DoD mengukur probabilitas bahwa rancangan atau operasi kontrol yang cacat dapat meloloskan salah saji tanpa terdeteksi, bukan apakah salah saji telah nyata terjadi di pembukuan.
 
 Faktor-faktor kunci yang dipertimbangkan dalam mengukur kemungkinan (likelihood) sesuai SK-5 meliputi:
 - **Sifat akun dan transaksi:** Akun yang melibatkan estimasi subjektif manajemen (misal: penyisihan kerugian penurunan nilai, cadangan klaim, nilai wajar aset) memiliki likelihood salah saji yang jauh lebih tinggi dibanding akun transaksi kas rutin.
@@ -77,10 +77,10 @@ Ambang batas penentuan klasifikasi defisiensi umumnya dikaitkan dengan Overall M
 
 ## Peran Pengendalian Kompensasi (Compensating Controls)
 
-Salah satu prinsip krusial dalam Bab V SK-5 adalah pengakuan terhadap *compensating control*. Apabila suatu kontrol kunci pada tingkat transaksi (TLC) mengalami kegagalan uji efektivitas, temuan tersebut tidak serta-merta divonis sebagai defisiensi signifikan apabila perusahaan memiliki kontrol kompensasi yang efektif.
+Salah satu prinsip utama dalam Bab V SK-5 adalah pengakuan terhadap *compensating control*. Apabila suatu kontrol kunci pada tingkat transaksi (TLC) mengalami kegagalan uji efektivitas, temuan tersebut tidak serta-merta divonis sebagai defisiensi signifikan apabila perusahaan memiliki kontrol kompensasi yang efektif.
 
 Syarat kontrol kompensasi yang diakui dalam evaluasi DoD SK-5:
-1. **Tingkat presisi yang memadai (Precision):** Kontrol kompensasi harus beroperasi pada tingkat kerincian yang mampu mendeteksi salah saji spesifik, bukan sekadar reviu analitis tingkat tinggi yang bersifat umum.
+1. **Tingkat presisi yang memadai (Precision):** Kontrol kompensasi harus beroperasi pada tingkat kerincian yang mampu mendeteksi salah saji spesifik, bukan reviu analitis tingkat tinggi yang bersifat umum.
 2. **Telah diuji dan terbukti efektif:** Kontrol kompensasi wajib telah melalui pengujian TOD dan TOE oleh Lini 2 atau Lini 3 dengan sampel yang memadai.
 3. **Waktu operasi yang relevan:** Kontrol beroperasi dalam periode yang sama dengan terjadinya defisiensi kontrol utama.
 
@@ -98,7 +98,7 @@ Agregasi temuan dilakukan melalui 4 dimensi analisis:
 
 Untuk mendokumentasikan proses evaluasi secara akuntabel, Lini Ketiga (SPI) dan Lini Kedua wajib menyusun kertas kerja formal mengacu pada **Lampiran 10 SK-5/DKU.MBU/11/2024**.
 
-Kertas kerja Lampiran 10 memuat 24 kolom evaluasi komprehensif yang terbagi dalam komponen utama berikut:
+Kertas kerja Lampiran 10 memuat 24 kolom evaluasi yang terbagi dalam komponen utama berikut:
 
 ```
 +---------------------------------------------------------------------------------------------------+

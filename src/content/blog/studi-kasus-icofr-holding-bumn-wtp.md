@@ -25,7 +25,7 @@ featured: true
 
 ## Ringkasan Eksekutif dan Profil Entitas
 
-Kepatuhan terhadap tata kelola pengendalian intern atas pelaporan keuangan (*Internal Control over Financial Reporting* / ICOFR) bukan lagi sekadar formalitas kepatuhan administratif, melainkan benteng akuntabilitas pertanggungjawaban direksi BUMN di hadapan pemegang saham dan auditor negara.
+Kepatuhan terhadap tata kelola pengendalian intern atas pelaporan keuangan (*Internal Control over Financial Reporting* / ICOFR) menjadi benteng akuntabilitas pertanggungjawaban direksi BUMN di hadapan pemegang saham dan auditor negara.
 
 Studi kasus ini mendokumentasikan transformasi tata kelola pada sebuah **Holding BUMN Sektor Infrastruktur dan Layanan Publik** (entitas dianonimkan demi asas kerahasiaan) dengan karakteristik profil:
 - **Total Aset Kelolaan**: Melebihi Rp 54 Triliun dengan 6 anak perusahaan aktif.
@@ -121,10 +121,10 @@ Keberhasilan intervensi ini tercermin pada perbandingan indikator kinerja audit 
 
 ## Faktor Kunci Keberhasilan: Integrasi Lini 1, Lini 2, dan Otomasi Platform
 
-Studi kasus ini membuktikan bahwa keberhasilan penyelesaian audit bukan semata-mata soal melengkapi dokumen sebelum kedatangan auditor, melainkan membentuk kebiasaan pengendalian yang berkelanjutan:
+Studi kasus ini membuktikan bahwa keberhasilan penyelesaian audit bertumpu pada kebiasaan pengendalian yang berkelanjutan:
 
 1. **Komitmen Aktif Dewan Direksi dan Komite Audit**: Komite Audit secara konsisten memantau pelaporan defisiensi mingguan melalui dasbor analitik sehingga hambatan kerja di level operasional dapat diputuskan dalam tempo 24 jam.
-2. **Akuntabilitas Tegas pada Lini 1**: Penanggung jawab operasional di unit bisnis memahami bahwa dokumen kontrol adalah bagian integral dari tanggung jawab dinas mereka, bukan sekadar tugas sampingan saat audit.
+2. **Akuntabilitas Tegas pada Lini 1**: Penanggung jawab operasional di unit bisnis memahami bahwa dokumen kontrol adalah bagian integral dari tanggung jawab dinas mereka.
 3. **Pemanfaatan Teknologi Terpadu**: Transisi dari arsip kertas kerja terpecah ke platform [GRC Integra](/platform/grc-integra) mengeliminasi 100 persen risiko kehilangan berkas bukti dan salah versi perhitungan.
 
 ---

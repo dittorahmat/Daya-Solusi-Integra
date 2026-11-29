@@ -32,7 +32,7 @@ Regulasi SK-5 BUMN (SK-5/DKU.MBU/11/2024) adalah petunjuk teknis resmi dari Keme
 
 ## Urgensi Mandat SK-5/DKU.MBU/11/2024 bagi BUMN
 
-Kementerian Badan Usaha Milik Negara (BUMN) secara resmi menerbitkan regulasi **SK-5/DKU.MBU/11/2024** mengenai petunjuk teknis penguatan pengendalian internal atas pelaporan keuangan (*Internal Control over Financial Reporting* / ICOFR). Regulasi ini menegaskan bahwa keandalan laporan keuangan BUMN bukan lagi sekadar formalitas kepatuhan tahunan, melainkan benteng akuntabilitas hukum dan tata kelola korporasi yang bersih.
+Kementerian Badan Usaha Milik Negara (BUMN) secara resmi menerbitkan regulasi **SK-5/DKU.MBU/11/2024** mengenai petunjuk teknis penguatan pengendalian internal atas pelaporan keuangan (*Internal Control over Financial Reporting* / ICOFR). Regulasi ini menegaskan bahwa keandalan laporan keuangan BUMN menjadi benteng akuntabilitas hukum dan tata kelola korporasi yang bersih.
 
 Namun, di lapangan, tim Manajemen Risiko, Satuan Pengawas Intern (SPI), dan Akuntansi kerap menghadapi tantangan operasional yang masif:
 - Pengelolaan ratusan file *Risk and Control Matrix* (RCM) yang tersebar di spreadsheet tanpa version control.
@@ -88,7 +88,7 @@ Puncak dari siklus ICOFR adalah asersi resmi Direktur Utama dan Direktur Keuanga
 
 Regulasi SK-5 Kementerian BUMN menuntut transparansi dan kecepatan rekonsiliasi yang tinggi. Mengandalkan metode manual berbasis Excel meningkatkan risiko *human-error* dan defisiensi pelaporan yang dapat menurunkan opini audit.
 
-Melalui sinergi keahlian konsultan senior **Daya Solusi Integra** dan kecanggihan teknologi **GRC Integra**, BUMN Anda dapat menghemat hingga 60% waktu siklus evaluasi pengendalian internal sekaligus mengamankan opini Wajar Tanpa Pengecualian (WTP).
+Dengan menggabungkan keahlian konsultan senior **Daya Solusi Integra** dan platform **GRC Integra**, BUMN Anda dapat menghemat hingga 60% waktu siklus evaluasi pengendalian internal sekaligus mengamankan opini Wajar Tanpa Pengecualian (WTP).
 
 > **Tertarik melihat langsung alur kerja GRC Integra?**  
 > Pelajari kapabilitas lengkap pada [Platform GRC Integra](/platform/grc-integra), jadwalkan demo sistem interaktif, atau konsultasikan kebutuhan implementasi Anda melalui [Layanan Konsultansi ICOFR BUMN](/layanan/icofr-bumn) bersama tim konsultan Daya Solusi Integra.

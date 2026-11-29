@@ -38,7 +38,7 @@ Akses salinan berkas resmi regulasi ini di [Pusat Dokumen Regulasi BUMN](/regula
 
 ## Struktur Lengkap 11 Lampiran Wajib Regulasi SK-5
 
-Petunjuk teknis SK-5 tidak hanya memuat teori konseptual, melainkan melampirkan 11 format kerja formal yang menjadi acuan pengujian auditor:
+Petunjuk teknis SK-5 melampirkan 11 format kerja formal yang menjadi acuan pengujian auditor:
 
 1. **Lampiran 1: Kriteria Scoping Akun Signifikan**: Rumus penentuan ambang batas materialitas kuantitatif (umumnya 5 persen dari laba sebelum pajak atau 0.5 hingga 1 persen dari total aset/pendapatan) ditambah faktor kualitatif akun berisiko tinggi.
 2. **Lampiran 2: Format Master Data Entitas**: Pendataan struktur entitas induk, anak perusahaan langsung, dan perusahaan asosiasi yang wajib dikonsolidasi dalam evaluasi pengendalian internal.
@@ -72,7 +72,7 @@ Contoh penerapan praktis matriks RCM pengadaan dapat dilihat pada [Contoh RCM Si
 
 ## Tahapan Timeline Kepatuhan Tahunan bagi Holding dan Anak BUMN
 
-Penerapan siklus ICOFR berbasis SK-5 bukan pekerjaan insidental menjelang tutup buku tahunan, melainkan siklus hidup terstruktur sepanjang 12 bulan:
+Penerapan siklus ICOFR berbasis SK-5 berjalan sebagai siklus hidup terstruktur sepanjang 12 bulan:
 
 - **Kuartal I (Januari s.d. Maret)**: Penetapan batas materialitas scoping (Lampiran 1), penyesuaian bagan alur proses bisnis (Lampiran 3), dan pembaruan RCM (Lampiran 5).
 - **Kuartal II (April s.d. Juni)**: Pelaksanaan pengujian rancangan ([TOD](/glosarium/tod)) melalui walkthrough independen Lini 2 (Lampiran 4).

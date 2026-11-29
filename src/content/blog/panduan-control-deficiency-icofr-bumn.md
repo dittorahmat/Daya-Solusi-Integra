@@ -61,7 +61,7 @@ Untuk mempermudah penentuan tingkat keparahan saat audit berlangsung, berikut ma
 | **Probabilitas Salah Saji** | Rendah / Terpencil (*Remote*) | Lebih dari terpencil, namun tidak material | Kemungkinan wajar (*Reasonable Possibility*) |
 | **Besaran Dampak Kuantitatif** | Di bawah ambang batas materialitas toleransi | Berpotensi mendekati materialitas kinerja (*Performance Materiality*) | Melebihi batas materialitas laporan keuangan konsolidasi |
 | **Pelaporan Formal** | Dicatat internal pada Lini 1 & Lini 2 | Wajib dilaporkan tertulis kepada Direksi & Komite Audit | Wajib diungkapkan dalam Laporan Keuangan Tahunan & Asersi CEO/CFO |
-| **Kebutuhan Remediasi** | Perbaikan operasional harian | Rencana aksi formal terikat waktu (*Time-bound CAP*) | Remediasi komprehensif dengan pengawasan langsung Komite Audit |
+| **Kebutuhan Remediasi** | Perbaikan operasional harian | Rencana aksi formal terikat waktu (*Time-bound CAP*) | Remediasi menyeluruh dengan pengawasan langsung Komite Audit |
 | **Dampak ke Opini Audit** | Tidak berdampak ke opini WTP | Perhatian khusus (*Emphasis of Matter*), opini tetap WTP bila terisolasi | Berisiko menurunkan opini menjadi Wajar Dengan Pengecualian (WDP) |
 
 ---

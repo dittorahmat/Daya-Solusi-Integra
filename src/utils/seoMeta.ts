@@ -20,15 +20,15 @@ export const ROUTE_METADATA_MAP: Record<string, RouteMeta> = {
     ogDescription: "Tingkatkan keandalan pelaporan keuangan dan kepatuhan audit BUMN melalui software GRC Integra dan pendampingan konsultan senior Daya Solusi Integra."
   },
   "/layanan/icofr-bumn": {
-    title: "Konsultan ICOFR BUMN: Asersi SK-5 | Daya Solusi Integra",
-    description: "Pendampingan implementasi ICOFR BUMN sesuai SK-5/DKU.MBU/11/2024: scoping akun material, RCM, walkthrough Lini 2, pengujian TOD/TOE, dan asersi manajemen.",
+    title: "Jasa Konsultan ICOFR BUMN (SK-5/DKU.MBU/11/2024) | Daya Solusi Integra",
+    description: "Pendampingan implementasi ICOFR BUMN end-to-end sesuai SK-5: scoping akun material, penyusunan RCM, walkthrough Lini 2, uji TOD/TOE, hingga asersi Direksi.",
     canonical: "https://dsintegra.co.id/layanan/icofr-bumn",
     image: "https://dsintegra.co.id/og-layanan.jpg",
     ogTitle: "Konsultan Implementasi ICOFR BUMN | Daya Solusi Integra",
     ogDescription: "Pendampingan komprehensif kepatuhan siklus hidup ICOFR BUMN berbasis regulasi SK-5 Kementerian BUMN dan COSO Framework."
   },
   "/layanan/itgc-audit-readiness": {
-    title: "Evaluasi & Audit Kesiapan ITGC Sektor Perbankan dan BUMN | Daya Solusi Integra",
+    title: "Jasa Audit Kesiapan ITGC BUMN & Perbankan (POJK 11) | DSI",
     description: "Jasa evaluasi dan audit kesiapan ITGC berbasis POJK No. 11/POJK.03/2022 dan ISO 27001. Manajemen hak akses, segregasi tugas (SoD), dan change management sistem keuangan.",
     canonical: "https://dsintegra.co.id/layanan/itgc-audit-readiness",
     image: "https://dsintegra.co.id/og-image.jpg",
@@ -44,7 +44,7 @@ export const ROUTE_METADATA_MAP: Record<string, RouteMeta> = {
     ogDescription: "Perkuat pilar tata kelola terpadu dan pengukuran maturitas pengendalian internal untuk BUMN dan holding korporasi."
   },
   "/platform/grc-integra": {
-    title: "Software GRC Integra ICOFR BUMN SK-5 | Daya Solusi Integra",
+    title: "GRC Integra: Software Otomasi ICOFR BUMN SK-5 | DSI",
     description: "Software GRC Integra mengotomasi siklus ICOFR BUMN: BPMN Lampiran 3, kalkulator Tabel 22, walkthrough Lini 2, dan asersi digital ber-QR Code sesuai SK-5.",
     canonical: "https://dsintegra.co.id/platform/grc-integra",
     image: "https://dsintegra.co.id/og-platform.jpg",
@@ -76,8 +76,8 @@ export const ROUTE_METADATA_MAP: Record<string, RouteMeta> = {
     ogDescription: "Kompilasi definisi resmi, singkatan istilah teknis, dan standar evaluasi pengendalian internal pelaporan keuangan BUMN."
   },
   "/regulasi": {
-    title: "Pusat Regulasi Tata Kelola, ICOFR & Kepatuhan Audit BUMN | Daya Solusi Integra",
-    description: "Kompilasi direktori regulasi resmi Kementerian BUMN, OJK, dan SPKN BPK RI: SK-5/DKU.MBU/11/2024, PER-2/MBU/03/2023, POJK 17/2023, serta matriks tanggung jawab Tiga Lini.",
+    title: "Regulasi ICOFR BUMN: SK-5/DKU.MBU/11/2024 & PER-2 | DSI",
+    description: "Akses naskah resmi SK-5/DKU.MBU/11/2024, PER-2/MBU/03/2023, POJK 17/2023, dan matriks tanggung jawab Tiga Lini ICOFR BUMN dalam satu direktori.",
     canonical: "https://dsintegra.co.id/regulasi",
     image: "https://dsintegra.co.id/og-image.jpg",
     ogTitle: "Pusat Regulasi Pengendalian Internal & Tata Kelola BUMN | Daya Solusi Integra",
@@ -180,7 +180,7 @@ export const ROUTE_METADATA_MAP: Record<string, RouteMeta> = {
     ogDescription: "Penyelarasan mandat SK-5 Kementerian BUMN dengan POJK Manajemen Risiko & SEOJK Tata Kelola TI Core Banking."
   },
   "/sektor-bumn/infrastruktur-karya": {
-    title: "Konsultan ICOFR BUMN Karya & Pengendalian Kepatuhan PSAK 72 | Daya Solusi Integra",
+    title: "Konsultan ICOFR BUMN Karya & Kepatuhan PSAK 72 | DSI",
     description: "Solusi implementasi ICOFR SK-5 khusus BUMN Karya, Tol, dan Pelabuhan: mitigasi risiko pengakuan pendapatan persentase penyelesaian PSAK 72 dan verifikasi subkontraktor.",
     canonical: "https://dsintegra.co.id/sektor-bumn/infrastruktur-karya",
     image: "https://dsintegra.co.id/og-image.jpg",

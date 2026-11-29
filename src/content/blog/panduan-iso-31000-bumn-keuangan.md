@@ -14,7 +14,7 @@ featured: true
 
 ## Pendahuluan
 
-Di tengah dinamika regulasi sektor jasa keuangan dan petunjuk teknis Kementerian BUMN, integrasi **ISO 31000:2018** bukan sekadar pemenuhan kewajiban (*compliance*), melainkan strategi mempertahankan nilai organisasi (*value preservation*) dan penciptaan nilai baru (*value creation*).
+Di tengah dinamika regulasi sektor jasa keuangan dan petunjuk teknis Kementerian BUMN, integrasi **ISO 31000:2018** membantu menjaga nilai organisasi (*value preservation*) sekaligus menciptakan nilai baru (*value creation*).
 
 ### 3 Pilar Utama Integrasi ISO 31000
 

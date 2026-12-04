@@ -20,8 +20,8 @@ export const ROUTE_METADATA_MAP: Record<string, RouteMeta> = {
     ogDescription: "Tingkatkan keandalan pelaporan keuangan dan kepatuhan audit BUMN melalui software GRC Integra dan pendampingan konsultan senior Daya Solusi Integra."
   },
   "/layanan/icofr-bumn": {
-    title: "Jasa Konsultan ICOFR BUMN (SK-5/DKU.MBU/11/2024) | Daya Solusi Integra",
-    description: "Pendampingan implementasi ICOFR BUMN end-to-end sesuai SK-5: scoping akun material, penyusunan RCM, walkthrough Lini 2, uji TOD/TOE, hingga asersi Direksi.",
+    title: "Jasa Konsultan ICOFR BUMN Resmi (SK-5/DKU.MBU/11/2024) | DSI",
+    description: "Pendampingan implementasi ICOFR BUMN end-to-end sesuai SK-5: scoping akun, penyusunan RCM, walkthrough Lini 2, uji TOD/TOE, hingga asersi Direksi.",
     canonical: "https://dsintegra.co.id/layanan/icofr-bumn",
     image: "https://dsintegra.co.id/og-layanan.jpg",
     ogTitle: "Konsultan Implementasi ICOFR BUMN | Daya Solusi Integra",
@@ -76,8 +76,8 @@ export const ROUTE_METADATA_MAP: Record<string, RouteMeta> = {
     ogDescription: "Kompilasi definisi resmi, singkatan istilah teknis, dan standar evaluasi pengendalian internal pelaporan keuangan BUMN."
   },
   "/regulasi": {
-    title: "Regulasi ICOFR BUMN: SK-5/DKU.MBU/11/2024 & PER-2 | DSI",
-    description: "Akses naskah resmi SK-5/DKU.MBU/11/2024, PER-2/MBU/03/2023, POJK 17/2023, dan matriks tanggung jawab Tiga Lini ICOFR BUMN dalam satu direktori.",
+    title: "Download SK-5/DKU.MBU/11/2024 & Regulasi ICOFR BUMN | DSI",
+    description: "Unduh naskah resmi SK-5/DKU.MBU/11/2024 PDF, PER-2/MBU/03/2023, POJK 17/2023, dan matriks tanggung jawab Tiga Lini ICOFR BUMN dalam satu direktori.",
     canonical: "https://dsintegra.co.id/regulasi",
     image: "https://dsintegra.co.id/og-image.jpg",
     ogTitle: "Pusat Regulasi Pengendalian Internal & Tata Kelola BUMN | Daya Solusi Integra",

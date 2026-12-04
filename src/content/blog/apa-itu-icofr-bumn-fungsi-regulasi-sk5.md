@@ -1,8 +1,8 @@
 ---
 id: "apa-itu-icofr-bumn-fungsi-regulasi-sk5"
-title: "Apa Itu ICOFR BUMN? Panduan Lengkap Fungsi, Tujuan, dan Landasan Hukum SK-5"
+title: "Apa Itu ICOFR BUMN? Pengertian, Fungsi & Mandat SK-5/DKU.MBU/11/2024"
 slug: "apa-itu-icofr-bumn-fungsi-regulasi-sk5"
-excerpt: "Pahami secara mendalam apa itu ICOFR BUMN, fungsi strategisnya untuk dewan direksi dan komite audit, serta landasan hukum penerbitan regulasi SK-5/DKU.MBU/11/2024 bagi akuntabilitas pelaporan keuangan."
+excerpt: "ICOFR BUMN adalah sistem pengendalian internal pelaporan keuangan berbasis COSO. Pahami fungsi strategisnya bagi Direksi dan mandat resmi SK-5/DKU.MBU/11/2024."
 category: "Regulasi & Standar"
 author: "Humbul Kristiawan"
 authorRole: "Principal Partner & Senior GRC Advisor"

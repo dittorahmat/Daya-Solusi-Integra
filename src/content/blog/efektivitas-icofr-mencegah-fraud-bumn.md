@@ -23,7 +23,7 @@ Pengendalian Internal atas Pelaporan Keuangan (*Internal Control over Financial 
 
 ## Mengapa ICOFR Menentukan Pencegahan Fraud di BUMN
 
-Kecurangan pelaporan keuangan (*financial statement fraud*) umumnya terjadi ketika otoritas persetujuan transaksi tidak terpisah dengan pencatatan akuntansi, atau ketika manajemen dapat mengesampingkan pengendalian (*management override of controls*). Dalam kerangka kerja tiga lini (*Three Lines Model*) di BUMN, **Lini 1** (unit operasional dan keuangan) bertanggung jawab menjalankan pengendalian harian, sedangkan **Lini 2** (fungsi manajemen risiko dan kepatuhan) memantau kecukupan desain serta kepatuhan pelaksanaannya.
+Kecurangan pelaporan keuangan (*financial statement fraud*) umumnya terjadi ketika otoritas persetujuan transaksi tidak terpisah dengan pencatatan akuntansi, atau ketika manajemen dapat mengesampingkan pengendalian (*management override of controls*). Dalam [kerangka kerja tiga lini (*Three Lines Model*)](/glosarium/three-lines-model) di BUMN, **Lini 1** (unit operasional dan keuangan) bertanggung jawab menjalankan pengendalian harian, sedangkan **Lini 2** (fungsi manajemen risiko dan kepatuhan) memantau kecukupan desain serta kepatuhan pelaksanaannya.
 
 Tanpa ICOFR yang terdokumentasi dan diuji secara berkala, BUMN berisiko menghadapi temuan berulang dari auditor eksternal maupun Badan Pemeriksa Keuangan (BPK) sesuai **SPKN**. Penerapan ICOFR yang disiplin menutup ruang abu-abu dalam proses bisnis utama seperti pengakuan pendapatan, pengadaan barang dan jasa, serta rekonsiliasi kas.
 

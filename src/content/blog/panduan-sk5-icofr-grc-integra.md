@@ -35,7 +35,7 @@ Regulasi SK-5 BUMN (SK-5/DKU.MBU/11/2024) adalah petunjuk teknis resmi dari Keme
 Kementerian Badan Usaha Milik Negara (BUMN) secara resmi menerbitkan regulasi **SK-5/DKU.MBU/11/2024** mengenai petunjuk teknis penguatan pengendalian internal atas pelaporan keuangan (*Internal Control over Financial Reporting* / ICOFR). Regulasi ini menegaskan bahwa keandalan laporan keuangan BUMN menjadi benteng akuntabilitas hukum dan tata kelola korporasi yang bersih.
 
 Namun, di lapangan, tim Manajemen Risiko, Satuan Pengawas Intern (SPI), dan Akuntansi kerap menghadapi tantangan operasional yang masif:
-- Pengelolaan ratusan file *Risk and Control Matrix* (RCM) yang tersebar di spreadsheet tanpa version control.
+- Pengelolaan ratusan file [*Risk and Control Matrix* (RCM)](/glosarium/rcm) yang tersebar di spreadsheet tanpa version control.
 - Kesulitan memverifikasi integritas dokumen pembuktian (*audit trail*).
 - Keterlambatan asersi manajemen karena proses pengujian manual yang berlarut-larut menjelang penutupan buku tahunan.
 

@@ -22,6 +22,7 @@ import {
   X
 } from "lucide-react";
 import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 import RelatedEntitiesWidget from "../RelatedEntitiesWidget";
 import Breadcrumbs from "../Breadcrumbs";
 import BlogCoverImage from "./BlogCoverImage";
@@ -266,6 +267,7 @@ export default function BlogArticle({ post: activePost, onNavigate }: BlogArticl
                 </div>
 
                 <ReactMarkdown
+                  remarkPlugins={[remarkGfm]}
                   components={{
                     h2: ({ children, ...props }) => {
                       const text = String(children);

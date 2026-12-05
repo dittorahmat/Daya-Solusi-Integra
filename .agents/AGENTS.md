@@ -112,4 +112,6 @@ Setiap agen, subagen, atau pengembang yang melakukan **penambahan atau penyuntin
    - **Banned Contrast Reveals & Negation Lists**: Dilarang menggunakan pola pembuka klise AI seperti *"bukan sekadar X, melainkan Y"* (ganti dengan kalimat deklaratif lugas), daftar negasi berlebihan (*"tanpa X, tanpa Y, tanpa Z"*), atau stock openers (*"Di era digital yang pesat"*, *"Unlock the power"*, *"Game-changer"*).
    - Gunakan terminologi regulasi resmi Kementerian BUMN (`SK-5/DKU.MBU/11/2024`, `COSO Framework`, `Lini 1`, `Lini 2`, `Test of Design`, `Test of Operating Effectiveness`, `SPKN`).
 
+- **Wajib `remark-gfm` pada Renderer Markdown:** Setiap penggunaan `react-markdown` (`BlogArticle.tsx`, `Assessment.tsx`, maupun komponen baru) wajib menyertakan `remarkPlugins={[remarkGfm]}` serta wrapper tabel `overflow-x-auto` agar tabel GFM ter-render menjadi `<table>` yang rapi dan bebas overflow di mobile.
+
 For detailed visual rules, typography scales, and interactive component definitions, refer to [DESIGN.md](file:///C:/backup/Daya-Solusi-Integra/DESIGN.md) dan [PRODUCT.md](file:///C:/backup/Daya-Solusi-Integra/PRODUCT.md).

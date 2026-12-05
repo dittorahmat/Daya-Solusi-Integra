@@ -19,6 +19,7 @@ import {
   RefreshCw
 } from "lucide-react";
 import Markdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 import GlossaryTooltip from "./GlossaryTooltip";
 
 export default function Assessment({ onComplete }: { onComplete?: (company: string, sector: string) => void }) {
@@ -768,7 +769,7 @@ export default function Assessment({ onComplete }: { onComplete?: (company: stri
 
                       {/* Markdown rendering */}
                       <div className="prose prose-blue max-w-none text-xs sm:text-sm text-slate-700 leading-relaxed font-normal space-y-4">
-                        <Markdown>{aiReport}</Markdown>
+                        <Markdown remarkPlugins={[remarkGfm]}>{aiReport}</Markdown>
                       </div>
 
                       {/* Report action footer */}

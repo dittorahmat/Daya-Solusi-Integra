@@ -11,6 +11,7 @@ const BANNED_PATTERNS = [
   { name: 'Em-dash / En-dash character', regex: /[—–]/ },
   { name: 'Fake Glassmorphism (backdrop-blur)', regex: /\bbackdrop-blur(?:-[a-z0-9]+)?\b/ },
   { name: 'Dark Hover on Light Canvas', regex: /\bhover:bg-slate-(?:800|850|900|950)\b/ },
+  { name: 'Leftover Dark Hex Background/Hover', regex: /\b(?:hover:)?bg-\[#(?!0b4596\b|0d54b8\b)(?:0[0-9a-f]{5}|1[0-9a-f]{5})\]/i },
   { name: 'White Text Hover on Light Canvas', regex: /\bhover:text-white\b/ }
 ];
 
@@ -125,6 +126,12 @@ function runLintTaste() {
     });
 
     if (filePath.endsWith('.tsx')) {
+      if (content.includes('react-markdown') && !content.includes('remark-gfm')) {
+        console.error(
+          `❌ [Missing remark-gfm on react-markdown] di ${relativePath}\n   Setiap komponen react-markdown wajib menggunakan remarkPlugins={[remarkGfm]}.`
+        );
+        violationCount++;
+      }
       violationCount += checkActionInBadgeRows(filePath, content);
       violationCount += checkDuplicateCtaIntents(filePath, content);
     }

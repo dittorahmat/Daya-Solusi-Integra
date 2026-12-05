@@ -508,7 +508,7 @@ export default function BlogArticle({ post: activePost, onNavigate }: BlogArticl
             {(() => {
               const authorProfile = getAuthorProfile(activePost.author);
               return (
-                <div className="p-6 sm:p-8 rounded-2xl bg-[#0d1527] border border-slate-200 mb-10 text-left relative overflow-hidden shadow-xl">
+                <div className="p-6 sm:p-8 rounded-2xl bg-slate-50 border border-slate-200 mb-10 text-left relative overflow-hidden shadow-sm">
                   <div className="flex flex-col md:flex-row gap-6 items-start">
                       <img
                         src={authorProfile.avatar}
@@ -606,7 +606,7 @@ export default function BlogArticle({ post: activePost, onNavigate }: BlogArticl
                     {prevPost ? (
                       <button
                         onClick={() => onNavigate(`/blog/${prevPost.slug}`)}
-                        className="group flex flex-col items-start p-5 rounded-xl bg-white hover:bg-[#131f38] border border-slate-200 hover:border-bumn-blue/50 transition-all text-left cursor-pointer"
+                        className="group flex flex-col items-start p-5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 hover:border-bumn-blue/50 transition-all text-left cursor-pointer"
                       >
                         <span className="flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-slate-500 group-hover:text-blue-400 mb-2">
                           <ArrowLeft className="w-3.5 h-3.5 group-hover:-translate-x-1 transition-transform" />
@@ -628,7 +628,7 @@ export default function BlogArticle({ post: activePost, onNavigate }: BlogArticl
                     {nextPost ? (
                       <button
                         onClick={() => onNavigate(`/blog/${nextPost.slug}`)}
-                        className="group flex flex-col items-end p-5 rounded-xl bg-white hover:bg-[#131f38] border border-slate-200 hover:border-bumn-blue/50 transition-all text-right cursor-pointer"
+                        className="group flex flex-col items-end p-5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 hover:border-bumn-blue/50 transition-all text-right cursor-pointer"
                       >
                         <span className="flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-slate-500 group-hover:text-blue-400 mb-2">
                           Artikel Selanjutnya
@@ -669,7 +669,7 @@ export default function BlogArticle({ post: activePost, onNavigate }: BlogArticl
                           <div
                             key={related.slug}
                             onClick={() => onNavigate(`/blog/${related.slug}`)}
-                            className="group p-4 rounded-xl bg-white hover:bg-[#131f38] border border-slate-200 hover:border-bumn-blue/50 transition-all cursor-pointer flex flex-col justify-between"
+                            className="group p-4 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 hover:border-bumn-blue/50 transition-all cursor-pointer flex flex-col justify-between"
                           >
                             <div>
                               <div className="flex items-center justify-between text-[11px] text-slate-500 mb-2">

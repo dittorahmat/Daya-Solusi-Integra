@@ -526,6 +526,17 @@ async function startServer() {
   } else {
     const distPath = path.join(process.cwd(), "dist");
 
+    // Canonical Trailing Slash 301 Redirect:
+    // Consolidate /path/ into /path so ranking signals do not split in Google Search Console.
+    app.use((req, res, next) => {
+      if ((req.method === "GET" || req.method === "HEAD") && req.path.length > 1 && req.path.endsWith("/")) {
+        const queryIndex = req.url.indexOf("?");
+        const query = queryIndex >= 0 ? req.url.slice(queryIndex) : "";
+        return res.redirect(301, req.path.slice(0, -1) + query);
+      }
+      next();
+    });
+
     // Clean URL Static Prerender Interceptor:
     // Directly serve prerendered HTML (e.g. dist/glosarium/elc/index.html) for requests
     // without trailing slashes (status 200 OK) without triggering directory 301 loop.

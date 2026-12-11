@@ -547,7 +547,13 @@ async function startServer() {
       maxAge: "1y",
       immutable: true,
     }));
-    app.use(express.static(distPath));
+    app.use(express.static(distPath, {
+      setHeaders: (res, filePath) => {
+        if (path.basename(filePath) === "sk-5-dku-mbu-11-2024-icofr-bumn.pdf") {
+          res.setHeader("Link", '<https://dsintegra.co.id/regulasi>; rel="canonical"');
+        }
+      },
+    }));
 
     // Unknown paths: serve dedicated 404 snapshot with HTTP 404 status.
     // Valid prerendered routes are already handled by the interceptor above.

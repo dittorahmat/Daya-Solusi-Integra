@@ -290,9 +290,9 @@ Dalam melakukan Test of Operating Effectiveness (TOE) untuk kontrol manual tanpa
 - Ringkasan: Evaluasi strategis bagi Direksi TI dan Komite Audit BUMN: membedah Total Cost of Ownership (TCO), kedaulatan data UU PDP, dan kepatuhan native SK-5 antara perangkat lunak GRC global dengan platform lokal terdedikasi.
 - Tautan: https://dsintegra.co.id/blog/alternatif-software-grc-global-bumn
 
-### Apa Itu ICOFR BUMN? Panduan Lengkap Fungsi, Tujuan, dan Landasan Hukum SK-5
+### Apa Itu ICOFR BUMN? Pengertian, Fungsi & Mandat SK-5/DKU.MBU/11/2024
 - Kategori: Regulasi & Standar
-- Ringkasan: Pahami secara mendalam apa itu ICOFR BUMN, fungsi strategisnya untuk dewan direksi dan komite audit, serta landasan hukum penerbitan regulasi SK-5/DKU.MBU/11/2024 bagi akuntabilitas pelaporan keuangan.
+- Ringkasan: ICOFR BUMN adalah sistem pengendalian internal pelaporan keuangan berbasis COSO. Pahami fungsi strategisnya bagi Direksi dan mandat resmi SK-5/DKU.MBU/11/2024.
 - Tautan: https://dsintegra.co.id/blog/apa-itu-icofr-bumn-fungsi-regulasi-sk5
 
 ### Bedah Juknis SK-5/DKU.MBU/11/2024: Penjelasan 11 Lampiran Wajib ICOFR BUMN dan Timeline Kepatuhan
@@ -307,7 +307,7 @@ Dalam melakukan Test of Operating Effectiveness (TOE) untuk kontrol manual tanpa
 
 ### Mengukur Efektivitas ICOFR dalam Mencegah Kecurangan Keuangan di BUMN
 - Kategori: Tata Kelola & GRC
-- Ringkasan: Bagaimana kerangka kerja COSO Internal Control membantu BUMN mendeteksi potensi penyimpangan laporan keuangan sejak dini.
+- Ringkasan: Bagaimana kerangka kerja COSO Internal Control dan juknis SK-5/DKU.MBU/11/2024 membantu BUMN mendeteksi celah kecurangan laporan keuangan sejak dini.
 - Tautan: https://dsintegra.co.id/blog/efektivitas-icofr-mencegah-fraud-bumn
 
 ### Evaluasi Penawaran Teknis ICOFR Bobot 70/30: Matriks Skor & Simulasi
@@ -357,7 +357,7 @@ Dalam melakukan Test of Operating Effectiveness (TOE) untuk kontrol manual tanpa
 
 ### Panduan Penerapan Framework ISO 31000:2018 untuk Manajemen Risiko BUMN
 - Kategori: Manajemen Risiko (ISO 31000)
-- Ringkasan: Langkah taktis bagi direksi dan komite risiko BUMN dalam mengintegrasikan Risk Appetite Statement (RAS) dengan tata kelola teknologi informasi modern.
+- Ringkasan: Langkah taktis bagi direksi dan komite risiko BUMN dalam mengintegrasikan Risk Appetite Statement (RAS) ISO 31000:2018 dengan kerangka pengendalian ICOFR.
 - Tautan: https://dsintegra.co.id/blog/panduan-iso-31000-bumn-keuangan
 
 ### Panduan Pemetaan Proses Bisnis dan Flowchart SOP BUMN Sesuai Mandat SK-5
@@ -392,7 +392,7 @@ Dalam melakukan Test of Operating Effectiveness (TOE) untuk kontrol manual tanpa
 
 ### Peran Strategis Satuan Pengawasan Intern (SPI) BUMN dalam Siklus ICOFR dan Model Tiga Lini
 - Kategori: Tata Kelola & Kepatuhan
-- Ringkasan: Pahami peran krusial Satuan Pengawasan Intern (SPI) BUMN sebagai Lini 3 dalam siklus kepatuhan ICOFR SK-5: independensi audit internal, pengujian independen sebelum asersi direksi, reviu kewajaran HPS pengadaan, dan pemantauan Corrective Action Plan.
+- Ringkasan: Pahami peran utama Satuan Pengawasan Intern (SPI) BUMN sebagai Lini 3 dalam siklus kepatuhan ICOFR SK-5: independensi audit internal, pengujian independen sebelum asersi direksi, reviu kewajaran HPS pengadaan, dan pemantauan Corrective Action Plan.
 - Tautan: https://dsintegra.co.id/blog/peran-spi-bumn-pengendalian-internal-icofr-tiga-lini
 
 ### Perbandingan Harga Software GRC BUMN: Komponen TCO yang Wajib Dihitung
@@ -402,7 +402,7 @@ Dalam melakukan Test of Operating Effectiveness (TOE) untuk kontrol manual tanpa
 
 ### Perbandingan Software GRC: Platform Spesifik Regulasi BUMN SK-5 vs Modul GRC Tambahan ERP Global
 - Kategori: Solusi Digital
-- Ringkasan: Panduan komprehensif bagi Komite Audit dan Divisi TI BUMN dalam mengevaluasi pemilihan perangkat lunak tata kelola: komparasi 5 dimensi antara platform GRC terdedikasi native SK-5 dengan modul tambahan ERP global.
+- Ringkasan: Panduan bagi Komite Audit dan Divisi TI BUMN dalam mengevaluasi pemilihan perangkat lunak tata kelola: komparasi 5 dimensi antara platform GRC terdedikasi native SK-5 dengan modul tambahan ERP global.
 - Tautan: https://dsintegra.co.id/blog/perbandingan-software-grc-integra-vs-modul-erp-bumn
 
 ### Prosedur Walkthrough Audit ICOFR BUMN: Pengujian Lini 2, Validasi Test of One, dan Kertas Kerja SPKN

@@ -5,7 +5,7 @@
     <link>https://dsintegra.co.id/blog</link>
     <description>Artikel otoritatif tata kelola, audit ITGC, metodologi sampling TOE SK-5, dan platform software GRC Integra untuk BUMN Indonesia.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:45:21 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:22:38 GMT</lastBuildDate>
     <atom:link href="https://dsintegra.co.id/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://dsintegra.co.id/og-image.jpg</url>
@@ -22,10 +22,10 @@
       <pubDate>Sat, 26 Sep 2026 07:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Apa Itu ICOFR BUMN? Panduan Lengkap Fungsi, Tujuan, dan Landasan Hukum SK-5</title>
+      <title>Apa Itu ICOFR BUMN? Pengertian, Fungsi &amp; Mandat SK-5/DKU.MBU/11/2024</title>
       <link>https://dsintegra.co.id/blog/apa-itu-icofr-bumn-fungsi-regulasi-sk5</link>
       <guid isPermaLink="true">https://dsintegra.co.id/blog/apa-itu-icofr-bumn-fungsi-regulasi-sk5</guid>
-      <description>Pahami secara mendalam apa itu ICOFR BUMN, fungsi strategisnya untuk dewan direksi dan komite audit, serta landasan hukum penerbitan regulasi SK-5/DKU.MBU/11/2024 bagi akuntabilitas pelaporan keuangan.</description>
+      <description>ICOFR BUMN adalah sistem pengendalian internal pelaporan keuangan berbasis COSO. Pahami fungsi strategisnya bagi Direksi dan mandat resmi SK-5/DKU.MBU/11/2024.</description>
       <category>Regulasi &amp; Standar</category>
       <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
       <pubDate>Fri, 25 Sep 2026 07:00:00 GMT</pubDate>
@@ -52,7 +52,7 @@
       <title>Mengukur Efektivitas ICOFR dalam Mencegah Kecurangan Keuangan di BUMN</title>
       <link>https://dsintegra.co.id/blog/efektivitas-icofr-mencegah-fraud-bumn</link>
       <guid isPermaLink="true">https://dsintegra.co.id/blog/efektivitas-icofr-mencegah-fraud-bumn</guid>
-      <description>Bagaimana kerangka kerja COSO Internal Control membantu BUMN mendeteksi potensi penyimpangan laporan keuangan sejak dini.</description>
+      <description>Bagaimana kerangka kerja COSO Internal Control dan juknis SK-5/DKU.MBU/11/2024 membantu BUMN mendeteksi celah kecurangan laporan keuangan sejak dini.</description>
       <category>Tata Kelola &amp; GRC</category>
       <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
       <pubDate>Wed, 05 Aug 2026 00:00:00 GMT</pubDate>
@@ -142,7 +142,7 @@
       <title>Panduan Penerapan Framework ISO 31000:2018 untuk Manajemen Risiko BUMN</title>
       <link>https://dsintegra.co.id/blog/panduan-iso-31000-bumn-keuangan</link>
       <guid isPermaLink="true">https://dsintegra.co.id/blog/panduan-iso-31000-bumn-keuangan</guid>
-      <description>Langkah taktis bagi direksi dan komite risiko BUMN dalam mengintegrasikan Risk Appetite Statement (RAS) dengan tata kelola teknologi informasi modern.</description>
+      <description>Langkah taktis bagi direksi dan komite risiko BUMN dalam mengintegrasikan Risk Appetite Statement (RAS) ISO 31000:2018 dengan kerangka pengendalian ICOFR.</description>
       <category>Manajemen Risiko (ISO 31000)</category>
       <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
       <pubDate>Mon, 10 Aug 2026 00:00:00 GMT</pubDate>
@@ -205,7 +205,7 @@
       <title>Peran Strategis Satuan Pengawasan Intern (SPI) BUMN dalam Siklus ICOFR dan Model Tiga Lini</title>
       <link>https://dsintegra.co.id/blog/peran-spi-bumn-pengendalian-internal-icofr-tiga-lini</link>
       <guid isPermaLink="true">https://dsintegra.co.id/blog/peran-spi-bumn-pengendalian-internal-icofr-tiga-lini</guid>
-      <description>Pahami peran krusial Satuan Pengawasan Intern (SPI) BUMN sebagai Lini 3 dalam siklus kepatuhan ICOFR SK-5: independensi audit internal, pengujian independen sebelum asersi direksi, reviu kewajaran HPS pengadaan, dan pemantauan Corrective Action Plan.</description>
+      <description>Pahami peran utama Satuan Pengawasan Intern (SPI) BUMN sebagai Lini 3 dalam siklus kepatuhan ICOFR SK-5: independensi audit internal, pengujian independen sebelum asersi direksi, reviu kewajaran HPS pengadaan, dan pemantauan Corrective Action Plan.</description>
       <category>Tata Kelola &amp; Kepatuhan</category>
       <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
       <pubDate>Sun, 18 Oct 2026 07:00:00 GMT</pubDate>
@@ -223,7 +223,7 @@
       <title>Perbandingan Software GRC: Platform Spesifik Regulasi BUMN SK-5 vs Modul GRC Tambahan ERP Global</title>
       <link>https://dsintegra.co.id/blog/perbandingan-software-grc-integra-vs-modul-erp-bumn</link>
       <guid isPermaLink="true">https://dsintegra.co.id/blog/perbandingan-software-grc-integra-vs-modul-erp-bumn</guid>
-      <description>Panduan komprehensif bagi Komite Audit dan Divisi TI BUMN dalam mengevaluasi pemilihan perangkat lunak tata kelola: komparasi 5 dimensi antara platform GRC terdedikasi native SK-5 dengan modul tambahan ERP global.</description>
+      <description>Panduan bagi Komite Audit dan Divisi TI BUMN dalam mengevaluasi pemilihan perangkat lunak tata kelola: komparasi 5 dimensi antara platform GRC terdedikasi native SK-5 dengan modul tambahan ERP global.</description>
       <category>Solusi Digital</category>
       <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
       <pubDate>Sat, 26 Sep 2026 07:00:00 GMT</pubDate>

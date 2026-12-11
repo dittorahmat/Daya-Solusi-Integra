@@ -76,12 +76,12 @@ export const ROUTE_METADATA_MAP: Record<string, RouteMeta> = {
     ogDescription: "Kompilasi definisi resmi, singkatan istilah teknis, dan standar evaluasi pengendalian internal pelaporan keuangan BUMN."
   },
   "/regulasi": {
-    title: "Download SK-5/DKU.MBU/11/2024 & Regulasi ICOFR BUMN | DSI",
-    description: "Unduh naskah resmi SK-5/DKU.MBU/11/2024 PDF, PER-2/MBU/03/2023, POJK 17/2023, dan matriks tanggung jawab Tiga Lini ICOFR BUMN dalam satu direktori.",
+    title: "Download PDF Resmi SK-5/DKU.MBU/11/2024 & Regulasi ICOFR BUMN | DSI",
+    description: "Unduh PDF resmi SK-5/DKU.MBU/11/2024 ICOFR BUMN beserta ringkasan poin wajib, PER-2/MBU/03/2023, POJK 17/2023, dan matriks tanggung jawab Tiga Lini.",
     canonical: "https://dsintegra.co.id/regulasi",
     image: "https://dsintegra.co.id/og-image.jpg",
-    ogTitle: "Pusat Regulasi Pengendalian Internal & Tata Kelola BUMN | Daya Solusi Integra",
-    ogDescription: "Katalog hukum dan pedoman teknis kepatuhan pengendalian internal pelaporan keuangan BUMN Indonesia."
+    ogTitle: "Download PDF Resmi SK-5/DKU.MBU/11/2024 & Regulasi ICOFR BUMN",
+    ogDescription: "Unduh naskah resmi SK-5/DKU.MBU/11/2024 PDF, ringkasan kepatuhan, dan matriks tanggung jawab Tiga Lini ICOFR BUMN."
   },
   "/kalkulator-sampel-toe": {
     title: "Kalkulator Sampel TOE Tabel 22 BUMN | Daya Solusi Integra",

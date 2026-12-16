@@ -149,7 +149,7 @@ export default function App() {
           <Mail className="w-5 h-5" />
         </a>
         <a
-          href="https://wa.me/6285285995234"
+          href="https://wa.me/6281385808284"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Chat WhatsApp Daya Solusi Integra"

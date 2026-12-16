@@ -38,7 +38,7 @@ export const COMPANY_PROFILE: CompanyProfile = {
   addressRegion: "DKI Jakarta",
   postalCode: "12910",
   addressCountry: "ID",
-  phoneCanonical: "+62 852 8599 5234",
+  phoneCanonical: "+62 813 8580 8284",
   phoneNote: "Corporate Whatsapp",
   email: "marketing@dsintegra.co.id",
   hoursPrimary: "Senin - Jumat: 08:30 - 17:30 WIB",

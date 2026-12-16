@@ -1,129 +1,209 @@
-import React from "react";
-import { Mail, Phone, MapPin, ArrowUp } from "lucide-react";
+import React, { useState } from "react";
+import { ArrowRight, CheckCircle2, Globe2, ShieldCheck } from "lucide-react";
 import logoImg from "../../assets/dsi-logo-removebg-preview.png";
+import { COMPANY_PROFILE } from "../data/company";
+import { BdoLogo, ParkerRussellLogo } from "./PartnerLogos";
 
 interface FooterProps {
-  onNavigate?: (path: string) => void;
+  onScrollToSection: (sectionId: string) => void;
 }
 
-export default function Footer({ onNavigate }: FooterProps) {
-  const handleScrollToTop = () => {
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth"
-    });
-  };
+export default function Footer({ onScrollToSection }: FooterProps) {
+  const [newsletterEmail, setNewsletterEmail] = useState("");
+  const [subscribed, setSubscribed] = useState(false);
 
-  const handleLinkClick = (e: React.MouseEvent<HTMLAnchorElement>, path: string) => {
-    if (onNavigate && path.startsWith("/")) {
-      e.preventDefault();
-      onNavigate(path);
+  const handleSubscribe = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (newsletterEmail.trim()) {
+      setSubscribed(true);
+      setNewsletterEmail("");
     }
   };
 
   return (
-    <footer className="bg-white border-t border-slate-200 py-16 text-slate-600 relative">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Top footer row */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 border-b border-slate-200 pb-12" id="footer-top">
+    <footer className="relative bg-[#101828] text-slate-300 pt-16 pb-10 overflow-hidden border-t border-white/10">
+      {/* Subtle Bottom Network Globe Accent */}
+      <svg
+        viewBox="0 0 1200 140"
+        className="absolute bottom-0 left-0 right-0 w-full h-28 opacity-15 pointer-events-none"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path
+          d="M0,120 Q300,20 600,90 T1200,70"
+          fill="none"
+          stroke="#0085f2"
+          strokeWidth="1.5"
+        />
+        <path
+          d="M0,100 Q400,140 800,50 T1200,110"
+          fill="none"
+          stroke="#0972A4"
+          strokeWidth="1"
+        />
+      </svg>
+
+      <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
           
-          {/* Logo block */}
+          {/* Column 1: Company & Address */}
           <div className="md:col-span-5 space-y-4 text-left">
-            <button 
-              className="flex items-center cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/50 rounded-xl p-1 border-none bg-transparent"
-              onClick={handleScrollToTop}
-              aria-label="Daya Solusi Integra - Kembali ke atas"
+            <button
+              type="button"
+              onClick={() => onScrollToSection("hero")}
+              className="inline-block bg-white rounded-xl px-3 py-1.5 cursor-pointer"
+              aria-label="PT Daya Solusi Integra"
             >
-              <img 
-                src={logoImg} 
-                alt="Daya Solusi Integra" 
-                className="h-20 w-auto object-contain transition-transform duration-300 hover:scale-105"
+              <img
+                src={logoImg}
+                alt="PT Daya Solusi Integra"
+                className="h-12 w-auto object-contain"
               />
             </button>
-            <p className="text-xs sm:text-sm text-slate-600 font-normal leading-relaxed max-w-sm">
-              Konsultan TI dan manajemen risiko independen yang menyediakan solusi tata kelola TI, GRC (Governance, Risk, and Compliance), serta implementasi ICOFR untuk BUMN dan Sektor Perbankan.
-            </p>
+
+            <div>
+              <h3 className="text-base font-bold text-white font-display">
+                {COMPANY_PROFILE.legalName}
+              </h3>
+              <p className="text-xs italic text-sky-300 mt-0.5">
+                Strategic Partner of BDO &amp; Parker Russell
+              </p>
+            </div>
+
+            <div className="text-xs text-slate-400 leading-relaxed space-y-1">
+              <div className="font-semibold text-slate-200">Head Office</div>
+              {COMPANY_PROFILE.addressLines.map((line, i) => (
+                <div key={i}>{line}</div>
+              ))}
+            </div>
           </div>
 
-          {/* Quick links block 1 */}
-          <div className="md:col-span-3 space-y-4 text-left">
-            <h4 className="text-xs font-bold text-slate-900 uppercase tracking-wider font-mono">Layanan Kami</h4>
-            <ul className="space-y-2 text-xs">
-              <li><a href="/platform/grc-integra" onClick={(e) => handleLinkClick(e, "/platform/grc-integra")} className="text-amber-700 hover:text-amber-800 font-semibold transition-colors">Platform GRC Integra</a></li>
-              <li><a href="/platform/bpm-workflow-editor" onClick={(e) => handleLinkClick(e, "/platform/bpm-workflow-editor")} className="hover:text-[#0b4596] transition-colors">BPM Workflow Editor</a></li>
-              <li><a href="/kalkulator-sampel-toe" onClick={(e) => handleLinkClick(e, "/kalkulator-sampel-toe")} className="hover:text-[#0b4596] transition-colors">Kalkulator Tabel 22 TOE</a></li>
-              <li><a href="/layanan/icofr-bumn" onClick={(e) => handleLinkClick(e, "/layanan/icofr-bumn")} className="hover:text-[#0b4596] transition-colors">Implementasi ICOFR BUMN</a></li>
-              <li><a href="/layanan/itgc-audit-readiness" onClick={(e) => handleLinkClick(e, "/layanan/itgc-audit-readiness")} className="hover:text-[#0b4596] transition-colors">ITGC & Kesiapan Audit</a></li>
-              <li><a href="/layanan/enterprise-grc" onClick={(e) => handleLinkClick(e, "/layanan/enterprise-grc")} className="hover:text-[#0b4596] transition-colors">Enterprise GRC Framework</a></li>
-              <li><a href="/regulasi" onClick={(e) => handleLinkClick(e, "/regulasi")} className="hover:text-[#0b4596] transition-colors">Pusat Regulasi BUMN</a></li>
-              <li><a href="/toolkit-regulasi" onClick={(e) => handleLinkClick(e, "/toolkit-regulasi")} className="hover:text-[#0b4596] transition-colors">Toolkit &amp; Template SK-5</a></li>
-              <li><a href="/glosarium" onClick={(e) => handleLinkClick(e, "/glosarium")} className="hover:text-[#0b4596] transition-colors">Glosarium ICOFR BUMN</a></li>
-              <li><a href="/asesmen-maturitas" onClick={(e) => handleLinkClick(e, "/asesmen-maturitas")} className="hover:text-[#0b4596] transition-colors">Asesmen Kematangan Mandiri</a></li>
-              <li><a href="/kualifikasi-vendor" onClick={(e) => handleLinkClick(e, "/kualifikasi-vendor")} className="hover:text-[#0b4596] transition-colors">Kualifikasi Vendor &amp; Tender</a></li>
-              <li><a href="/panduan-kak-tor-icofr" onClick={(e) => handleLinkClick(e, "/panduan-kak-tor-icofr")} className="hover:text-[#0b4596] transition-colors">Panduan KAK &amp; TOR BUMN</a></li>
-              <li><a href="/studi-kasus" onClick={(e) => handleLinkClick(e, "/studi-kasus")} className="hover:text-[#0b4596] transition-colors">Studi Kasus &amp; Benchmark</a></li>
-              <li><a href="/temuan-audit-icofr" onClick={(e) => handleLinkClick(e, "/temuan-audit-icofr")} className="text-amber-800 hover:text-amber-900 font-semibold transition-colors">Katalog Temuan Audit &amp; CAP</a></li>
-            </ul>
+          {/* Column 2: Links & Principal Badges */}
+          <div className="md:col-span-3 space-y-6 text-left">
+            <div className="space-y-2.5">
+              <div className="text-xs font-bold uppercase tracking-wider text-slate-200">
+                Navigasi
+              </div>
+              <ul className="space-y-2 text-xs">
+                <li>
+                  <button
+                    type="button"
+                    onClick={() => onScrollToSection("hero")}
+                    className="text-slate-300 hover:text-sky-300 transition-colors cursor-pointer"
+                  >
+                    Beranda
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    onClick={() => onScrollToSection("about")}
+                    className="text-slate-300 hover:text-sky-300 transition-colors cursor-pointer"
+                  >
+                    Tentang Kami
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    onClick={() => onScrollToSection("solutions")}
+                    className="text-slate-300 hover:text-sky-300 transition-colors cursor-pointer"
+                  >
+                    Solusi
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    onClick={() => onScrollToSection("why-dsi")}
+                    className="text-slate-300 hover:text-sky-300 transition-colors cursor-pointer"
+                  >
+                    Keunggulan
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    onClick={() => onScrollToSection("contact-us")}
+                    className="text-slate-300 hover:text-sky-300 transition-colors cursor-pointer"
+                  >
+                    Hubungi Kami
+                  </button>
+                </li>
+              </ul>
+            </div>
+
+            {/* Partner Badges */}
+            <div className="space-y-2 pt-2">
+              <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+                Prinsipal &amp; Produk
+              </div>
+              <div className="flex flex-col gap-2">
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white border border-slate-200 w-fit">
+                  <BdoLogo variant="light" compact />
+                </div>
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white border border-slate-200 w-fit">
+                  <ParkerRussellLogo variant="light" compact />
+                </div>
+              </div>
+            </div>
           </div>
 
-          {/* Quick links block 2 */}
-          <div className="md:col-span-2 space-y-4 text-left">
-            <h4 className="text-xs font-bold text-slate-900 uppercase tracking-wider font-mono">Fokus Sektor</h4>
-            <ul className="space-y-2 text-xs">
-              <li><a href="/sektor-bumn/perbankan" onClick={(e) => handleLinkClick(e, "/sektor-bumn/perbankan")} className="hover:text-[#0b4596] transition-colors">Bank BUMN &amp; Finansial</a></li>
-              <li><a href="/sektor-bumn/infrastruktur-karya" onClick={(e) => handleLinkClick(e, "/sektor-bumn/infrastruktur-karya")} className="hover:text-[#0b4596] transition-colors">Infrastruktur &amp; Karya</a></li>
-              <li><a href="/sektor-bumn/energi-tambang" onClick={(e) => handleLinkClick(e, "/sektor-bumn/energi-tambang")} className="hover:text-[#0b4596] transition-colors">Energi &amp; Holding Tambang</a></li>
-              <li><a href="#clients" className="hover:text-[#0b4596] transition-colors">Auditor Eksternal KAP</a></li>
-            </ul>
-          </div>
+          {/* Column 3: Newsletter & Info */}
+          <div className="md:col-span-4 space-y-5 text-left">
+            <div className="space-y-2">
+              <h4 className="text-sm font-bold text-white font-display">
+                Berlangganan Informasi DSI
+              </h4>
+              <p className="text-xs text-slate-400">
+                Dapatkan update seputar konsultasi IT, GRC Integra, dan ICOFR.
+              </p>
+            </div>
 
-          {/* Back to top scroll button */}
-          <div className="md:col-span-2 flex justify-start md:justify-end items-start">
-            <button
-              onClick={handleScrollToTop}
-              className="p-3 rounded-full bg-slate-100 hover:bg-slate-200 border border-slate-300 text-slate-700 hover:text-slate-900 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/50 shadow-xs"
-              title="Kembali ke atas"
-            >
-              <ArrowUp className="w-5 h-5" />
-            </button>
+            {subscribed ? (
+              <div className="flex items-center gap-2 text-xs text-emerald-300 bg-emerald-950/50 border border-emerald-700/50 px-4 py-3 rounded-lg">
+                <CheckCircle2 className="w-4 h-4 shrink-0" />
+                <span>Terima kasih telah berlangganan pembaruan kami.</span>
+              </div>
+            ) : (
+              <form onSubmit={handleSubscribe} className="flex items-center gap-2">
+                <input
+                  type="email"
+                  required
+                  value={newsletterEmail}
+                  onChange={(e) => setNewsletterEmail(e.target.value)}
+                  placeholder="masukkan email Anda"
+                  aria-label="Email untuk berlangganan"
+                  className="flex-1 bg-white text-slate-900 placeholder-slate-400 text-xs px-4 py-3 rounded-lg focus:outline-none"
+                />
+                <button
+                  type="submit"
+                  aria-label="Kirim langganan"
+                  className="p-3 rounded-lg bg-[#0972A4] hover:bg-[#075982] text-white transition-colors cursor-pointer shrink-0"
+                >
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+              </form>
+            )}
+
+            <div className="pt-2 flex flex-wrap items-center gap-3 text-xs text-slate-400">
+              <span className="inline-flex items-center gap-1.5">
+                <ShieldCheck className="w-4 h-4 text-[#0085f2]" />
+                GRC Integra
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <Globe2 className="w-4 h-4 text-[#0085f2]" />
+                Est. 2026
+              </span>
+            </div>
           </div>
 
         </div>
 
-        {/* Bottom footer row */}
-        <div className="pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500 text-left" id="footer-bottom">
-          <div className="space-y-1">
-            <p>© {new Date().getFullYear()} PT Daya Solusi Integra. Seluruh Hak Cipta Dilindungi Undang-Undang.</p>
-            <p className="font-normal text-xs text-slate-500">
-              COSO®, COBIT®, ISO®, dan standar terkait adalah merek dagang dari masing-masing pemilik lisensi internasional.
-            </p>
-          </div>
-          <div className="flex flex-wrap gap-6 text-xs text-slate-600">
-            <a 
-              href="/tentang-kami" 
-              onClick={(e) => handleLinkClick(e, "/tentang-kami")}
-              className="hover:text-[#0b4596] transition-colors"
-            >
-              Tentang Kami
-            </a>
-            <a 
-              href="/kebijakan-privasi" 
-              onClick={(e) => handleLinkClick(e, "/kebijakan-privasi")}
-              className="hover:text-[#0b4596] transition-colors"
-            >
-              Kebijakan Privasi
-            </a>
-            <a 
-              href="/pernyataan-independensi" 
-              onClick={(e) => handleLinkClick(e, "/pernyataan-independensi")}
-              className="hover:text-[#0b4596] transition-colors"
-            >
-              Pernyataan Independensi
-            </a>
-          </div>
+        {/* Bottom Copyright Bar */}
+        <div className="pt-6 text-center text-xs text-slate-400">
+          Copyright 2026 by {COMPANY_PROFILE.legalName}. All Rights Reserved.
         </div>
-
       </div>
     </footer>
   );

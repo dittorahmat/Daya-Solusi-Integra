@@ -1,382 +1,327 @@
-import React, { useState, useEffect, useRef } from "react";
-import { Menu, X, ArrowRight, MessageSquareCode, ChevronDown, Workflow, Layers } from "lucide-react";
+import React, { useState, useRef, useEffect } from "react";
+import {
+  ChevronDown,
+  Search,
+  Menu,
+  X,
+  Settings,
+  ShieldCheck,
+  Layers,
+  Workflow,
+  Cpu,
+  FileCheck2,
+  BarChart3
+} from "lucide-react";
 import logoImg from "../../assets/dsi-logo-removebg-preview.png";
-import { navigateTo } from "../utils/navigation";
+import { SOLUTIONS_LIST, SolutionItem } from "../data/siteData";
 
 interface HeaderProps {
-  activeTab: string;
-  setActiveTab: (tab: string) => void;
-  onOpenAdvisor: () => void;
+  activeSection: string;
+  onScrollToSection: (sectionId: string) => void;
+  onSelectSolution: (solution: SolutionItem) => void;
 }
 
-export default function Header({ activeTab, setActiveTab, onOpenAdvisor }: HeaderProps) {
-  const [isScrolled, setIsScrolled] = useState(false);
+const ICON_MAP = {
+  ShieldCheck,
+  Layers,
+  Workflow,
+  Cpu,
+  FileCheck2,
+  BarChart3
+};
+
+export default function Header({
+  activeSection,
+  onScrollToSection,
+  onSelectSolution
+}: HeaderProps) {
+  const [isSolutionsOpen, setIsSolutionsOpen] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [isPlatformDropdownOpen, setIsPlatformDropdownOpen] = useState(false);
-  const [isMobilePlatformOpen, setIsMobilePlatformOpen] = useState(false);
-  const dropdownTimeoutRef = useRef<NodeJS.Timeout | null>(null);
-  const mobileDrawerRef = useRef<HTMLDivElement>(null);
+  const [searchQuery, setSearchQuery] = useState("");
+  const [isSearchOpen, setIsSearchOpen] = useState(false);
+  const dropdownTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const searchRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        setIsScrolled(!entry.isIntersecting);
-      },
-      { threshold: 0, rootMargin: "-20px 0px 0px 0px" }
-    );
-
-    const sentinel = document.createElement("div");
-    sentinel.style.position = "absolute";
-    sentinel.style.top = "0";
-    sentinel.style.left = "0";
-    sentinel.style.width = "100%";
-    sentinel.style.height = "1px";
-    sentinel.style.pointerEvents = "none";
-    sentinel.setAttribute("aria-hidden", "true");
-    document.body.prepend(sentinel);
-
-    observer.observe(sentinel);
-
-    return () => {
-      observer.disconnect();
-      sentinel.remove();
+    const handleClickOutside = (e: MouseEvent) => {
+      if (searchRef.current && !searchRef.current.contains(e.target as Node)) {
+        setIsSearchOpen(false);
+      }
     };
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
 
-  // Lock body scroll when mobile menu is open
-  useEffect(() => {
-    if (isMobileMenuOpen) {
-      document.body.classList.add("overflow-hidden");
-    } else {
-      document.body.classList.remove("overflow-hidden");
-    }
-    return () => {
-      document.body.classList.remove("overflow-hidden");
-    };
-  }, [isMobileMenuOpen]);
+  const filteredSolutions = searchQuery.trim()
+    ? SOLUTIONS_LIST.filter(
+        (item) =>
+          item.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+          item.shortDesc.toLowerCase().includes(searchQuery.toLowerCase())
+      )
+    : [];
 
-  // Trap keyboard focus in mobile drawer
-  useEffect(() => {
-    if (isMobileMenuOpen) {
-      const handleKeyDown = (e: KeyboardEvent) => {
-        if (e.key === "Escape") {
-          setIsMobileMenuOpen(false);
-        }
-
-        if (e.key === "Tab" && mobileDrawerRef.current) {
-          const focusableElements = mobileDrawerRef.current.querySelectorAll(
-            'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
-          );
-          const focusable = Array.from(focusableElements) as HTMLElement[];
-          if (focusable.length === 0) return;
-          const first = focusable[0];
-          const last = focusable[focusable.length - 1];
-
-          if (e.shiftKey) {
-            if (document.activeElement === first) {
-              last.focus();
-              e.preventDefault();
-            }
-          } else {
-            if (document.activeElement === last) {
-              first.focus();
-              e.preventDefault();
-            }
-          }
-        }
-      };
-
-      window.addEventListener("keydown", handleKeyDown);
-      return () => {
-        window.removeEventListener("keydown", handleKeyDown);
-      };
-    }
-  }, [isMobileMenuOpen]);
-
-  const navItems = [
-    { id: "hero", label: "Beranda" },
-    { id: "services", label: "Layanan TI & GRC" },
-    { id: "platform", label: "Platform GRC Integra" },
-    { id: "regulasi", label: "Regulasi BUMN" },
-    { id: "kalkulator", label: "Kalkulator Tabel 22" },
-    { id: "glosarium", label: "Glosarium" },
-    { id: "clients", label: "Target Market" },
-    { id: "blog", label: "Artikel & Insight" },
-    { id: "assessment", label: "Asesmen Mandiri" },
-    { id: "contact", label: "Hubungi Kami" }
-  ];
-
-  const handleNavClick = (id: string) => {
-    setActiveTab(id);
+  const handleNav = (sectionId: string) => {
     setIsMobileMenuOpen(false);
-    const element = document.getElementById(id);
-    if (element) {
-      const offset = 80;
-      const elementPosition = element.getBoundingClientRect().top;
-      const offsetPosition = elementPosition + window.pageYOffset - offset;
-      window.scrollTo({
-        top: offsetPosition,
-        behavior: "smooth"
-      });
-    }
+    setIsSolutionsOpen(false);
+    onScrollToSection(sectionId);
   };
 
   return (
     <header
       id="main-header"
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? "bg-white/95 border-b border-slate-200 shadow-xs py-3"
-          : "bg-white border-b border-slate-100 py-4"
-      }`}
+      className="fixed top-0 left-0 right-0 z-50 bg-white border-b border-slate-200 shadow-xs"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between">
-          {/* Logo & Brand */}
-          <button 
-            onClick={() => handleNavClick("hero")}
-            className="flex items-center cursor-pointer group focus:outline-none focus-visible:ring-2 focus-visible:ring-bumn-blue focus-visible:ring-offset-2 focus-visible:ring-offset-white rounded-xl p-1"
-            id="dsi-logo-container"
+        <div className="h-24 flex items-center justify-between gap-4">
+          {/* Left: Official DSI Logo */}
+          <button
+            type="button"
+            onClick={() => handleNav("hero")}
+            className="flex items-center cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0972A4] rounded-lg py-1 shrink-0"
             aria-label="Daya Solusi Integra - Beranda"
           >
-            <img 
-              src={logoImg} 
-              alt="Daya Solusi Integra" 
-              className="h-20 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+            <img
+              src={logoImg}
+              alt="PT Daya Solusi Integra"
+              className="h-20 w-auto object-contain"
             />
           </button>
 
-          {/* Desktop Navigation Links */}
-          <nav className="hidden md:flex items-center gap-1 bg-white border border-slate-200 px-2 py-1.5 rounded-full shadow-2xs" id="desktop-navbar">
-            {navItems.map((item) => {
-              if (item.id === "platform") {
-                return (
-                  <div
-                    key={item.id}
-                    className="relative"
-                    onMouseEnter={() => {
-                      if (dropdownTimeoutRef.current) clearTimeout(dropdownTimeoutRef.current);
-                      setIsPlatformDropdownOpen(true);
-                    }}
-                    onMouseLeave={() => {
-                      dropdownTimeoutRef.current = setTimeout(() => {
-                        setIsPlatformDropdownOpen(false);
-                      }, 200);
-                    }}
-                  >
-                    <button
-                      id={`nav-${item.id}`}
-                      onClick={() => handleNavClick(item.id)}
-                      className={`px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 inline-flex items-center gap-1.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-bumn-blue focus-visible:ring-offset-2 focus-visible:ring-offset-white ${
-                        activeTab === item.id
-                          ? "bg-bumn-blue text-white shadow-xs font-semibold"
-                          : "text-slate-600 hover:text-bumn-blue hover:bg-blue-50/60"
-                      }`}
-                    >
-                      <span>{item.label}</span>
-                      <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${isPlatformDropdownOpen ? "rotate-180" : ""} ${activeTab === item.id ? "text-white" : "text-slate-500"}`} />
-                    </button>
+          {/* Center: Uppercase Navigation Links (Jedi.id Structure) */}
+          <nav
+            className="hidden lg:flex items-center gap-7"
+            aria-label="Navigasi Utama"
+          >
+            <button
+              type="button"
+              onClick={() => handleNav("hero")}
+              className={`text-sm font-bold tracking-wide uppercase transition-colors cursor-pointer ${
+                activeSection === "hero"
+                  ? "text-[#0972A4]"
+                  : "text-[#1D2939] hover:text-[#0972A4]"
+              }`}
+            >
+              BERANDA
+            </button>
 
-                    {/* Platform Dropdown Menu */}
-                    {isPlatformDropdownOpen && (
-                      <div className="absolute top-full left-0 mt-2 w-72 rounded-xl bg-white border border-slate-200 shadow-xl p-2 z-50 animate-in fade-in slide-in-from-top-2 duration-150">
-                        <a
-                          href="/platform/grc-integra"
-                          onClick={(e) => {
-                            e.preventDefault();
-                            setIsPlatformDropdownOpen(false);
-                            navigateTo('/platform/grc-integra');
-                          }}
-                          className="flex items-start gap-3 p-2.5 rounded-lg hover:bg-slate-50 transition-colors group"
-                        >
-                          <div className="p-2 rounded bg-blue-50 border border-blue-200 text-bumn-blue group-hover:text-blue-700 shrink-0">
-                            <Layers className="w-4 h-4" />
-                          </div>
-                          <div>
-                            <div className="text-xs font-semibold text-slate-900 group-hover:text-[#0b4596] transition-colors">
-                              Ringkasan Platform GRC Integra
-                            </div>
-                            <div className="text-[11px] text-slate-500 leading-snug mt-0.5">
-                              Platform siklus hidup ICOFR BUMN berbasis SK-5
-                            </div>
-                          </div>
-                        </a>
+            <button
+              type="button"
+              onClick={() => handleNav("about")}
+              className={`text-sm font-bold tracking-wide uppercase transition-colors cursor-pointer ${
+                activeSection === "about"
+                  ? "text-[#0972A4]"
+                  : "text-[#1D2939] hover:text-[#0972A4]"
+              }`}
+            >
+              TENTANG
+            </button>
 
-                        <a
-                          href="/platform/bpm-workflow-editor"
-                          onClick={(e) => {
-                            e.preventDefault();
-                            setIsPlatformDropdownOpen(false);
-                            navigateTo('/platform/bpm-workflow-editor');
-                          }}
-                          className="flex items-start gap-3 p-2.5 rounded-lg hover:bg-slate-50 transition-colors group mt-1"
-                        >
-                          <div className="p-2 rounded bg-blue-50 border border-blue-200 text-bumn-blue group-hover:text-blue-700 shrink-0">
-                            <Workflow className="w-4 h-4" />
-                          </div>
-                          <div>
-                            <div className="text-xs font-semibold text-slate-900 group-hover:text-[#0b4596] transition-colors flex items-center gap-1.5">
-                              <span>BPM Workflow Editor</span>
-                              <span className="text-[9px] px-1.5 py-0.2 rounded bg-blue-100 border border-blue-300 text-bumn-blue font-mono">
-                                Baru
-                              </span>
-                            </div>
-                            <div className="text-[11px] text-slate-500 leading-snug mt-0.5">
-                              Desain SOP native web rasa Visio & auto-draw file
-                            </div>
-                          </div>
-                        </a>
-                      </div>
-                    )}
-                  </div>
-                );
-              }
-
-              return (
-                <button
-                  key={item.id}
-                  id={`nav-${item.id}`}
-                  onClick={() => handleNavClick(item.id)}
-                  className={`px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-bumn-blue focus-visible:ring-offset-2 focus-visible:ring-offset-white ${
-                    activeTab === item.id
-                      ? "bg-bumn-blue text-white shadow-xs font-semibold"
-                      : "text-slate-600 hover:text-bumn-blue hover:bg-blue-50/60"
+            {/* Solutions Mega Dropdown */}
+            <div
+              className="relative"
+              onMouseEnter={() => {
+                if (dropdownTimerRef.current) clearTimeout(dropdownTimerRef.current);
+                setIsSolutionsOpen(true);
+              }}
+              onMouseLeave={() => {
+                dropdownTimerRef.current = setTimeout(() => {
+                  setIsSolutionsOpen(false);
+                }, 180);
+              }}
+            >
+              <button
+                type="button"
+                onClick={() => handleNav("solutions")}
+                className={`inline-flex items-center gap-1 text-sm font-bold tracking-wide uppercase transition-colors cursor-pointer py-2 ${
+                  activeSection === "solutions" || isSolutionsOpen
+                    ? "text-[#0972A4]"
+                    : "text-[#1D2939] hover:text-[#0972A4]"
+                }`}
+              >
+                <span>SOLUSI</span>
+                <ChevronDown
+                  className={`w-4 h-4 transition-transform duration-200 ${
+                    isSolutionsOpen ? "rotate-180" : ""
                   }`}
-                >
-                  {item.label}
-                </button>
-              );
-            })}
+                />
+              </button>
+
+              {isSolutionsOpen && (
+                <div className="absolute top-full left-1/2 -translate-x-1/2 mt-1 w-[560px] bg-white rounded-2xl border border-slate-200 shadow-2xl p-5 z-50">
+                  <div className="grid grid-cols-2 gap-3">
+                    {SOLUTIONS_LIST.map((item) => {
+                      const IconComponent = ICON_MAP[item.iconName];
+                      return (
+                        <button
+                          key={item.id}
+                          type="button"
+                          onClick={() => {
+                            setIsSolutionsOpen(false);
+                            onSelectSolution(item);
+                          }}
+                          className="flex items-start gap-3 p-3 rounded-xl text-left hover:bg-slate-50 border border-transparent hover:border-slate-200 transition-all cursor-pointer group"
+                        >
+                          <div className="p-2 rounded-lg bg-slate-100 text-[#1D2939] group-hover:text-[#0972A4] group-hover:bg-sky-50 shrink-0 transition-colors">
+                            <IconComponent className="w-5 h-5" />
+                          </div>
+                          <div>
+                            <div className="text-xs font-bold text-[#1D2939] group-hover:text-[#0972A4] leading-snug">
+                              {item.title}
+                            </div>
+                            <div className="text-[11px] text-slate-500 line-clamp-2 mt-0.5 leading-snug">
+                              {item.shortDesc}
+                            </div>
+                          </div>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+            </div>
+
+            <button
+              type="button"
+              onClick={() => handleNav("why-dsi")}
+              className={`text-sm font-bold tracking-wide uppercase transition-colors cursor-pointer ${
+                activeSection === "why-dsi"
+                  ? "text-[#0972A4]"
+                  : "text-[#1D2939] hover:text-[#0972A4]"
+              }`}
+            >
+              KEUNGGULAN
+            </button>
           </nav>
 
-          {/* Extra CTAs */}
-          <div className="hidden lg:flex items-center gap-3" id="header-cta-group">
+          {/* Right Utility Controls (Search, Contact CTA, ID & DSI Care) */}
+          <div className="hidden lg:flex items-center gap-3">
+            {/* Search Input */}
+            <div className="relative" ref={searchRef}>
+              <div className="flex items-center bg-slate-100 border border-slate-200 rounded-full px-3.5 py-2 w-44 focus-within:w-56 focus-within:border-[#0972A4] focus-within:bg-white transition-all">
+                <Search className="w-4 h-4 text-slate-500 shrink-0 mr-2" />
+                <input
+                  type="text"
+                  value={searchQuery}
+                  onChange={(e) => {
+                    setSearchQuery(e.target.value);
+                    setIsSearchOpen(true);
+                  }}
+                  onFocus={() => setIsSearchOpen(true)}
+                  placeholder="Cari solusi..."
+                  aria-label="Cari solusi layanan"
+                  className="bg-transparent text-xs text-slate-800 placeholder-slate-500 focus:outline-none w-full"
+                />
+              </div>
+
+              {isSearchOpen && searchQuery.trim().length > 0 && (
+                <div className="absolute right-0 mt-2 w-72 bg-white border border-slate-200 rounded-xl shadow-xl p-2 z-50">
+                  {filteredSolutions.length > 0 ? (
+                    filteredSolutions.map((sol) => (
+                      <button
+                        key={sol.id}
+                        type="button"
+                        onClick={() => {
+                          setSearchQuery("");
+                          setIsSearchOpen(false);
+                          onSelectSolution(sol);
+                        }}
+                        className="w-full text-left px-3 py-2 rounded-lg hover:bg-slate-50 text-xs font-semibold text-slate-800 hover:text-[#0972A4] cursor-pointer block"
+                      >
+                        {sol.title}
+                      </button>
+                    ))
+                  ) : (
+                    <div className="px-3 py-2 text-xs text-slate-500">
+                      Solusi tidak ditemukan.
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
+
+            {/* Solid Ocean Blue Contact Us CTA */}
             <button
-              id="header-ai-chat-btn"
-              onClick={onOpenAdvisor}
-              className="flex items-center gap-2 px-4 py-2 text-sm font-semibold text-[#0b4596] hover:text-blue-800 border border-blue-200 hover:border-blue-300 bg-blue-50/60 rounded-xl transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-bumn-blue"
+              type="button"
+              onClick={() => handleNav("contact-us")}
+              className="px-5 py-2.5 rounded-lg bg-[#0972A4] hover:bg-[#075982] text-white text-xs font-bold tracking-wide transition-colors cursor-pointer shrink-0 shadow-xs"
             >
-              <MessageSquareCode className="w-4 h-4" />
-              <span>AI IT & GRC Consultant</span>
-              <kbd className="inline-block font-mono text-xs bg-white text-slate-600 px-1.5 py-0.5 rounded border border-slate-200 ml-1">Ctrl+/</kbd>
+              Hubungi Kami
             </button>
+
+            {/* ID Language Badge */}
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-xs font-bold text-slate-700 shrink-0">
+              <span className="w-3.5 h-3.5 rounded-full overflow-hidden border border-slate-300 flex flex-col shrink-0">
+                <span className="h-1/2 w-full bg-[#CE1126]" />
+                <span className="h-1/2 w-full bg-white" />
+              </span>
+              <span>ID</span>
+            </div>
+
+            {/* DSI Care Badge */}
             <button
-              id="header-cta-btn"
-              onClick={() => handleNavClick("assessment")}
-              className="flex items-center gap-2 px-4.5 py-2 text-sm font-semibold text-white bg-[#0b4596] hover:bg-blue-800 rounded-xl transition-all duration-200 shadow-xs focus:outline-none focus-visible:ring-2 focus-visible:ring-bumn-blue"
+              type="button"
+              onClick={() => handleNav("contact-us")}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#0972A4]/30 bg-sky-50 text-[#0972A4] text-[11px] font-bold tracking-wider uppercase hover:bg-sky-100 transition-colors cursor-pointer shrink-0"
+              title="Dukungan Klien DSI Care"
             >
-              Mulai Asesmen
-              <ArrowRight className="w-4 h-4" />
+              <Settings className="w-3.5 h-3.5" />
+              <span>DSI CARE</span>
             </button>
           </div>
 
-          {/* Mobile Menu Button */}
-          <div className="md:hidden">
+          {/* Mobile Menu Toggle */}
+          <div className="lg:hidden">
             <button
-              id="mobile-menu-toggle"
+              type="button"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="p-2 text-slate-700 hover:text-slate-900 bg-slate-100 border border-slate-200 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-bumn-blue"
+              aria-label="Toggle Menu"
+              className="p-2.5 rounded-lg bg-slate-100 border border-slate-200 text-slate-700 hover:text-[#0972A4] cursor-pointer"
             >
-              {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              {isMobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
           </div>
         </div>
       </div>
 
-      {/* Mobile Drawer Menu */}
+      {/* Mobile Drawer */}
       {isMobileMenuOpen && (
-        <div 
-          ref={mobileDrawerRef}
-          className="md:hidden absolute top-full left-0 right-0 bg-white border-b border-slate-200 shadow-xl animate-in slide-in-from-top-4 duration-200 max-h-[calc(100vh-80px)] overflow-y-auto" 
-          id="mobile-drawer"
-        >
-          <div className="px-4 pt-3 pb-6 space-y-2">
-            {navItems.map((item) => {
-              if (item.id === "platform") {
-                return (
-                  <div key={item.id} className="space-y-1">
-                    <button
-                      id={`mobile-nav-${item.id}`}
-                      onClick={() => setIsMobilePlatformOpen(!isMobilePlatformOpen)}
-                      className={`w-full flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-bumn-gold ${
-                        activeTab === item.id
-                          ? "bg-bumn-blue text-white font-semibold"
-                          : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
-                      }`}
-                    >
-                      <span>{item.label}</span>
-                      <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${isMobilePlatformOpen ? "rotate-180" : ""}`} />
-                    </button>
-
-                    {isMobilePlatformOpen && (
-                      <div className="pl-4 pr-1 py-1 space-y-1">
-                        <button
-                          onClick={() => {
-                            setIsMobileMenuOpen(false);
-                            navigateTo('/platform/grc-integra');
-                          }}
-                          className="w-full text-left p-2.5 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-800 hover:text-[#0b4596] flex items-center gap-2"
-                        >
-                          <Layers className="w-3.5 h-3.5 text-blue-600 shrink-0" />
-                          <span>Ringkasan Platform GRC Integra</span>
-                        </button>
-                        <button
-                          onClick={() => {
-                            setIsMobileMenuOpen(false);
-                            navigateTo('/platform/bpm-workflow-editor');
-                          }}
-                          className="w-full text-left p-2.5 rounded-lg bg-blue-50 border border-blue-200 text-xs text-blue-900 hover:text-blue-700 flex items-center justify-between"
-                        >
-                          <span className="flex items-center gap-2">
-                            <Workflow className="w-3.5 h-3.5 text-blue-600 shrink-0" />
-                            <span>BPM Workflow Editor</span>
-                          </span>
-                          <span className="text-[9px] px-1.5 py-0.2 rounded bg-blue-100 text-blue-800 font-mono font-medium">
-                            Baru
-                          </span>
-                        </button>
-                      </div>
-                    )}
-                  </div>
-                );
-              }
-
-              return (
-                <button
-                  key={item.id}
-                  id={`mobile-nav-${item.id}`}
-                  onClick={() => handleNavClick(item.id)}
-                  className={`block w-full text-left px-4 py-3 rounded-xl text-base font-medium transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-bumn-gold ${
-                    activeTab === item.id
-                      ? "bg-bumn-blue text-white font-semibold"
-                      : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
-                  }`}
-                >
-                  {item.label}
-                </button>
-              );
-            })}
-            <div className="pt-3 border-t border-slate-200 flex flex-col gap-2.5">
-              <button
-                id="mobile-ai-chat-btn"
-                onClick={() => {
-                  setIsMobileMenuOpen(false);
-                  onOpenAdvisor();
-                }}
-                className="flex items-center justify-center gap-2 w-full py-2.5 px-3.5 rounded-xl text-xs font-semibold text-[#0b4596] bg-blue-50 border border-blue-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-bumn-gold"
-              >
-                <MessageSquareCode className="w-4 h-4 shrink-0" />
-                AI IT & GRC Consultant
-              </button>
-              <button
-                id="mobile-assessment-btn"
-                onClick={() => handleNavClick("assessment")}
-                className="flex items-center justify-center gap-2 w-full py-2.5 px-3.5 rounded-xl text-xs font-semibold text-white bg-[#0b4596] hover:bg-blue-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-bumn-blue"
-              >
-                Mulai Asesmen Mandiri
-                <ArrowRight className="w-4 h-4 shrink-0" />
-              </button>
-            </div>
+        <div className="lg:hidden bg-white border-t border-slate-200 shadow-lg px-4 py-4 space-y-2">
+          <button
+            type="button"
+            onClick={() => handleNav("hero")}
+            className="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-bold text-[#1D2939] hover:bg-slate-50 hover:text-[#0972A4]"
+          >
+            BERANDA
+          </button>
+          <button
+            type="button"
+            onClick={() => handleNav("about")}
+            className="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-bold text-[#1D2939] hover:bg-slate-50 hover:text-[#0972A4]"
+          >
+            TENTANG
+          </button>
+          <button
+            type="button"
+            onClick={() => handleNav("solutions")}
+            className="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-bold text-[#1D2939] hover:bg-slate-50 hover:text-[#0972A4]"
+          >
+            SOLUSI
+          </button>
+          <button
+            type="button"
+            onClick={() => handleNav("why-dsi")}
+            className="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-bold text-[#1D2939] hover:bg-slate-50 hover:text-[#0972A4]"
+          >
+            KEUNGGULAN
+          </button>
+          <div className="pt-2 border-t border-slate-200">
+            <button
+              type="button"
+              onClick={() => handleNav("contact-us")}
+              className="w-full py-3 rounded-lg bg-[#0972A4] hover:bg-[#075982] text-white text-sm font-bold text-center cursor-pointer"
+            >
+              Hubungi Kami
+            </button>
           </div>
         </div>
       )}

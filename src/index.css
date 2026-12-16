@@ -1,48 +1,42 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
 @import "tailwindcss";
 
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Space Grotesk", sans-serif;
+  --font-display: "Barlow", "Inter", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
-  
-  --color-bumn-blue: #0b4596;
-  --color-bumn-navy: #0d1e3d;
-  --color-bumn-gold: #9a7318;
+
+  --color-jedi-blue: #0972A4;
+  --color-jedi-blue-dark: #075982;
+  --color-jedi-cyan: #0085f2;
+  --color-jedi-navy: #050C1B;
+  --color-jedi-footer: #101828;
+  --color-bumn-blue: #0972A4;
+  --color-bumn-navy: #050C1B;
+  --color-bumn-gold: #cca43b;
   --color-border-thin: #e2e8f0;
   --color-border-focus: #cbd5e1;
 }
 
-/* Custom styles and smooth animations */
 html {
   scroll-behavior: smooth;
 }
 
 body {
   background-color: #ffffff;
-  color: #0f172a;
+  color: #1D2939;
   font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
 }
 
-/* Solid architectural panels for corporate authority (Anti-AI Slop) */
-.glass-panel {
-  background: #ffffff;
-  border: 1px solid var(--color-border-thin);
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
 }
 
-.glass-panel-light {
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
+h1, h2, h3 {
+  text-wrap: balance;
 }
 
-.glass-panel-hover:hover {
-  background: #ffffff;
-  border-color: var(--color-bumn-blue);
-  box-shadow: 0 4px 16px -2px rgba(11, 69, 150, 0.08);
-  transform: translateY(-2px);
-}
-
-/* Custom scrollbars */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
@@ -58,106 +52,5 @@ body {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #334155;
+  background: #64748b;
 }
-
-/* Typography elements */
-h1, h2, h3, h4, .font-display {
-  font-family: var(--font-display);
-}
-
-h1, h2, h3 {
-  text-wrap: balance;
-}
-
-/* Stagger entrance animations */
-@keyframes fade-slide-up {
-  from {
-    opacity: 0;
-    transform: translateY(24px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.stagger-card {
-  opacity: 0;
-  transform: translateY(24px);
-}
-
-.animate-in .stagger-card {
-  animation: fade-slide-up 600ms cubic-bezier(0.25, 1, 0.5, 1) forwards;
-  animation-delay: var(--delay, 0ms);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .stagger-card {
-    opacity: 1 !important;
-    transform: none !important;
-    animation: none !important;
-  }
-  .animate-in .stagger-card {
-    animation: none !important;
-  }
-}
-
-/* Print-optimized styling for maturity scorecard board presentation exports */
-@media print {
-  body {
-    background: white !important;
-    color: black !important;
-  }
-  
-  /* Hide non-printable interface elements */
-  #main-header,
-  #floating-ai-trigger,
-  #ai-advisor-drawer,
-  #hero,
-  #services,
-  #clients,
-  #contact,
-  footer,
-  #restart-assessment-btn,
-  #starter-queries,
-  #advisor-context-selector,
-  .flex-col.items-center.justify-center.space-y-6 > div:not(#ai-report-display) {
-    display: none !important;
-  }
-
-  /* Expand the assessment report to cover full width */
-  #assessment {
-    padding: 0 !important;
-    background: transparent !important;
-    border: none !important;
-  }
-  
-  #assessment-wizard {
-    background: transparent !important;
-    border: none !important;
-    box-shadow: none !important;
-    min-height: auto !important;
-  }
-  
-  #step-results {
-    padding: 0 !important;
-  }
-  
-  #ai-report-display {
-    border: none !important;
-    padding-top: 0 !important;
-    margin-top: 0 !important;
-  }
-  
-  /* Dark text color adjustments for printing contrast */
-  h3, h4, span, p, li, strong {
-    color: #0b0f19 !important;
-  }
-  
-  .prose {
-    color: var(--color-border-focus) !important;
-    max-width: 100% !important;
-  }
-}
-

@@ -6,9 +6,22 @@ import { BdoLogo, ParkerRussellLogo, GrcIntegraLogo } from "./PartnerLogos";
 
 interface FooterProps {
   onScrollToSection: (sectionId: string) => void;
+  onNavigate?: (path: string) => void;
 }
 
-export default function Footer({ onScrollToSection }: FooterProps) {
+const CONTENT_LINKS = [
+  { label: "Blog & Riset ICOFR", href: "/blog" },
+  { label: "Glosarium BUMN", href: "/glosarium" },
+  { label: "Pusat Regulasi SK-5", href: "/regulasi" },
+  { label: "Toolkit Regulasi", href: "/toolkit-regulasi" },
+  { label: "Kalkulator Sampel TOE", href: "/kalkulator-sampel-toe" },
+  { label: "Asesmen Maturitas", href: "/asesmen-maturitas" },
+  { label: "Layanan ICOFR BUMN", href: "/layanan/icofr-bumn" },
+  { label: "Platform GRC Integra", href: "/platform/grc-integra" },
+  { label: "Studi Kasus", href: "/studi-kasus" },
+];
+
+export default function Footer({ onScrollToSection, onNavigate }: FooterProps) {
   const [newsletterEmail, setNewsletterEmail] = useState("");
   const [subscribed, setSubscribed] = useState(false);
 
@@ -130,6 +143,31 @@ export default function Footer({ onScrollToSection }: FooterProps) {
                     Hubungi Kami
                   </button>
                 </li>
+              </ul>
+            </div>
+
+            {/* Pusat Pengetahuan & Layanan */}
+            <div className="space-y-2.5 pt-2">
+              <div className="text-xs font-bold uppercase tracking-wider text-slate-200">
+                Pusat Pengetahuan &amp; Layanan
+              </div>
+              <ul className="space-y-1.5 text-xs">
+                {CONTENT_LINKS.map((item) => (
+                  <li key={item.href}>
+                    <a
+                      href={item.href}
+                      onClick={(e) => {
+                        if (onNavigate) {
+                          e.preventDefault();
+                          onNavigate(item.href);
+                        }
+                      }}
+                      className="text-slate-300 hover:text-sky-300 transition-colors"
+                    >
+                      {item.label}
+                    </a>
+                  </li>
+                ))}
               </ul>
             </div>
 

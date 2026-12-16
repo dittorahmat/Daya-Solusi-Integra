@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Daya Solusi Integra : Knowledge Base GRC &amp; Regulasi ICOFR BUMN</title>
+    <link>https://dsintegra.co.id/blog</link>
+    <description>Artikel otoritatif tata kelola, audit ITGC, metodologi sampling TOE SK-5, dan platform software GRC Integra untuk BUMN Indonesia.</description>
+    <language>id-ID</language>
+    <lastBuildDate>Fri, 11 Dec 2026 00:13:37 GMT</lastBuildDate>
+    <atom:link href="https://dsintegra.co.id/feed.xml" rel="self" type="application/rss+xml" />
+    <image>
+      <url>https://dsintegra.co.id/og-image.jpg</url>
+      <title>Daya Solusi Integra</title>
+      <link>https://dsintegra.co.id/</link>
+    </image>
+    <item>
+      <title>Analisis Komparatif: Memilih Software GRC BUMN antara Platform Global vs Platform Terlokalisasi Regulasi Indonesia</title>
+      <link>https://dsintegra.co.id/blog/alternatif-software-grc-global-bumn</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/alternatif-software-grc-global-bumn</guid>
+      <description>Evaluasi strategis bagi Direksi TI dan Komite Audit BUMN: membedah Total Cost of Ownership (TCO), kedaulatan data UU PDP, dan kepatuhan native SK-5 antara perangkat lunak GRC global dengan platform lokal terdedikasi.</description>
+      <category>Solusi Digital</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Sat, 26 Sep 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Apa Itu ICOFR BUMN? Pengertian, Fungsi &amp; Mandat SK-5/DKU.MBU/11/2024</title>
+      <link>https://dsintegra.co.id/blog/apa-itu-icofr-bumn-fungsi-regulasi-sk5</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/apa-itu-icofr-bumn-fungsi-regulasi-sk5</guid>
+      <description>ICOFR BUMN adalah sistem pengendalian internal pelaporan keuangan berbasis COSO. Pahami fungsi strategisnya bagi Direksi dan mandat resmi SK-5/DKU.MBU/11/2024.</description>
+      <category>Regulasi &amp; Standar</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Fri, 25 Sep 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bedah Juknis SK-5/DKU.MBU/11/2024: Penjelasan 11 Lampiran Wajib ICOFR BUMN dan Timeline Kepatuhan</title>
+      <link>https://dsintegra.co.id/blog/bedah-juknis-sk5-dku-mbu-11-2024-icofr-bumn</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/bedah-juknis-sk5-dku-mbu-11-2024-icofr-bumn</guid>
+      <description>Penjelasan lengkap petunjuk teknis Surat Keputusan Kementerian BUMN Nomor SK-5/DKU.MBU/11/2024: rincian 11 lampiran wajib dari pemetaan BPM, matriks RCM, formula sampel Tabel 22, hingga format asersi direksi.</description>
+      <category>Regulasi &amp; Standar</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Sun, 18 Oct 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Contoh RCM Pengadaan BUMN: Matriks Risiko Kontrol untuk Uji TOD dan TOE</title>
+      <link>https://dsintegra.co.id/blog/contoh-rcm-siklus-pengadaan-bumn-tod-toe</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/contoh-rcm-siklus-pengadaan-bumn-tod-toe</guid>
+      <description>Contoh RCM pengadaan BUMN lengkap untuk uji TOD dan TOE. Pelajari perbedaan TOD dan TOE adalah pengujian desain vs efektivitas operasi, pemetaan risiko P2P, serta sampel Tabel 22.</description>
+      <category>Panduan Teknis</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Fri, 02 Oct 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Mengukur Efektivitas ICOFR dalam Mencegah Kecurangan Keuangan di BUMN</title>
+      <link>https://dsintegra.co.id/blog/efektivitas-icofr-mencegah-fraud-bumn</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/efektivitas-icofr-mencegah-fraud-bumn</guid>
+      <description>Bagaimana kerangka kerja COSO Internal Control dan juknis SK-5/DKU.MBU/11/2024 membantu BUMN mendeteksi celah kecurangan laporan keuangan sejak dini.</description>
+      <category>Tata Kelola &amp; GRC</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Wed, 05 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Evaluasi Penawaran Teknis ICOFR Bobot 70/30: Matriks Skor &amp; Simulasi</title>
+      <link>https://dsintegra.co.id/blog/evaluasi-penawaran-teknis-icofr-bobot-70-30</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/evaluasi-penawaran-teknis-icofr-bobot-70-30</guid>
+      <description>Cara menilai penawaran teknis konsultan ICOFR dengan QCBS 70/30: tabel kriteria dan bobot, formula konversi nilai biaya, simulasi tiga penawar, ambang kelulusan, dan lima kesalahan panitia yang memicu sanggahan.</description>
+      <category>Pengadaan &amp; Tender</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Sun, 11 Oct 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>7 Fitur Kunci Aplikasi ICOFR Terbaik untuk Uji Pengendalian BUMN Sesuai Regulasi SK-5</title>
+      <link>https://dsintegra.co.id/blog/fitur-kunci-aplikasi-icofr-bumn</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/fitur-kunci-aplikasi-icofr-bumn</guid>
+      <description>Pelajari fitur aplikasi ICOFR yang wajib ada untuk mendukung uji pengendalian internal BUMN: dari pemetaan BPM Lampiran 3, validasi Lini 2, kalkulator sampel Tabel 22, hingga asersi digital QR Code.</description>
+      <category>Solusi Digital</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Fri, 25 Sep 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Harga Jasa Implementasi ICOFR BUMN 2026: Breakdown Budget &amp; Faktor Penentu</title>
+      <link>https://dsintegra.co.id/blog/harga-jasa-implementasi-icofr-bumn-2026</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/harga-jasa-implementasi-icofr-bumn-2026</guid>
+      <description>Bedah komponen harga jasa konsultan ICOFR BUMN 2026: tarif orang-bulan per peran, lisensi platform GRC, simulasi budget satu tahun buku, lima faktor penentu harga, dan jebakan underpricing yang merusak kualitas pengujian.</description>
+      <category>Pengadaan &amp; Tender</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Sun, 11 Oct 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Manfaat Aplikasi ICOFR Dibandingkan Spreadsheet untuk Efisiensi dan Akuntabilitas Audit BUMN</title>
+      <link>https://dsintegra.co.id/blog/manfaat-aplikasi-icofr-bumn-spreadsheet</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/manfaat-aplikasi-icofr-bumn-spreadsheet</guid>
+      <description>Ketahui 6 manfaat utama aplikasi ICOFR terintegrasi dibanding lembar kerja spreadsheet manual: efisiensi audit hingga 70 persen, eliminasi human error, kepatuhan regulasi SK-5, dan audit trail tak terbantahkan.</description>
+      <category>Solusi Digital</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Fri, 25 Sep 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Panduan Audit ITGC dan ITAC BUMN: Metodologi Pengujian ERP, Kontrol Otomatis, dan Kepatuhan SK-5</title>
+      <link>https://dsintegra.co.id/blog/panduan-audit-itgc-itac-bumn-pengujian-erp-sk5</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/panduan-audit-itgc-itac-bumn-pengujian-erp-sk5</guid>
+      <description>Apa itu ITGC dan ITAC dalam audit BUMN? Panduan teknis pengujian IT General Controls dan IT Application Controls pada ERP SAP/Oracle: checklist 4 domain, mitigasi SoD, 3-way matching, dan kepatuhan SK-5.</description>
+      <category>Tata Kelola &amp; Kepatuhan</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Sat, 24 Oct 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Compensating Control Adalah: Panduan Mitigasi Defisiensi Kontrol dan Konflik SoD BUMN Sesuai SK-5</title>
+      <link>https://dsintegra.co.id/blog/panduan-compensating-control-icofr-bumn</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/panduan-compensating-control-icofr-bumn</guid>
+      <description>Pahami apa itu compensating control, kapan kontrol kompensasi sah digunakan dalam audit ICOFR BUMN, serta contoh matriks mitigasi defisiensi kontrol dan konflik SoD ERP sesuai standar SK-5.</description>
+      <category>Metodologi Audit</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Sat, 31 Oct 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Control Deficiency Adalah Celah Pengendalian Internal BUMN: Definisi, Tingkatan, dan Cara Remediasi SK-5</title>
+      <link>https://dsintegra.co.id/blog/panduan-control-deficiency-icofr-bumn</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/panduan-control-deficiency-icofr-bumn</guid>
+      <description>Pahami apa itu control deficiency dalam ICOFR BUMN: perbedaan mendasar dengan significant deficiency dan material weakness, matriks agregasi temuan, serta langkah remediasi sesuai juknis SK-5/DKU.MBU/11/2024.</description>
+      <category>Metodologi Audit</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Sun, 01 Nov 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Panduan Evaluasi Degree of Deficiency (DoD) ICOFR SK-5 BUMN: Matriks dan Kertas Kerja</title>
+      <link>https://dsintegra.co.id/blog/panduan-evaluasi-degree-of-deficiency-dod-icofr-sk5</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/panduan-evaluasi-degree-of-deficiency-dod-icofr-sk5</guid>
+      <description>Panduan lengkap penentuan Degree of Deficiency (DoD) ICOFR berdasarkan SK-5/DKU.MBU/11/2024: evaluasi Likelihood vs Magnitude, agregasi temuan, kertas kerja Lampiran 10, dan matriks pelaporan ke Direksi serta Komite Audit.</description>
+      <category>Tata Kelola &amp; GRC</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Mon, 09 Nov 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Panduan Menyusun HPS Pengadaan Konsultan ICOFR &amp; Software GRC BUMN</title>
+      <link>https://dsintegra.co.id/blog/panduan-hps-pengadaan-icofr-bumn</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/panduan-hps-pengadaan-icofr-bumn</guid>
+      <description>Metodologi estimasi Harga Perkiraan Sendiri (HPS) untuk pengadaan pendampingan ICOFR dan software GRC BUMN: komponen orang-bulan tenaga ahli, lisensi platform, serta jebakan underpricing yang memicu gagal lelang.</description>
+      <category>Pengadaan &amp; Tender</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Mon, 28 Sep 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Panduan Penerapan Framework ISO 31000:2018 untuk Manajemen Risiko BUMN</title>
+      <link>https://dsintegra.co.id/blog/panduan-iso-31000-bumn-keuangan</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/panduan-iso-31000-bumn-keuangan</guid>
+      <description>Langkah taktis bagi direksi dan komite risiko BUMN dalam mengintegrasikan Risk Appetite Statement (RAS) ISO 31000:2018 dengan kerangka pengendalian ICOFR.</description>
+      <category>Manajemen Risiko (ISO 31000)</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Mon, 10 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Panduan Pemetaan Proses Bisnis dan Flowchart SOP BUMN Sesuai Mandat SK-5</title>
+      <link>https://dsintegra.co.id/blog/panduan-pemetaan-proses-bisnis-sop-flowchart-bumn</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/panduan-pemetaan-proses-bisnis-sop-flowchart-bumn</guid>
+      <description>Pelajari cara menyusun diagram alir SOP dan flowchart proses bisnis BUMN berstandar BPMN 2.0 sesuai Lampiran 3 SK-5: dari pemilihan notasi baku, sinkronisasi RCM, hingga migrasi dokumen eksisting.</description>
+      <category>Tata Kelola &amp; Kepatuhan</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Sat, 26 Sep 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Panduan Pengujian Pengendalian IPE dan MRC Sesuai Juknis SK-5 BUMN</title>
+      <link>https://dsintegra.co.id/blog/panduan-pengujian-pengendalian-ipe-mrc-icofr-bumn</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/panduan-pengujian-pengendalian-ipe-mrc-icofr-bumn</guid>
+      <description>Panduan teknis pengujian Information Produced by Entity (IPE) dan Management Review Controls (MRC) berdasarkan SK-5/DKU.MBU/11/2024: validasi kelengkapan &amp; akurasi data ERP, spreadsheet EUC, serta reviu pertimbangan manajemen.</description>
+      <category>Tata Kelola &amp; GRC</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Mon, 09 Nov 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Panduan Menyusun KAK dan TOR Konsultan ICOFR BUMN 2026: Struktur, Bobot Teknis, dan Template</title>
+      <link>https://dsintegra.co.id/blog/panduan-penyusunan-kak-tor-icofr-bumn-2025</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/panduan-penyusunan-kak-tor-icofr-bumn-2025</guid>
+      <description>Struktur Kerangka Acuan Kerja dan Term of Reference pengadaan konsultan ICOFR BUMN sesuai SK-5: anatomi dokumen, tabel bobot penilaian teknis 70/30 dengan kriteria knockout, checklist lampiran, dan perbandingan bundel jasa plus software.</description>
+      <category>Pengadaan &amp; Tender</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Fri, 02 Oct 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Panduan Penentuan Sampel Pengujian TOE ICOFR Berdasarkan Tabel 22 Regulasi BUMN</title>
+      <link>https://dsintegra.co.id/blog/panduan-sampel-toe-tabel-22-icofr-bumn</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/panduan-sampel-toe-tabel-22-icofr-bumn</guid>
+      <description>Pelajari formula resmi penentuan ukuran sampel pengujian efektivitas operasi (Test of Operating Effectiveness / TOE) sesuai Tabel 22 Regulasi SK-5 BUMN, justifikasi batas bawah, dan dokumentasi audit SPKN.</description>
+      <category>Panduan Teknis</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Fri, 25 Sep 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Panduan Segregation of Duties (SoD) BUMN: Matriks Konflik Kewenangan, Dampak Audit ITGC, dan Pencegahan Fraud</title>
+      <link>https://dsintegra.co.id/blog/panduan-segregation-of-duties-sod-bumn-matriks-konflik-erp</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/panduan-segregation-of-duties-sod-bumn-matriks-konflik-erp</guid>
+      <description>Panduan lengkap penerapan Segregation of Duties (SoD) di lingkungan BUMN: analisis matriks konflik kewenangan pada ERP SAP dan Oracle, pemisahan 3 fungsi kritis, kontrol kompensasi, dan mitigasi temuan audit ITGC.</description>
+      <category>Tata Kelola &amp; Kepatuhan</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Sun, 18 Oct 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Panduan Regulasi SK-5 BUMN ICOFR: Juknis Resmi, Matriks Pengujian, dan Otomasi GRC Integra</title>
+      <link>https://dsintegra.co.id/blog/panduan-sk5-icofr-grc-integra</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/panduan-sk5-icofr-grc-integra</guid>
+      <description>Panduan lengkap regulasi SK-5/DKU.MBU/11/2024 ICOFR BUMN: download PDF resmi juknis SK-5, tahapan scoping akun signifikan, pengujian Lini 2 Test of One, perhitungan sampel Tabel 22, hingga asersi digital CEO dan CFO.</description>
+      <category>Regulasi &amp; Standar</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Fri, 25 Sep 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Peran Strategis Satuan Pengawasan Intern (SPI) BUMN dalam Siklus ICOFR dan Model Tiga Lini</title>
+      <link>https://dsintegra.co.id/blog/peran-spi-bumn-pengendalian-internal-icofr-tiga-lini</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/peran-spi-bumn-pengendalian-internal-icofr-tiga-lini</guid>
+      <description>Pahami peran utama Satuan Pengawasan Intern (SPI) BUMN sebagai Lini 3 dalam siklus kepatuhan ICOFR SK-5: independensi audit internal, pengujian independen sebelum asersi direksi, reviu kewajaran HPS pengadaan, dan pemantauan Corrective Action Plan.</description>
+      <category>Tata Kelola &amp; Kepatuhan</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Sun, 18 Oct 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Perbandingan Harga Software GRC BUMN: Komponen TCO yang Wajib Dihitung</title>
+      <link>https://dsintegra.co.id/blog/perbandingan-harga-software-grc-bumn</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/perbandingan-harga-software-grc-bumn</guid>
+      <description>Membedah total cost of ownership software GRC untuk BUMN: lisensi, implementasi, infrastruktur on-premise, dan biaya tersembunyi spreadsheet: agar perbandingan harga apel-ke-apel sebelum tender.</description>
+      <category>Pengadaan &amp; Tender</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Mon, 28 Sep 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Perbandingan Software GRC: Platform Spesifik Regulasi BUMN SK-5 vs Modul GRC Tambahan ERP Global</title>
+      <link>https://dsintegra.co.id/blog/perbandingan-software-grc-integra-vs-modul-erp-bumn</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/perbandingan-software-grc-integra-vs-modul-erp-bumn</guid>
+      <description>Panduan bagi Komite Audit dan Divisi TI BUMN dalam mengevaluasi pemilihan perangkat lunak tata kelola: komparasi 5 dimensi antara platform GRC terdedikasi native SK-5 dengan modul tambahan ERP global.</description>
+      <category>Solusi Digital</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Sat, 26 Sep 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Prosedur Walkthrough Audit ICOFR BUMN: Pengujian Lini 2, Validasi Test of One, dan Kertas Kerja SPKN</title>
+      <link>https://dsintegra.co.id/blog/prosedur-walkthrough-audit-icofr-bumn-lini-2</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/prosedur-walkthrough-audit-icofr-bumn-lini-2</guid>
+      <description>Panduan praktis pelaksanaan walkthrough audit ICOFR bagi Lini 2 BUMN: metodologi penelusuran satu transaksi, validasi efektivitas rancangan Test of One (TOD), standar bukti SPKN BPK, dan format kertas kerja baku.</description>
+      <category>Metodologi Audit</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Sun, 18 Oct 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Risiko Audit Pengelolaan RCM Manual Berbasis Spreadsheet Excel vs Platform GRC Terdedikasi BUMN</title>
+      <link>https://dsintegra.co.id/blog/risiko-rcm-excel-vs-software-grc-bumn</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/risiko-rcm-excel-vs-software-grc-bumn</guid>
+      <description>Apa itu RCM (Risk and Control Matrix) dalam audit BUMN? Analisis kritis risiko kepatuhan RCM manual berbasis spreadsheet Excel vs platform GRC terdedikasi sesuai SK-5/2024.</description>
+      <category>Solusi Digital</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Sat, 26 Sep 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Risk Maturity Index BUMN: Skala Penilaian, Dimensi &amp; Keterkaitan SK-5 ICOFR</title>
+      <link>https://dsintegra.co.id/blog/risk-maturity-index-bumn-sk5</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/risk-maturity-index-bumn-sk5</guid>
+      <description>Panduan lengkap Risk Maturity Index (RMI) BUMN sesuai PER-2/MBU/03/2023 dan SK-5/DKU.MBU/11/2024: 5 level kematangan, 5 dimensi penilaian, serta langkah menaikkan skor kesiapan audit.</description>
+      <category>Regulasi &amp; Standar</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Sun, 29 Nov 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Scoping Akun Signifikan dan Konsolidasi ICOFR Holding-Anak BUMN: Materialitas dan Eliminasi</title>
+      <link>https://dsintegra.co.id/blog/scoping-akun-signifikan-konsolidasi-icofr-holding-anak-bumn</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/scoping-akun-signifikan-konsolidasi-icofr-holding-anak-bumn</guid>
+      <description>Metode scoping top-down ICOFR untuk holding BUMN: kapan anak perusahaan wajib ikut SK-5, materialitas kuantitatif dan kualitatif, eliminasi antar perusahaan, serta model operasi Lini 1/2/3 holding versus anak.</description>
+      <category>Tata Kelola &amp; GRC</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Fri, 02 Oct 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Significant Deficiency vs Material Weakness ICOFR: Cara Agregasi dan Remediasi SK-5</title>
+      <link>https://dsintegra.co.id/blog/significant-deficiency-vs-material-weakness-icofr-remediasi</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/significant-deficiency-vs-material-weakness-icofr-remediasi</guid>
+      <description>Bedakan control deficiency, significant deficiency, dan material weakness ICOFR menurut SK-5: matriks agregasi temuan, contoh ilustratif, timeline remediasi 30/60/90 hari dengan re-testing, dan contoh memo ke Komite Audit.</description>
+      <category>Tata Kelola &amp; GRC</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Fri, 02 Oct 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Studi Kasus ICOFR BUMN: Eliminasi 42 Defisiensi Pengendalian Menuju Opini WTP Tanpa Catatan</title>
+      <link>https://dsintegra.co.id/blog/studi-kasus-icofr-holding-bumn-wtp</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/studi-kasus-icofr-holding-bumn-wtp</guid>
+      <description>Pelajari bagaimana sebuah Holding BUMN dengan aset di atas Rp 50 Triliun mengeliminasi 42 defisiensi pengendalian intern, memangkas siklus pengujian TOE hingga 90 persen, dan mempertahankan opini WTP melalui implementasi metodologi SK-5/2024.</description>
+      <category>Studi Kasus</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Sat, 26 Sep 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Syarat Kualifikasi Vendor GRC BUMN: Checklist Dokumen &amp; Pengalaman</title>
+      <link>https://dsintegra.co.id/blog/syarat-kualifikasi-vendor-grc-bumn-pengalaman</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/syarat-kualifikasi-vendor-grc-bumn-pengalaman</guid>
+      <description>Checklist syarat kualifikasi vendor konsultan ICOFR dan software GRC BUMN: dokumen administratif, pengalaman sejenis, tenaga ahli kunci bersertifikat, dan tujuh jebakan diskualifikasi yang paling sering menggugurkan penawar.</description>
+      <category>Pengadaan &amp; Tender</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Sun, 11 Oct 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Timeline Implementasi ICOFR BUMN: Roadmap 3, 6, dan 12 Bulan</title>
+      <link>https://dsintegra.co.id/blog/timeline-implementasi-icofr-3-6-12-bulan</link>
+      <guid isPermaLink="true">https://dsintegra.co.id/blog/timeline-implementasi-icofr-3-6-12-bulan</guid>
+      <description>Roadmap implementasi ICOFR BUMN per fase 3, 6, dan 12 bulan: milestone scoping sampai asersi Direksi, tabel peran Lini 1/2/3 per triwulan, dependensi entitas anak, dan empat risiko keterlambatan yang menggagalkan cut-off audit.</description>
+      <category>Pengadaan &amp; Tender</category>
+      <author>marketing@dsintegra.co.id (Humbul Kristiawan)</author>
+      <pubDate>Sun, 11 Oct 2026 07:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

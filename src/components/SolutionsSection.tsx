@@ -48,18 +48,18 @@ export default function SolutionsSection({ onSelectSolution }: SolutionsSectionP
           </div>
         </div>
 
-        {/* 2-Column x 3-Row Grid of 6 Clean White Cards with #0972A4 Accents */}
+        {/* 2-Column x 3-Row Grid of 6 Soft-Blue Cards on White Canvas */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-7">
           {SOLUTIONS_LIST.map((item, idx) => {
             const IconComponent = ICON_MAP[item.iconName];
             return (
               <div
                 key={item.id}
-                className="rounded-2xl bg-[#F9FAFB] p-5 sm:p-6 flex flex-col justify-between shadow-sm border border-slate-200 hover:border-[#0972A4] hover:bg-white hover:shadow-md transition-all"
+                className="rounded-2xl bg-[#EBF5FB] p-5 sm:p-6 flex flex-col justify-between shadow-sm border border-[#B8D8EB] hover:border-[#0972A4] hover:bg-[#E1F0F9] hover:shadow-md transition-all"
               >
                 <div>
                   {/* Top Visual Header Frame */}
-                  <div className="h-44 rounded-xl bg-white border border-slate-200 mb-5 relative overflow-hidden flex items-center justify-center p-6">
+                  <div className="h-44 rounded-xl bg-white border border-[#CBE2F0] mb-5 relative overflow-hidden flex items-center justify-center p-6">
                     <div
                       className="absolute inset-0 opacity-[0.07]"
                       style={{

@@ -123,13 +123,13 @@ export const SOLUTIONS_LIST: SolutionItem[] = [
 
 export const KEY_METRICS: MetricItem[] = [
   { value: "2026", label: "Resmi Didirikan" },
-  { value: "15+ Tahun", label: "Rekam Jejak Pendiri" },
+  { value: "20+ Tahun", label: "Rekam Jejak Pendiri" },
   { value: "3 Disiplin", label: "SME GRC, IT & Finance" }
 ];
 
 export const ABOUT_PARAGRAPHS: string[] = [
   "Daya Solusi Integra (DSI) merupakan perusahaan konsultan teknologi informasi yang hadir untuk menjawab tantangan transformasi digital dan tata kelola perusahaan modern. Kami menyediakan layanan menyeluruh yang mencakup jasa konsultasi IT, implementasi sistem aplikasi, serta pengembangan produk digital unggulan. Melalui produk andalan kami bernama GRC Integra, DSI menghadirkan solusi terpadu untuk pengelolaan Enterprise Risk Management (ERM) dan Internal Control over Financial Reporting (ICOFR) yang dirancang guna membantu perusahaan menjaga kepatuhan regulasi sekaligus meningkatkan efisiensi operasional secara berkelanjutan.",
-  "Meskipun resmi didirikan pada tahun 2026, fondasi DSI dibangun di atas rekam jejak profesional yang matang dan kredibilitas tingkat global. Perusahaan ini didirikan oleh tiga praktisi senior yang masing-masing memiliki pengalaman lebih dari 15 tahun di industri risiko, teknologi informasi, dan keuangan. Keunggulan kompetitif kami diperkuat oleh kehadiran Subject Matter Expert (SME) atau pakar spesialis di bidang Governance, Risk, and Compliance (GRC) dan ICOFR di jajaran pendiri, yang bersinergi langsung dengan dua pendiri lainnya yang aktif sebagai praktisi profesional di bidang IT serta Finance. Kombinasi keahlian lintas disiplin ini memastikan setiap solusi yang kami rancang tidak hanya andal secara teknis, tetapi juga relevan dengan standar bisnis dan tata kelola keuangan terkini.",
+  "Meskipun resmi didirikan pada tahun 2026, fondasi DSI dibangun di atas rekam jejak profesional yang matang dan kredibilitas tingkat global. Perusahaan ini didirikan oleh tiga praktisi senior yang masing-masing memiliki pengalaman lebih dari 20 tahun di industri risiko, teknologi informasi, dan keuangan. Keunggulan kompetitif kami diperkuat oleh kehadiran Subject Matter Expert (SME) atau pakar spesialis di bidang Governance, Risk, and Compliance (GRC) dan ICOFR di jajaran pendiri, yang bersinergi langsung dengan dua pendiri lainnya yang aktif sebagai praktisi profesional di bidang IT serta Finance. Kombinasi keahlian lintas disiplin ini memastikan setiap solusi yang kami rancang tidak hanya andal secara teknis, tetapi juga relevan dengan standar bisnis dan tata kelola keuangan terkini.",
   "Komitmen kami terhadap kualitas dan standar internasional juga diwujudkan melalui kemitraan strategis bersama prinsipal ternama dunia seperti BDO dan Parker Russell. Kolaborasi ini memungkinkan DSI untuk menghadirkan metodologi terbaik dan solusi teknologi yang teruji bagi setiap klien. Dengan perpaduan antara pengalaman mendalam, produk digital yang inovatif, serta jaringan kemitraan yang solid, percayakan kebutuhan transformasi IT dan tata kelola risiko perusahaan Anda kepada Daya Solusi Integra sebagai mitra pertumbuhan bisnis Anda."
 ];
 
@@ -141,7 +141,7 @@ export const WHY_DSI_ITEMS: WhyUsItem[] = [
     iconName: "Award"
   },
   {
-    title: "3 Praktisi Senior 15+ Tahun",
+    title: "3 Praktisi Senior 20+ Tahun",
     description:
       "Sinergi keahlian lintas disiplin di industri risiko, teknologi informasi (IT), dan keuangan (Finance).",
     iconName: "Users"

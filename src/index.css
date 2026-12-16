@@ -6,12 +6,14 @@
   --font-display: "Barlow", "Inter", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
 
-  --color-emerald-brand: #16794A;
-  --color-emerald-dark: #0F5C38;
-  --color-emerald-bright: #1E8A55;
-  --color-forest-canvas: #082417;
-  --color-forest-surface: #0B2E1E;
-  --color-forest-footer: #072015;
+  --color-jedi-blue: #0972A4;
+  --color-jedi-blue-dark: #075982;
+  --color-jedi-cyan: #0085f2;
+  --color-jedi-navy: #050C1B;
+  --color-jedi-footer: #101828;
+  --color-bumn-blue: #0972A4;
+  --color-bumn-navy: #050C1B;
+  --color-bumn-gold: #cca43b;
   --color-border-thin: #e2e8f0;
   --color-border-focus: #cbd5e1;
 }

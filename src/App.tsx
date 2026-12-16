@@ -96,7 +96,7 @@ export default function App() {
             </button>
 
             <div className="space-y-2 pr-8">
-              <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#16794A]">
+              <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#0972A4]">
                 Solusi PT Daya Solusi Integra
               </span>
               <h3 id="solution-modal-title" className="text-2xl font-extrabold text-[#1D2939] font-display">
@@ -111,7 +111,7 @@ export default function App() {
             <div className="space-y-2.5 pt-2 border-t border-slate-100">
               {selectedSolution.highlights.map((highlight, idx) => (
                 <div key={idx} className="flex items-center gap-2.5 text-sm text-[#1D2939]">
-                  <CheckCircle2 className="w-4 h-4 text-[#16794A] shrink-0" />
+                  <CheckCircle2 className="w-4 h-4 text-[#0972A4] shrink-0" />
                   <span>{highlight}</span>
                 </div>
               ))}
@@ -128,7 +128,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => handleConsultSolution(selectedSolution)}
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#16794A] hover:bg-[#0F5C38] text-white text-xs font-bold cursor-pointer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#0972A4] hover:bg-[#075982] text-white text-xs font-bold cursor-pointer"
               >
                 <span>Konsultasikan Layanan Ini</span>
                 <ArrowRight className="w-4 h-4" />
@@ -144,7 +144,7 @@ export default function App() {
           href={`mailto:${COMPANY_PROFILE.email}`}
           aria-label="Kirim Email ke Daya Solusi Integra"
           title={`Email: ${COMPANY_PROFILE.email}`}
-          className="w-12 h-12 rounded-full bg-[#16794A] hover:bg-[#0F5C38] text-white flex items-center justify-center shadow-lg transition-transform hover:scale-105"
+          className="w-12 h-12 rounded-full bg-[#0085f2] hover:bg-[#0972A4] text-white flex items-center justify-center shadow-lg transition-transform hover:scale-105"
         >
           <Mail className="w-5 h-5" />
         </a>

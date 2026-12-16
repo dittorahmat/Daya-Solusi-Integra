@@ -6,12 +6,12 @@ export default function TestimonySection() {
   return (
     <section
       id="testimony"
-      className="relative py-24 bg-[#0B2E1E] text-white overflow-hidden scroll-mt-20"
+      className="relative py-24 bg-[#071124] text-white overflow-hidden scroll-mt-20"
     >
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Centered Pill-Shaped Outline Heading */}
         <div className="flex justify-center mb-14">
-          <div className="inline-flex items-center px-8 py-2.5 rounded-full border-2 border-[#3D9E6E] bg-[#082417]">
+          <div className="inline-flex items-center px-8 py-2.5 rounded-full border-2 border-[#0972A4] bg-[#050C1B]">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight font-display">
               Testimoni
             </h2>
@@ -26,7 +26,7 @@ export default function TestimonySection() {
               className="relative rounded-2xl bg-[#F9FAFB] text-[#1D2939] p-7 sm:p-8 shadow-xl flex flex-col justify-between overflow-hidden"
             >
               {/* Faint Top-Right Watermark Icon */}
-              <div className="absolute top-5 right-6 text-[#16794A]/10 pointer-events-none">
+              <div className="absolute top-5 right-6 text-[#0972A4]/10 pointer-events-none">
                 <ThumbsUp className="w-16 h-16" strokeWidth={1.5} />
               </div>
 
@@ -35,9 +35,9 @@ export default function TestimonySection() {
               </p>
 
               <div>
-                <div className="border-t border-[#16794A]/30 pt-5 flex items-center gap-4">
-                  {/* Circular Emerald-Bordered Avatar Badge */}
-                  <div className="w-12 h-12 rounded-full border-2 border-[#16794A] bg-emerald-50 text-[#16794A] font-bold text-sm flex items-center justify-center shrink-0 font-display">
+                <div className="border-t border-[#0972A4]/30 pt-5 flex items-center gap-4">
+                  {/* Circular Blue-Bordered Avatar Badge */}
+                  <div className="w-12 h-12 rounded-full border-2 border-[#0972A4] bg-sky-50 text-[#0972A4] font-bold text-sm flex items-center justify-center shrink-0 font-display">
                     {item.initials}
                   </div>
                   <div className="text-left">

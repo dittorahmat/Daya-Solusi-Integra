@@ -77,7 +77,7 @@ export default function Header({
           <button
             type="button"
             onClick={() => handleNav("hero")}
-            className="flex items-center cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#16794A] rounded-lg py-1 shrink-0"
+            className="flex items-center cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0972A4] rounded-lg py-1 shrink-0"
             aria-label="Daya Solusi Integra - Beranda"
           >
             <img
@@ -97,8 +97,8 @@ export default function Header({
               onClick={() => handleNav("hero")}
               className={`text-sm font-bold tracking-wide uppercase transition-colors cursor-pointer ${
                 activeSection === "hero"
-                  ? "text-[#16794A]"
-                  : "text-[#1D2939] hover:text-[#16794A]"
+                  ? "text-[#0972A4]"
+                  : "text-[#1D2939] hover:text-[#0972A4]"
               }`}
             >
               BERANDA
@@ -109,8 +109,8 @@ export default function Header({
               onClick={() => handleNav("about")}
               className={`text-sm font-bold tracking-wide uppercase transition-colors cursor-pointer ${
                 activeSection === "about"
-                  ? "text-[#16794A]"
-                  : "text-[#1D2939] hover:text-[#16794A]"
+                  ? "text-[#0972A4]"
+                  : "text-[#1D2939] hover:text-[#0972A4]"
               }`}
             >
               TENTANG
@@ -134,8 +134,8 @@ export default function Header({
                 onClick={() => handleNav("solutions")}
                 className={`inline-flex items-center gap-1 text-sm font-bold tracking-wide uppercase transition-colors cursor-pointer py-2 ${
                   activeSection === "solutions" || isSolutionsOpen
-                    ? "text-[#16794A]"
-                    : "text-[#1D2939] hover:text-[#16794A]"
+                    ? "text-[#0972A4]"
+                    : "text-[#1D2939] hover:text-[#0972A4]"
                 }`}
               >
                 <span>SOLUSI</span>
@@ -161,11 +161,11 @@ export default function Header({
                           }}
                           className="flex items-start gap-3 p-3 rounded-xl text-left hover:bg-slate-50 border border-transparent hover:border-slate-200 transition-all cursor-pointer group"
                         >
-                          <div className="p-2 rounded-lg bg-slate-100 text-[#1D2939] group-hover:text-[#16794A] group-hover:bg-emerald-50 shrink-0 transition-colors">
+                          <div className="p-2 rounded-lg bg-slate-100 text-[#1D2939] group-hover:text-[#0972A4] group-hover:bg-sky-50 shrink-0 transition-colors">
                             <IconComponent className="w-5 h-5" />
                           </div>
                           <div>
-                            <div className="text-xs font-bold text-[#1D2939] group-hover:text-[#16794A] leading-snug">
+                            <div className="text-xs font-bold text-[#1D2939] group-hover:text-[#0972A4] leading-snug">
                               {item.title}
                             </div>
                             <div className="text-[11px] text-slate-500 line-clamp-2 mt-0.5 leading-snug">
@@ -185,8 +185,8 @@ export default function Header({
               onClick={() => handleNav("why-dsi")}
               className={`text-sm font-bold tracking-wide uppercase transition-colors cursor-pointer ${
                 activeSection === "why-dsi"
-                  ? "text-[#16794A]"
-                  : "text-[#1D2939] hover:text-[#16794A]"
+                  ? "text-[#0972A4]"
+                  : "text-[#1D2939] hover:text-[#0972A4]"
               }`}
             >
               KEUNGGULAN
@@ -197,7 +197,7 @@ export default function Header({
           <div className="hidden lg:flex items-center gap-3">
             {/* Search Input */}
             <div className="relative" ref={searchRef}>
-              <div className="flex items-center bg-slate-100 border border-slate-200 rounded-full px-3.5 py-2 w-44 focus-within:w-56 focus-within:border-[#16794A] focus-within:bg-white transition-all">
+              <div className="flex items-center bg-slate-100 border border-slate-200 rounded-full px-3.5 py-2 w-44 focus-within:w-56 focus-within:border-[#0972A4] focus-within:bg-white transition-all">
                 <Search className="w-4 h-4 text-slate-500 shrink-0 mr-2" />
                 <input
                   type="text"
@@ -225,7 +225,7 @@ export default function Header({
                           setIsSearchOpen(false);
                           onSelectSolution(sol);
                         }}
-                        className="w-full text-left px-3 py-2 rounded-lg hover:bg-slate-50 text-xs font-semibold text-slate-800 hover:text-[#16794A] cursor-pointer block"
+                        className="w-full text-left px-3 py-2 rounded-lg hover:bg-slate-50 text-xs font-semibold text-slate-800 hover:text-[#0972A4] cursor-pointer block"
                       >
                         {sol.title}
                       </button>
@@ -239,11 +239,11 @@ export default function Header({
               )}
             </div>
 
-            {/* Solid Emerald Green Contact Us CTA */}
+            {/* Solid Ocean Blue Contact Us CTA */}
             <button
               type="button"
               onClick={() => handleNav("contact-us")}
-              className="px-5 py-2.5 rounded-lg bg-[#16794A] hover:bg-[#0F5C38] text-white text-xs font-bold tracking-wide transition-colors cursor-pointer shrink-0 shadow-xs"
+              className="px-5 py-2.5 rounded-lg bg-[#0972A4] hover:bg-[#075982] text-white text-xs font-bold tracking-wide transition-colors cursor-pointer shrink-0 shadow-xs"
             >
               Hubungi Kami
             </button>
@@ -261,7 +261,7 @@ export default function Header({
             <button
               type="button"
               onClick={() => handleNav("contact-us")}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#16794A]/30 bg-emerald-50 text-[#16794A] text-[11px] font-bold tracking-wider uppercase hover:bg-emerald-100 transition-colors cursor-pointer shrink-0"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#0972A4]/30 bg-sky-50 text-[#0972A4] text-[11px] font-bold tracking-wider uppercase hover:bg-sky-100 transition-colors cursor-pointer shrink-0"
               title="Dukungan Klien DSI Care"
             >
               <Settings className="w-3.5 h-3.5" />
@@ -275,7 +275,7 @@ export default function Header({
               type="button"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               aria-label="Toggle Menu"
-              className="p-2.5 rounded-lg bg-slate-100 border border-slate-200 text-slate-700 hover:text-[#16794A] cursor-pointer"
+              className="p-2.5 rounded-lg bg-slate-100 border border-slate-200 text-slate-700 hover:text-[#0972A4] cursor-pointer"
             >
               {isMobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -289,28 +289,28 @@ export default function Header({
           <button
             type="button"
             onClick={() => handleNav("hero")}
-            className="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-bold text-[#1D2939] hover:bg-slate-50 hover:text-[#16794A]"
+            className="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-bold text-[#1D2939] hover:bg-slate-50 hover:text-[#0972A4]"
           >
             BERANDA
           </button>
           <button
             type="button"
             onClick={() => handleNav("about")}
-            className="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-bold text-[#1D2939] hover:bg-slate-50 hover:text-[#16794A]"
+            className="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-bold text-[#1D2939] hover:bg-slate-50 hover:text-[#0972A4]"
           >
             TENTANG
           </button>
           <button
             type="button"
             onClick={() => handleNav("solutions")}
-            className="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-bold text-[#1D2939] hover:bg-slate-50 hover:text-[#16794A]"
+            className="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-bold text-[#1D2939] hover:bg-slate-50 hover:text-[#0972A4]"
           >
             SOLUSI
           </button>
           <button
             type="button"
             onClick={() => handleNav("why-dsi")}
-            className="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-bold text-[#1D2939] hover:bg-slate-50 hover:text-[#16794A]"
+            className="block w-full text-left px-4 py-2.5 rounded-lg text-sm font-bold text-[#1D2939] hover:bg-slate-50 hover:text-[#0972A4]"
           >
             KEUNGGULAN
           </button>
@@ -318,7 +318,7 @@ export default function Header({
             <button
               type="button"
               onClick={() => handleNav("contact-us")}
-              className="w-full py-3 rounded-lg bg-[#16794A] hover:bg-[#0F5C38] text-white text-sm font-bold text-center cursor-pointer"
+              className="w-full py-3 rounded-lg bg-[#0972A4] hover:bg-[#075982] text-white text-sm font-bold text-center cursor-pointer"
             >
               Hubungi Kami
             </button>

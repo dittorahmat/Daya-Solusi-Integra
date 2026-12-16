@@ -21,24 +21,24 @@ export default function Footer({ onScrollToSection }: FooterProps) {
   };
 
   return (
-    <footer className="relative bg-[#072015] text-slate-300 pt-16 pb-10 overflow-hidden border-t border-white/10">
-      {/* Subtle Bottom Organic Emerald Wave Accent */}
+    <footer className="relative bg-[#101828] text-slate-300 pt-16 pb-10 overflow-hidden border-t border-white/10">
+      {/* Subtle Bottom Network Globe Accent */}
       <svg
         viewBox="0 0 1200 140"
-        className="absolute bottom-0 left-0 right-0 w-full h-28 opacity-20 pointer-events-none"
+        className="absolute bottom-0 left-0 right-0 w-full h-28 opacity-15 pointer-events-none"
         preserveAspectRatio="none"
         aria-hidden="true"
       >
         <path
           d="M0,120 Q300,20 600,90 T1200,70"
           fill="none"
-          stroke="#3D9E6E"
+          stroke="#0085f2"
           strokeWidth="1.5"
         />
         <path
           d="M0,100 Q400,140 800,50 T1200,110"
           fill="none"
-          stroke="#16794A"
+          stroke="#0972A4"
           strokeWidth="1"
         />
       </svg>
@@ -65,7 +65,7 @@ export default function Footer({ onScrollToSection }: FooterProps) {
               <h3 className="text-base font-bold text-white font-display">
                 {COMPANY_PROFILE.legalName}
               </h3>
-              <p className="text-xs italic text-emerald-300 mt-0.5">
+              <p className="text-xs italic text-sky-300 mt-0.5">
                 Strategic Partner of BDO &amp; Parker Russell
               </p>
             </div>
@@ -89,7 +89,7 @@ export default function Footer({ onScrollToSection }: FooterProps) {
                   <button
                     type="button"
                     onClick={() => onScrollToSection("hero")}
-                    className="text-slate-300 hover:text-emerald-300 transition-colors cursor-pointer"
+                    className="text-slate-300 hover:text-sky-300 transition-colors cursor-pointer"
                   >
                     Beranda
                   </button>
@@ -98,7 +98,7 @@ export default function Footer({ onScrollToSection }: FooterProps) {
                   <button
                     type="button"
                     onClick={() => onScrollToSection("about")}
-                    className="text-slate-300 hover:text-emerald-300 transition-colors cursor-pointer"
+                    className="text-slate-300 hover:text-sky-300 transition-colors cursor-pointer"
                   >
                     Tentang Kami
                   </button>
@@ -107,7 +107,7 @@ export default function Footer({ onScrollToSection }: FooterProps) {
                   <button
                     type="button"
                     onClick={() => onScrollToSection("solutions")}
-                    className="text-slate-300 hover:text-emerald-300 transition-colors cursor-pointer"
+                    className="text-slate-300 hover:text-sky-300 transition-colors cursor-pointer"
                   >
                     Solusi
                   </button>
@@ -116,7 +116,7 @@ export default function Footer({ onScrollToSection }: FooterProps) {
                   <button
                     type="button"
                     onClick={() => onScrollToSection("why-dsi")}
-                    className="text-slate-300 hover:text-emerald-300 transition-colors cursor-pointer"
+                    className="text-slate-300 hover:text-sky-300 transition-colors cursor-pointer"
                   >
                     Keunggulan
                   </button>
@@ -125,7 +125,7 @@ export default function Footer({ onScrollToSection }: FooterProps) {
                   <button
                     type="button"
                     onClick={() => onScrollToSection("contact-us")}
-                    className="text-slate-300 hover:text-emerald-300 transition-colors cursor-pointer"
+                    className="text-slate-300 hover:text-sky-300 transition-colors cursor-pointer"
                   >
                     Hubungi Kami
                   </button>
@@ -182,7 +182,7 @@ export default function Footer({ onScrollToSection }: FooterProps) {
                 <button
                   type="submit"
                   aria-label="Kirim langganan"
-                  className="p-3 rounded-lg bg-[#16794A] hover:bg-[#0F5C38] text-white transition-colors cursor-pointer shrink-0"
+                  className="p-3 rounded-lg bg-[#0972A4] hover:bg-[#075982] text-white transition-colors cursor-pointer shrink-0"
                 >
                   <ArrowRight className="w-4 h-4" />
                 </button>
@@ -191,11 +191,11 @@ export default function Footer({ onScrollToSection }: FooterProps) {
 
             <div className="pt-2 flex flex-wrap items-center gap-3 text-xs text-slate-400">
               <span className="inline-flex items-center gap-1.5">
-                <ShieldCheck className="w-4 h-4 text-[#4ADE80]" />
+                <ShieldCheck className="w-4 h-4 text-[#0085f2]" />
                 GRC Integra
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <Globe2 className="w-4 h-4 text-[#4ADE80]" />
+                <Globe2 className="w-4 h-4 text-[#0085f2]" />
                 Est. 2026
               </span>
             </div>

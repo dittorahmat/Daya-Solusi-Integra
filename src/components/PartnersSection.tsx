@@ -16,7 +16,7 @@ export default function PartnersSection() {
             <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1D2939] tracking-tight font-display">
               Tentang Daya Solusi Integra
             </h2>
-            <div className="w-20 h-1 bg-[#16794A] mx-auto rounded-full" />
+            <div className="w-20 h-1 bg-[#0972A4] mx-auto rounded-full" />
           </div>
 
           <div className="space-y-5 text-left sm:text-center text-sm sm:text-base text-[#475467] leading-[1.85] font-normal">
@@ -39,15 +39,15 @@ export default function PartnersSection() {
 
           {/* Featured Global Principal Logos (BDO, Parker Russell & GRC Integra) */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            <div className="p-6 rounded-2xl bg-[#F9FAFB] border border-slate-200 flex items-center justify-center hover:border-[#16794A] transition-colors">
+            <div className="p-6 rounded-2xl bg-[#F9FAFB] border border-slate-200 flex items-center justify-center hover:border-[#0972A4] transition-colors">
               <BdoLogo variant="light" />
             </div>
 
-            <div className="p-6 rounded-2xl bg-[#F9FAFB] border border-slate-200 flex items-center justify-center hover:border-[#16794A] transition-colors">
+            <div className="p-6 rounded-2xl bg-[#F9FAFB] border border-slate-200 flex items-center justify-center hover:border-[#0972A4] transition-colors">
               <ParkerRussellLogo variant="light" />
             </div>
 
-            <div className="p-6 rounded-2xl bg-[#F9FAFB] border border-slate-200 flex items-center justify-center hover:border-[#16794A] transition-colors sm:col-span-2 lg:col-span-1">
+            <div className="p-6 rounded-2xl bg-[#F9FAFB] border border-slate-200 flex items-center justify-center hover:border-[#0972A4] transition-colors sm:col-span-2 lg:col-span-1">
               <GrcIntegraLogo variant="light" />
             </div>
           </div>

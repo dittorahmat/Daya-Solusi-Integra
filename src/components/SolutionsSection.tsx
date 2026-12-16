@@ -7,6 +7,7 @@ import appImplementationImg from "../../assets/solutions/app-implementation.jpg"
 import digitalProductImg from "../../assets/solutions/digital-product.jpg";
 import icofrReadinessImg from "../../assets/solutions/icofr-readiness.jpg";
 import ermAdvisoryImg from "../../assets/solutions/erm-advisory.jpg";
+import solusiBgImg from "../../assets/solutions/solusi-bg-geometric.jpg";
 
 interface SolutionsSectionProps {
   onSelectSolution: (solution: SolutionItem) => void;
@@ -25,28 +26,30 @@ export default function SolutionsSection({ onSelectSolution }: SolutionsSectionP
   return (
     <section
       id="solutions"
-      className="relative py-24 bg-[#FFFFFF] text-[#1D2939] overflow-hidden scroll-mt-20 border-b border-slate-200"
+      className="relative py-24 bg-[#050C1B] text-white overflow-hidden scroll-mt-20 border-y border-white/10"
     >
-      {/* Subtle Light Technical Dot Texture */}
-      <div
-        className="absolute inset-0 pointer-events-none opacity-[0.08]"
-        style={{
-          backgroundImage: "radial-gradient(#0972A4 1px, transparent 1px)",
-          backgroundSize: "32px 32px"
-        }}
-      />
+      {/* AI Geometric Blueprint Background (Triangles & Squares) */}
+      <div className="absolute inset-0 pointer-events-none select-none overflow-hidden">
+        <img
+          src={solusiBgImg}
+          alt=""
+          aria-hidden="true"
+          className="w-full h-full object-cover object-center opacity-80"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#050C1B]/55 via-[#050C1B]/35 to-[#050C1B]/65" />
+      </div>
 
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Centered Pill-Shaped Outline Heading */}
         <div className="flex justify-center mb-14">
-          <div className="inline-flex items-center px-8 py-2.5 rounded-full border-2 border-[#0972A4] bg-[#F8FAFC] shadow-2xs">
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1D2939] tracking-tight font-display">
+          <div className="inline-flex items-center px-8 py-2.5 rounded-full border-2 border-[#0972A4] bg-[#050C1B] shadow-lg">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight font-display">
               Solusi Kami
             </h2>
           </div>
         </div>
 
-        {/* 2-Column x 3-Row Grid of 6 #7ebade Cards on White Canvas */}
+        {/* 2-Column x 3-Row Grid of 6 #7ebade Cards on Deep Navy Geometric Blueprint Canvas */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-7">
           {SOLUTIONS_LIST.map((item) => {
             const imageSrc = SOLUTION_IMAGES[item.id] || grcIntegraImg;

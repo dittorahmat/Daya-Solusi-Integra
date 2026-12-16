@@ -69,14 +69,14 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
   return (
     <section
       id="contact-us"
-      className="relative py-24 bg-[#050C1B] text-white overflow-hidden scroll-mt-20"
+      className="relative py-24 bg-[#082417] text-white overflow-hidden scroll-mt-20"
     >
-      {/* Subtle Wireframe Mesh Glow */}
+      {/* Subtle Organic Emerald Mesh Glow */}
       <div
-        className="absolute inset-0 pointer-events-none opacity-20"
+        className="absolute inset-0 pointer-events-none opacity-25"
         style={{
           backgroundImage:
-            "radial-gradient(circle at 20% 25%, #0085f2 0%, transparent 45%), radial-gradient(circle at 80% 75%, #0972A4 0%, transparent 45%)"
+            "radial-gradient(circle at 20% 25%, #1E8A55 0%, transparent 45%), radial-gradient(circle at 80% 75%, #16794A 0%, transparent 45%)"
         }}
       />
 
@@ -94,10 +94,10 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
         {/* 2-Column Layout Matching jedi.id/en/ */}
         <div className="grid lg:grid-cols-12 gap-8 items-stretch">
           
-          {/* Left Column: Blue-Bordered Visual & Office Card */}
-          <div className="lg:col-span-5 rounded-2xl border-2 border-[#0972A4] bg-[#071124] p-7 flex flex-col justify-between space-y-8 shadow-2xl">
+          {/* Left Column: Emerald-Bordered Visual & Office Card */}
+          <div className="lg:col-span-5 rounded-2xl border-2 border-[#3D9E6E] bg-[#0B2E1E] p-7 flex flex-col justify-between space-y-8 shadow-2xl">
             <div className="space-y-5 text-left">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0972A4]/20 border border-[#0972A4]/50 text-sky-300 text-xs font-semibold">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#16794A]/30 border border-[#3D9E6E]/60 text-emerald-200 text-xs font-semibold">
                 <ShieldCheck className="w-4 h-4" />
                 <span>Konsultasi Resmi DSI</span>
               </div>
@@ -106,44 +106,44 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                 {COMPANY_PROFILE.legalName}
               </h3>
 
-              <p className="text-sm text-slate-300 leading-relaxed">
+              <p className="text-sm text-emerald-50/85 leading-relaxed">
                 Percayakan transformasi digital, manajemen risiko (ERM), dan implementasi ICOFR perusahaan Anda kepada mitra tepercaya dengan standar global.
               </p>
 
               {/* Futuristic Mini Dashboard Illustration Box */}
-              <div className="rounded-xl bg-[#050C1B] border border-[#0972A4]/40 p-4 space-y-3">
-                <div className="flex items-center justify-between text-xs font-mono text-sky-300">
+              <div className="rounded-xl bg-[#082417] border border-[#3D9E6E]/40 p-4 space-y-3">
+                <div className="flex items-center justify-between text-xs font-mono text-emerald-300">
                   <span>DSI ADVISORY DESK</span>
                   <span>ONLINE</span>
                 </div>
                 <div className="grid grid-cols-3 gap-2 text-center">
-                  <div className="p-2.5 rounded-lg bg-[#0972A4]/20 border border-[#0972A4]/30">
+                  <div className="p-2.5 rounded-lg bg-[#16794A]/30 border border-[#3D9E6E]/40">
                     <div className="text-sm font-bold text-white font-display">IT</div>
-                    <div className="text-[10px] text-slate-300">Consulting</div>
+                    <div className="text-[10px] text-emerald-100">Consulting</div>
                   </div>
-                  <div className="p-2.5 rounded-lg bg-[#0972A4]/20 border border-[#0972A4]/30">
+                  <div className="p-2.5 rounded-lg bg-[#16794A]/30 border border-[#3D9E6E]/40">
                     <div className="text-sm font-bold text-white font-display">ERM</div>
-                    <div className="text-[10px] text-slate-300">GRC Integra</div>
+                    <div className="text-[10px] text-emerald-100">GRC Integra</div>
                   </div>
-                  <div className="p-2.5 rounded-lg bg-[#0972A4]/20 border border-[#0972A4]/30">
+                  <div className="p-2.5 rounded-lg bg-[#16794A]/30 border border-[#3D9E6E]/40">
                     <div className="text-sm font-bold text-white font-display">ICOFR</div>
-                    <div className="text-[10px] text-slate-300">Assurance</div>
+                    <div className="text-[10px] text-emerald-100">Assurance</div>
                   </div>
                 </div>
               </div>
             </div>
 
-            <div className="space-y-3.5 pt-5 border-t border-white/10 text-left text-xs text-slate-300">
+            <div className="space-y-3.5 pt-5 border-t border-white/10 text-left text-xs text-emerald-100">
               <div className="flex items-start gap-3">
-                <MapPin className="w-4 h-4 text-[#0085f2] shrink-0 mt-0.5" />
+                <MapPin className="w-4 h-4 text-[#4ADE80] shrink-0 mt-0.5" />
                 <span>{COMPANY_PROFILE.streetAddress}, {COMPANY_PROFILE.addressLocality} {COMPANY_PROFILE.postalCode}</span>
               </div>
               <div className="flex items-center gap-3">
-                <Mail className="w-4 h-4 text-[#0085f2] shrink-0" />
+                <Mail className="w-4 h-4 text-[#4ADE80] shrink-0" />
                 <span>{COMPANY_PROFILE.email}</span>
               </div>
               <div className="flex items-center gap-3">
-                <Phone className="w-4 h-4 text-[#0085f2] shrink-0" />
+                <Phone className="w-4 h-4 text-[#4ADE80] shrink-0" />
                 <span>{COMPANY_PROFILE.phoneCanonical} ({COMPANY_PROFILE.phoneNote})</span>
               </div>
             </div>
@@ -177,7 +177,7 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                       agreed: false
                     });
                   }}
-                  className="px-6 py-2.5 rounded-lg bg-[#0972A4] hover:bg-[#075982] text-white text-xs font-bold cursor-pointer"
+                  className="px-6 py-2.5 rounded-lg bg-[#16794A] hover:bg-[#0F5C38] text-white text-xs font-bold cursor-pointer"
                 >
                   Kirim Pesan Lainnya
                 </button>
@@ -196,7 +196,7 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                       value={form.name}
                       onChange={(e) => setForm({ ...form, name: e.target.value })}
                       placeholder="Masukkan nama lengkap"
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:border-[#0972A4] focus:outline-none"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:border-[#16794A] focus:outline-none"
                     />
                   </div>
 
@@ -211,7 +211,7 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                       value={form.email}
                       onChange={(e) => setForm({ ...form, email: e.target.value })}
                       placeholder="nama@perusahaan.co.id"
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:border-[#0972A4] focus:outline-none"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:border-[#16794A] focus:outline-none"
                     />
                   </div>
 
@@ -226,7 +226,7 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                       value={form.phone}
                       onChange={(e) => setForm({ ...form, phone: e.target.value })}
                       placeholder="0812xxxxxxxx"
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:border-[#0972A4] focus:outline-none"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:border-[#16794A] focus:outline-none"
                     />
                   </div>
 
@@ -240,7 +240,7 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                       value={form.jobTitle}
                       onChange={(e) => setForm({ ...form, jobTitle: e.target.value })}
                       placeholder="Contoh: IT Manager / Head of Risk"
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:border-[#0972A4] focus:outline-none"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:border-[#16794A] focus:outline-none"
                     />
                   </div>
 
@@ -255,7 +255,7 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                       value={form.company}
                       onChange={(e) => setForm({ ...form, company: e.target.value })}
                       placeholder="Nama perusahaan / instansi"
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:border-[#0972A4] focus:outline-none"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:border-[#16794A] focus:outline-none"
                     />
                   </div>
 
@@ -267,7 +267,7 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                       id="dsi-service"
                       value={form.service}
                       onChange={(e) => setForm({ ...form, service: e.target.value })}
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 bg-white focus:border-[#0972A4] focus:outline-none"
+                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 bg-white focus:border-[#16794A] focus:outline-none"
                     >
                       {SOLUTIONS_LIST.map((sol) => (
                         <option key={sol.id} value={sol.title}>
@@ -289,7 +289,7 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                     value={form.message}
                     onChange={(e) => setForm({ ...form, message: e.target.value })}
                     placeholder="Jelaskan kebutuhan konsultasi IT, implementasi aplikasi, atau GRC Integra Anda..."
-                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:border-[#0972A4] focus:outline-none resize-none"
+                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm text-slate-900 focus:border-[#16794A] focus:outline-none resize-none"
                   />
                 </div>
 
@@ -299,7 +299,7 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                     type="checkbox"
                     checked={form.agreed}
                     onChange={(e) => setForm({ ...form, agreed: e.target.checked })}
-                    className="mt-1 w-4 h-4 accent-[#0972A4] cursor-pointer"
+                    className="mt-1 w-4 h-4 accent-[#16794A] cursor-pointer"
                   />
                   <label htmlFor="dsi-agree" className="text-xs text-slate-600 leading-relaxed cursor-pointer">
                     Saya menyetujui pengiriman data ini untuk keperluan konsultasi resmi bersama PT Daya Solusi Integra sesuai kebijakan privasi yang berlaku.
@@ -316,7 +316,7 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-lg bg-[#0972A4] hover:bg-[#075982] text-white text-sm font-bold transition-colors cursor-pointer disabled:opacity-50"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-lg bg-[#16794A] hover:bg-[#0F5C38] text-white text-sm font-bold transition-colors cursor-pointer disabled:opacity-50"
                   >
                     <span>{isSubmitting ? "Mengirim..." : "Kirim Pesan"}</span>
                     <Send className="w-4 h-4" />

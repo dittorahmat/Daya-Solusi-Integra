@@ -48,18 +48,18 @@ export default function SolutionsSection({ onSelectSolution }: SolutionsSectionP
           </div>
         </div>
 
-        {/* 2-Column x 3-Row Grid of 6 Soft-Blue Cards on White Canvas */}
+        {/* 2-Column x 3-Row Grid of 6 #7ebade Cards on White Canvas */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-7">
           {SOLUTIONS_LIST.map((item, idx) => {
             const IconComponent = ICON_MAP[item.iconName];
             return (
               <div
                 key={item.id}
-                className="rounded-2xl bg-[#EBF5FB] p-5 sm:p-6 flex flex-col justify-between shadow-sm border border-[#B8D8EB] hover:border-[#0972A4] hover:bg-[#E1F0F9] hover:shadow-md transition-all"
+                className="rounded-2xl bg-[#7ebade] p-5 sm:p-6 flex flex-col justify-between shadow-sm border border-[#5aa3cf] hover:border-[#0972A4] hover:bg-[#6eb1d9] hover:shadow-md transition-all"
               >
                 <div>
                   {/* Top Visual Header Frame */}
-                  <div className="h-44 rounded-xl bg-white border border-[#CBE2F0] mb-5 relative overflow-hidden flex items-center justify-center p-6">
+                  <div className="h-44 rounded-xl bg-white border border-[#5aa3cf]/50 mb-5 relative overflow-hidden flex items-center justify-center p-6">
                     <div
                       className="absolute inset-0 opacity-[0.07]"
                       style={{
@@ -78,10 +78,10 @@ export default function SolutionsSection({ onSelectSolution }: SolutionsSectionP
                   </div>
 
                   {/* Card Title & Body Copy */}
-                  <h3 className="text-xl sm:text-2xl font-bold text-[#1D2939] tracking-tight mb-2.5 font-display">
+                  <h3 className="text-xl sm:text-2xl font-bold text-[#082032] tracking-tight mb-2.5 font-display">
                     {item.title}
                   </h3>
-                  <p className="text-sm text-[#475467] leading-relaxed font-normal mb-6">
+                  <p className="text-sm text-[#0F2D46] leading-relaxed font-normal mb-6">
                     {item.shortDesc}
                   </p>
                 </div>
@@ -91,7 +91,7 @@ export default function SolutionsSection({ onSelectSolution }: SolutionsSectionP
                   <button
                     type="button"
                     onClick={() => onSelectSolution(item)}
-                    className="inline-flex items-center gap-2 text-sm font-bold text-[#0972A4] hover:text-[#075982] transition-colors cursor-pointer group"
+                    className="inline-flex items-center gap-2 text-sm font-extrabold text-[#062840] hover:text-[#041B2D] transition-colors cursor-pointer group"
                   >
                     <span>Pelajari Lebih Lanjut</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

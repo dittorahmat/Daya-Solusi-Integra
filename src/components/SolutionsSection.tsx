@@ -1,26 +1,24 @@
 import React from "react";
-import {
-  ArrowRight,
-  ShieldCheck,
-  Layers,
-  Workflow,
-  Cpu,
-  FileCheck2,
-  BarChart3
-} from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { SOLUTIONS_LIST, SolutionItem } from "../data/siteData";
+import grcIntegraImg from "../../assets/solutions/grc-integra.jpg";
+import itConsultingImg from "../../assets/solutions/it-consulting.jpg";
+import appImplementationImg from "../../assets/solutions/app-implementation.jpg";
+import digitalProductImg from "../../assets/solutions/digital-product.jpg";
+import icofrReadinessImg from "../../assets/solutions/icofr-readiness.jpg";
+import ermAdvisoryImg from "../../assets/solutions/erm-advisory.jpg";
 
 interface SolutionsSectionProps {
   onSelectSolution: (solution: SolutionItem) => void;
 }
 
-const ICON_MAP = {
-  ShieldCheck,
-  Layers,
-  Workflow,
-  Cpu,
-  FileCheck2,
-  BarChart3
+const SOLUTION_IMAGES: Record<string, string> = {
+  "grc-integra": grcIntegraImg,
+  "it-consulting": itConsultingImg,
+  "app-implementation": appImplementationImg,
+  "digital-product": digitalProductImg,
+  "icofr-readiness": icofrReadinessImg,
+  "erm-advisory": ermAdvisoryImg
 };
 
 export default function SolutionsSection({ onSelectSolution }: SolutionsSectionProps) {
@@ -50,31 +48,22 @@ export default function SolutionsSection({ onSelectSolution }: SolutionsSectionP
 
         {/* 2-Column x 3-Row Grid of 6 #7ebade Cards on White Canvas */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-7">
-          {SOLUTIONS_LIST.map((item, idx) => {
-            const IconComponent = ICON_MAP[item.iconName];
+          {SOLUTIONS_LIST.map((item) => {
+            const imageSrc = SOLUTION_IMAGES[item.id] || grcIntegraImg;
             return (
               <div
                 key={item.id}
-                className="rounded-2xl bg-[#7ebade] p-5 sm:p-6 flex flex-col justify-between shadow-sm border border-[#5aa3cf] hover:border-[#0972A4] hover:bg-[#6eb1d9] hover:shadow-md transition-all"
+                className="rounded-2xl bg-[#7ebade] p-5 sm:p-6 flex flex-col justify-between shadow-sm border border-[#5aa3cf] hover:border-[#0972A4] hover:bg-[#6eb1d9] hover:shadow-md transition-all group"
               >
                 <div>
-                  {/* Top Visual Header Frame */}
-                  <div className="h-44 rounded-xl bg-white border border-[#5aa3cf]/50 mb-5 relative overflow-hidden flex items-center justify-center p-6">
-                    <div
-                      className="absolute inset-0 opacity-[0.07]"
-                      style={{
-                        backgroundImage:
-                          "linear-gradient(135deg, #0972A4 0%, transparent 65%)"
-                      }}
+                  {/* Top Futuristic AI Visual Frame */}
+                  <div className="h-48 sm:h-52 rounded-xl bg-[#050C1B] border border-[#5aa3cf]/60 mb-5 relative overflow-hidden">
+                    <img
+                      src={imageSrc}
+                      alt={item.title}
+                      loading="lazy"
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
-                    <div className="relative z-10 flex flex-col items-center gap-3 text-center">
-                      <div className="w-14 h-14 rounded-2xl bg-[#0972A4]/10 border border-[#0972A4]/25 flex items-center justify-center text-[#0972A4]">
-                        <IconComponent className="w-7 h-7" />
-                      </div>
-                      <span className="text-[11px] font-mono font-bold uppercase tracking-widest text-[#0972A4]">
-                        Solusi 0{idx + 1}
-                      </span>
-                    </div>
                   </div>
 
                   {/* Card Title & Body Copy */}
@@ -91,7 +80,7 @@ export default function SolutionsSection({ onSelectSolution }: SolutionsSectionP
                   <button
                     type="button"
                     onClick={() => onSelectSolution(item)}
-                    className="inline-flex items-center gap-2 text-sm font-extrabold text-[#062840] hover:text-[#041B2D] transition-colors cursor-pointer group"
+                    className="inline-flex items-center gap-2 text-sm font-extrabold text-[#062840] hover:text-[#041B2D] transition-colors cursor-pointer"
                   >
                     <span>Pelajari Lebih Lanjut</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

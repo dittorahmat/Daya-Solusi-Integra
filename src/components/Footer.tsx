@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { ArrowRight, CheckCircle2, Globe2, ShieldCheck } from "lucide-react";
 import logoImg from "../../assets/dsi-logo-removebg-preview.png";
 import { COMPANY_PROFILE } from "../data/company";
-import { BdoLogo, ParkerRussellLogo } from "./PartnerLogos";
+import { BdoLogo, ParkerRussellLogo, GrcIntegraLogo } from "./PartnerLogos";
 
 interface FooterProps {
   onScrollToSection: (sectionId: string) => void;
@@ -144,6 +144,9 @@ export default function Footer({ onScrollToSection }: FooterProps) {
                 </div>
                 <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white border border-slate-200 w-fit">
                   <ParkerRussellLogo variant="light" compact />
+                </div>
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white border border-slate-200 w-fit">
+                  <GrcIntegraLogo variant="light" compact />
                 </div>
               </div>
             </div>

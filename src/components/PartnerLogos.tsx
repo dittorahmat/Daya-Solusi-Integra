@@ -1,6 +1,7 @@
 import React from "react";
 import bdoLogoImg from "../../assets/bdo-logo.png";
 import parkerRussellLogoImg from "../../assets/parker-russell-logo.png";
+import grcIntegraLogoImg from "../../assets/grc-integra-logo.png";
 
 interface PartnerLogoProps {
   variant?: "light" | "dark";
@@ -47,6 +48,28 @@ export function ParkerRussellLogo({ variant = "light", compact = false }: Partne
       src={parkerRussellLogoImg}
       alt="Logo Kemitraan Parker Russell"
       className={compact ? "h-10 w-auto object-contain" : "h-20 w-auto object-contain"}
+    />
+  );
+}
+
+export function GrcIntegraLogo({ variant = "light", compact = false }: PartnerLogoProps) {
+  if (variant === "dark") {
+    return (
+      <div className="inline-flex items-center bg-white rounded-md px-2.5 py-1.5">
+        <img
+          src={grcIntegraLogoImg}
+          alt="Logo GRC Integra"
+          className={compact ? "h-7 w-auto object-contain" : "h-11 w-auto object-contain"}
+        />
+      </div>
+    );
+  }
+
+  return (
+    <img
+      src={grcIntegraLogoImg}
+      alt="Logo GRC Integra"
+      className={compact ? "h-7 w-auto object-contain" : "h-14 w-auto object-contain"}
     />
   );
 }

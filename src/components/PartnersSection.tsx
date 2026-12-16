@@ -1,7 +1,6 @@
 import React from "react";
 import { ABOUT_PARAGRAPHS } from "../data/siteData";
-import { BdoLogo, ParkerRussellLogo } from "./PartnerLogos";
-import { ShieldCheck } from "lucide-react";
+import { BdoLogo, ParkerRussellLogo, GrcIntegraLogo } from "./PartnerLogos";
 
 export default function PartnersSection() {
   return (
@@ -38,7 +37,7 @@ export default function PartnersSection() {
             </p>
           </div>
 
-          {/* Featured Global Principal Logos (BDO & Parker Russell) + Platform & Editable Slots */}
+          {/* Featured Global Principal Logos (BDO, Parker Russell & GRC Integra) */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             <div className="p-6 rounded-2xl bg-[#F9FAFB] border border-slate-200 flex items-center justify-center hover:border-[#0972A4] transition-colors">
               <BdoLogo variant="light" />
@@ -48,18 +47,8 @@ export default function PartnersSection() {
               <ParkerRussellLogo variant="light" />
             </div>
 
-            <div className="p-6 rounded-2xl bg-[#F9FAFB] border border-slate-200 flex items-center justify-center gap-3 hover:border-[#0972A4] transition-colors sm:col-span-2 lg:col-span-1">
-              <div className="w-11 h-11 rounded-lg bg-[#0972A4] flex items-center justify-center text-white shrink-0">
-                <ShieldCheck className="w-6 h-6" />
-              </div>
-              <div className="text-left">
-                <div className="text-lg font-extrabold text-[#1D2939] font-display leading-tight">
-                  GRC Integra
-                </div>
-                <div className="text-[11px] font-medium text-[#475467]">
-                  Produk Andalan ERM &amp; ICOFR
-                </div>
-              </div>
+            <div className="p-6 rounded-2xl bg-[#F9FAFB] border border-slate-200 flex items-center justify-center hover:border-[#0972A4] transition-colors sm:col-span-2 lg:col-span-1">
+              <GrcIntegraLogo variant="light" />
             </div>
           </div>
         </div>

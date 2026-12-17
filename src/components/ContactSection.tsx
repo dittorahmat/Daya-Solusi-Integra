@@ -21,6 +21,7 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [errorMsg, setErrorMsg] = useState("");
+  const [whatsappUrl, setWhatsappUrl] = useState("");
 
   useEffect(() => {
     if (selectedService) {
@@ -28,7 +29,25 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
     }
   }, [selectedService]);
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const buildWhatsappUrl = () => {
+    const text = [
+      "Halo PT Daya Solusi Integra,",
+      "",
+      `Nama: ${form.name}`,
+      `Email: ${form.email}`,
+      `No. HP/WhatsApp: ${form.phone}`,
+      `Jabatan: ${form.jobTitle || "-"}`,
+      `Perusahaan: ${form.company}`,
+      `Layanan: ${form.service}`,
+      "",
+      "Pesan / Kebutuhan:",
+      form.message
+    ].join("\n");
+
+    return `https://wa.me/6281385808284?text=${encodeURIComponent(text)}`;
+  };
+
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setErrorMsg("");
 
@@ -37,33 +56,31 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
       return;
     }
 
-    setIsSubmitting(true);
-    try {
-      const response = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name: form.name,
-          company: form.company,
-          email: form.email,
-          phone: form.phone,
-          sector: form.jobTitle || "Enterprise",
-          service: form.service,
-          message: form.message
-        })
-      });
+    const url = buildWhatsappUrl();
+    setWhatsappUrl(url);
+    window.open(url, "_blank", "noopener,noreferrer");
+    setSubmitted(true);
 
-      const data = await response.json();
-      if (!response.ok) {
-        setErrorMsg(data.error || "Gagal mengirim pesan. Silakan periksa isian Anda.");
-      } else {
-        setSubmitted(true);
-      }
-    } catch {
-      setErrorMsg("Koneksi ke server sedang sibuk. Silakan coba beberapa saat lagi atau hubungi via email.");
-    } finally {
-      setIsSubmitting(false);
-    }
+    // Catat log inquiry di server secara non-blocking di latar belakang
+    setIsSubmitting(true);
+    fetch("/api/contact", {
+      method: "POST",
+      keepalive: true,
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        name: form.name,
+        company: form.company,
+        email: form.email,
+        phone: form.phone,
+        sector: form.jobTitle || "Enterprise",
+        service: form.service,
+        message: form.message
+      })
+    })
+      .catch(() => {})
+      .finally(() => {
+        setIsSubmitting(false);
+      });
   };
 
   return (
@@ -157,30 +174,44 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                   <CheckCircle2 className="w-8 h-8" />
                 </div>
                 <h3 className="text-2xl font-bold text-[#1D2939] font-display">
-                  Pesan Berhasil Dikirim
+                  Membuka WhatsApp Resmi DSI
                 </h3>
                 <p className="text-sm text-[#475467] max-w-md leading-relaxed">
-                  Terima kasih, {form.name}. Tim konsultan PT Daya Solusi Integra akan segera menghubungi Anda untuk menindaklanjuti kebutuhan layanan {form.service}.
+                  Terima kasih, {form.name}. Data konsultasi Anda untuk layanan {form.service} sudah disiapkan dan diarahkan ke WhatsApp resmi PT Daya Solusi Integra (+62 813 8580 8284).
                 </p>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setSubmitted(false);
-                    setForm({
-                      name: "",
-                      email: "",
-                      phone: "",
-                      jobTitle: "",
-                      company: "",
-                      service: SOLUTIONS_LIST[0].title,
-                      message: "",
-                      agreed: false
-                    });
-                  }}
-                  className="px-6 py-2.5 rounded-lg bg-[#0972A4] hover:bg-[#075982] text-white text-xs font-bold cursor-pointer"
-                >
-                  Kirim Pesan Lainnya
-                </button>
+                <div className="flex flex-wrap items-center justify-center gap-3 pt-1">
+                  {whatsappUrl && (
+                    <a
+                      href={whatsappUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 px-6 py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors"
+                    >
+                      <Phone className="w-4 h-4" />
+                      <span>Buka WhatsApp Sekarang</span>
+                    </a>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setSubmitted(false);
+                      setWhatsappUrl("");
+                      setForm({
+                        name: "",
+                        email: "",
+                        phone: "",
+                        jobTitle: "",
+                        company: "",
+                        service: SOLUTIONS_LIST[0].title,
+                        message: "",
+                        agreed: false
+                      });
+                    }}
+                    className="px-6 py-2.5 rounded-lg bg-[#0972A4] hover:bg-[#075982] text-white text-xs font-bold cursor-pointer"
+                  >
+                    Kirim Pesan Lainnya
+                  </button>
+                </div>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-4 text-left">
@@ -307,32 +338,8 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                 </div>
 
                 {errorMsg && (
-                  <div className="p-3.5 rounded-lg bg-rose-50 border border-rose-200 text-xs text-rose-700 space-y-2.5">
-                    <p>{errorMsg}</p>
-                    <div className="flex flex-wrap gap-2">
-                      <a
-                        href={`mailto:hendrawahyudi@outlook.com?subject=${encodeURIComponent(
-                          `Inquiry Website DSI: ${form.name || "Klien"} (${form.company || "Individu"})`
-                        )}&body=${encodeURIComponent(
-                          `Nama Lengkap: ${form.name}\nEmail: ${form.email}\nNo. HP/WhatsApp: ${form.phone}\nJabatan: ${form.jobTitle || "-"}\nPerusahaan: ${form.company}\nLayanan: ${form.service}\n\nPesan:\n${form.message}`
-                        )}`}
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-white border border-rose-300 text-rose-800 font-semibold hover:bg-rose-100 transition-colors"
-                      >
-                        <Mail className="w-3.5 h-3.5" />
-                        <span>Kirim ke hendrawahyudi@outlook.com</span>
-                      </a>
-                      <a
-                        href={`https://wa.me/6281385808284?text=${encodeURIComponent(
-                          `Halo PT Daya Solusi Integra,\nNama: ${form.name}\nPerusahaan: ${form.company}\nEmail: ${form.email}\nJabatan: ${form.jobTitle || "-"}\nLayanan: ${form.service}\n\nPesan:\n${form.message}`
-                        )}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-emerald-600 text-white font-semibold hover:bg-emerald-700 transition-colors"
-                      >
-                        <Phone className="w-3.5 h-3.5" />
-                        <span>Kirim via WhatsApp</span>
-                      </a>
-                    </div>
+                  <div className="p-3 rounded-lg bg-rose-50 border border-rose-200 text-xs text-rose-700">
+                    {errorMsg}
                   </div>
                 )}
 
@@ -342,7 +349,7 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                     disabled={isSubmitting}
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-lg bg-[#0972A4] hover:bg-[#075982] text-white text-sm font-bold transition-colors cursor-pointer disabled:opacity-50"
                   >
-                    <span>{isSubmitting ? "Mengirim..." : "Kirim Pesan"}</span>
+                    <span>{isSubmitting ? "Mengirim..." : "Kirim via WhatsApp"}</span>
                     <Send className="w-4 h-4" />
                   </button>
                 </div>

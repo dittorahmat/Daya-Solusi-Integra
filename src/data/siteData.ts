@@ -106,16 +106,16 @@ export const SOLUTIONS_LIST: SolutionItem[] = [
     iconName: "FileCheck2"
   },
   {
-    id: "erm-advisory",
-    title: "Enterprise Risk & Compliance",
+    id: "ai-grc",
+    title: "AI GRC",
     shortDesc:
-      "Penguatan kerangka manajemen risiko korporasi dan kepatuhan regulasi yang memadukan pengalaman praktisi senior di bidang risiko, IT, dan finance.",
+      "Penerapan kecerdasan buatan untuk otomasi tata kelola, pemantauan risiko real-time, dan analisis kepatuhan regulasi secara presisi serta terukur.",
     detailDesc:
-      "Kolaborasi metodologi standar internasional bersama prinsipal global BDO dan Parker Russell untuk membantu perusahaan menjaga tata kelola bisnis yang sehat.",
+      "Menghadirkan kapabilitas AI yang membantu tim manajemen dalam memetakan kepatuhan regulasi, mendeteksi anomali pengendalian internal sejak dini, serta mempercepat penyusunan dokumentasi audit dan pelaporan eksekutif.",
     highlights: [
-      "Implementasi Kerangka ERM Modern",
-      "Penyelarasan Risiko Lintas Disiplin",
-      "Metodologi Berstandar Global"
+      "Deteksi Anomali Risiko & Kontrol Berbasis AI",
+      "Pemetaan Otomatis Regulasi & Kebijakan",
+      "Asisten Analisis Kepatuhan & Audit"
     ],
     iconName: "BarChart3"
   }

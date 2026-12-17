@@ -6,7 +6,7 @@ import itConsultingImg from "../../assets/solutions/it-consulting.jpg";
 import appImplementationImg from "../../assets/solutions/app-implementation.jpg";
 import digitalProductImg from "../../assets/solutions/digital-product.jpg";
 import icofrReadinessImg from "../../assets/solutions/icofr-readiness.jpg";
-import ermAdvisoryImg from "../../assets/solutions/erm-advisory.jpg";
+import aiGrcImg from "../../assets/solutions/ai-grc.jpg";
 import solusiBgImg from "../../assets/solutions/solusi-bg-geometric.jpg";
 
 interface SolutionsSectionProps {
@@ -19,7 +19,7 @@ const SOLUTION_IMAGES: Record<string, string> = {
   "app-implementation": appImplementationImg,
   "digital-product": digitalProductImg,
   "icofr-readiness": icofrReadinessImg,
-  "erm-advisory": ermAdvisoryImg
+  "ai-grc": aiGrcImg
 };
 
 export default function SolutionsSection({ onSelectSolution }: SolutionsSectionProps) {

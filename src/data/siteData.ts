@@ -27,9 +27,9 @@ export interface TestimonyItem {
 }
 
 export const HERO_CONTENT = {
-  headline: "Sederhanakan Tata Kelola IT & Risiko. Akselerasi Pertumbuhan.",
+  headline: "Sederhanakan Tata Kelola IT, Risiko & AI. Akselerasi Pertumbuhan.",
   subtitle:
-    "Daya Solusi Integra (DSI) menghadirkan konsultasi IT menyeluruh, implementasi sistem aplikasi, serta produk digital unggulan GRC Integra untuk ERM dan ICOFR yang andal serta berkelanjutan.",
+    "Daya Solusi Integra (DSI) menghadirkan konsultasi IT menyeluruh, implementasi sistem dan AI aplikasi, serta produk digital unggulan AI GRC (GRC Integra) untuk ERM dan ICOFR yang andal serta berkelanjutan.",
   partnerLabel: "Strategic Partner of",
   ctaLabel: "Hubungi Kami"
 };

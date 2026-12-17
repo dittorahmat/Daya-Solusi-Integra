@@ -74,7 +74,7 @@ const assessLimiter = rateLimit({
 
 const contactLimiter = rateLimit({
   windowMs: 15 * 60 * 1000, // 15 minutes
-  max: 3, // 3 contact submissions per 15 mins per IP
+  max: 10, // 10 contact submissions per 15 mins per IP
   standardHeaders: true,
   legacyHeaders: false,
   message: { error: "Batas pengiriman pesan terlampaui. Silakan coba lagi dalam beberapa saat." }
@@ -90,6 +90,15 @@ function isValidEmail(email: string): boolean {
 function sanitizeInput(str: any, maxLength = 2000): string {
   if (typeof str !== "string") return "";
   return str.trim().slice(0, maxLength);
+}
+
+function escapeHtml(str: string): string {
+  return str
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
 }
 
 // Initialize Gemini SDK with custom User-Agent for tracking
@@ -394,7 +403,7 @@ Berdasarkan evaluasi mandiri terverifikasi server, tata kelola GRC dan kerangka 
   }
 });
 
-// API Endpoint 3: Contact Form submission emailed to marketing@dsintegra.co.id
+// API Endpoint 3: Contact Form submission emailed to configured receiver (default hendrawahyudi@outlook.com)
 app.post("/api/contact", contactLimiter, async (req, res) => {
   try {
     const { name, company, email, phone, sector, service, message } = req.body;
@@ -415,22 +424,59 @@ app.post("/api/contact", contactLimiter, async (req, res) => {
       return res.status(400).json({ error: "Format alamat email tidak valid." });
     }
 
-    // Configure Nodemailer transporter sending through localhost SMTP on port 25
+    const receiverEmail = process.env.CONTACT_RECEIVER_EMAIL || "hendrawahyudi@outlook.com";
+    const smtpHost = process.env.SMTP_HOST || "localhost";
+    const smtpPort = Number(process.env.SMTP_PORT) || 25;
+    const smtpUser = process.env.SMTP_USER;
+    const smtpPass = process.env.SMTP_PASS;
+    const fromEmail = process.env.SMTP_FROM || smtpUser || "no-reply@dsintegra.co.id";
+
+    // Simpan salinan inquiry ke log lokal agar data prospek tidak hilang bila SMTP gagal
+    const logDir = path.join(process.cwd(), "logs");
+    if (!fs.existsSync(logDir)) {
+      fs.mkdirSync(logDir, { recursive: true });
+    }
+    const inquiryRecord = {
+      timestamp: new Date().toISOString(),
+      to: receiverEmail,
+      name: cleanName,
+      company: cleanCompany,
+      email: cleanEmail,
+      phone: cleanPhone,
+      sector: cleanSector,
+      service: cleanService,
+      message: cleanMessage
+    };
+    fs.appendFileSync(
+      path.join(logDir, "contact-inquiries.log"),
+      JSON.stringify(inquiryRecord) + "\n",
+      "utf-8"
+    );
+
     const transporter = nodemailer.createTransport({
-      host: process.env.SMTP_HOST || "localhost",
-      port: Number(process.env.SMTP_PORT) || 25,
+      host: smtpHost,
+      port: smtpPort,
       secure: process.env.SMTP_SECURE === "true",
+      ...(smtpUser && smtpPass ? { auth: { user: smtpUser, pass: smtpPass } } : {}),
       tls: {
-        rejectUnauthorized: true
+        rejectUnauthorized: process.env.SMTP_TLS_REJECT_UNAUTHORIZED !== "false"
       }
     });
 
+    const safeName = escapeHtml(cleanName);
+    const safeCompany = escapeHtml(cleanCompany);
+    const safeEmail = escapeHtml(cleanEmail);
+    const safePhone = escapeHtml(cleanPhone || "-");
+    const safeSector = escapeHtml(cleanSector || "-");
+    const safeService = escapeHtml(cleanService || "-");
+    const safeMessage = escapeHtml(cleanMessage);
+
     const mailOptions = {
-      from: `"DSI Web Contact" <no-reply@dsintegra.co.id>`,
-      to: process.env.CONTACT_RECEIVER_EMAIL || "marketing@dsintegra.co.id",
+      from: `"DSI Web Contact" <${fromEmail}>`,
+      to: receiverEmail,
       replyTo: cleanEmail,
       subject: `Inquiry Baru Website: ${cleanName} (${cleanCompany || "Individu"})`,
-      text: `Anda mendapatkan pesan baru dari formulir kontak website dsintegra.co.id:\n\nNama: ${cleanName}\nPerusahaan: ${cleanCompany}\nSurel: ${cleanEmail}\nNo. Telepon: ${cleanPhone || "-"}\nSektor: ${cleanSector || "-"}\nLayanan: ${cleanService || "-"}\n\nPesan:\n${cleanMessage}`,
+      text: `Anda mendapatkan pesan baru dari formulir kontak website dsintegra.co.id:\n\nNama: ${cleanName}\nPerusahaan: ${cleanCompany}\nSurel: ${cleanEmail}\nNo. Telepon: ${cleanPhone || "-"}\nJabatan / Sektor: ${cleanSector || "-"}\nLayanan: ${cleanService || "-"}\n\nPesan:\n${cleanMessage}`,
       html: `
         <div style="font-family: sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #eee; border-radius: 10px;">
           <h2 style="color: #0b3c5d; border-bottom: 2px solid #f5f5f5; padding-bottom: 10px; margin-top: 0;">Pengajuan Diskusi / Inquiry Baru</h2>
@@ -438,32 +484,32 @@ app.post("/api/contact", contactLimiter, async (req, res) => {
           <table style="width: 100%; border-collapse: collapse; margin: 15px 0;">
             <tr style="background-color: #f9f9f9;">
               <td style="padding: 10px; border: 1px solid #ddd; font-weight: bold; width: 35%;">Nama Lengkap</td>
-              <td style="padding: 10px; border: 1px solid #ddd;">${cleanName}</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">${safeName}</td>
             </tr>
             <tr>
               <td style="padding: 10px; border: 1px solid #ddd; font-weight: bold;">Perusahaan</td>
-              <td style="padding: 10px; border: 1px solid #ddd;">${cleanCompany}</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">${safeCompany}</td>
             </tr>
             <tr style="background-color: #f9f9f9;">
               <td style="padding: 10px; border: 1px solid #ddd; font-weight: bold;">Surel Resmi</td>
-              <td style="padding: 10px; border: 1px solid #ddd;">${cleanEmail}</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">${safeEmail}</td>
             </tr>
             <tr>
               <td style="padding: 10px; border: 1px solid #ddd; font-weight: bold;">No. Telepon / HP</td>
-              <td style="padding: 10px; border: 1px solid #ddd;">${cleanPhone || "-"}</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">${safePhone}</td>
             </tr>
             <tr style="background-color: #f9f9f9;">
-              <td style="padding: 10px; border: 1px solid #ddd; font-weight: bold;">Sektor</td>
-              <td style="padding: 10px; border: 1px solid #ddd;">${cleanSector || "-"}</td>
+              <td style="padding: 10px; border: 1px solid #ddd; font-weight: bold;">Jabatan / Sektor</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">${safeSector}</td>
             </tr>
             <tr>
               <td style="padding: 10px; border: 1px solid #ddd; font-weight: bold;">Layanan Diminati</td>
-              <td style="padding: 10px; border: 1px solid #ddd;">${cleanService || "-"}</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">${safeService}</td>
             </tr>
           </table>
           <div style="background-color: #fcfcfc; border-left: 4px solid #0b3c5d; padding: 15px; margin-top: 15px;">
             <strong style="display: block; margin-bottom: 5px; color: #555;">Pesan / Kebutuhan:</strong>
-            <p style="margin: 0; white-space: pre-wrap; font-style: italic;">${cleanMessage}</p>
+            <p style="margin: 0; white-space: pre-wrap; font-style: italic;">${safeMessage}</p>
           </div>
           <hr style="border: 0; border-top: 1px solid #eee; margin: 25px 0 15px;" />
           <p style="font-size: 11px; color: #999; margin: 0; text-align: center;">Email dikirim otomatis dari web server Daya Solusi Integra.</p>
@@ -472,10 +518,15 @@ app.post("/api/contact", contactLimiter, async (req, res) => {
     };
 
     await transporter.sendMail(mailOptions);
-    return res.json({ success: true, message: "Pesan berhasil dikirim ke tim marketing." });
+    return res.json({ success: true, message: `Pesan berhasil dikirim ke ${receiverEmail}.` });
   } catch (error: any) {
     console.error("Error sending contact email:", error);
-    return res.status(500).json({ error: "Gagal mengirim pesan kontak." });
+    const code = error?.code || "";
+    const detail =
+      code === "ECONNREFUSED"
+        ? "Server email (SMTP) belum aktif di environment ini. Gunakan tombol kirim langsung via Email Client atau WhatsApp di bawah."
+        : "Gagal mengirim pesan kontak melalui SMTP. Silakan gunakan tombol kirim langsung via Email Client atau WhatsApp di bawah.";
+    return res.status(500).json({ error: detail });
   }
 });
 

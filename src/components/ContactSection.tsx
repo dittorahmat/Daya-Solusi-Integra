@@ -307,8 +307,32 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                 </div>
 
                 {errorMsg && (
-                  <div className="p-3 rounded-lg bg-rose-50 border border-rose-200 text-xs text-rose-700">
-                    {errorMsg}
+                  <div className="p-3.5 rounded-lg bg-rose-50 border border-rose-200 text-xs text-rose-700 space-y-2.5">
+                    <p>{errorMsg}</p>
+                    <div className="flex flex-wrap gap-2">
+                      <a
+                        href={`mailto:hendrawahyudi@outlook.com?subject=${encodeURIComponent(
+                          `Inquiry Website DSI: ${form.name || "Klien"} (${form.company || "Individu"})`
+                        )}&body=${encodeURIComponent(
+                          `Nama Lengkap: ${form.name}\nEmail: ${form.email}\nNo. HP/WhatsApp: ${form.phone}\nJabatan: ${form.jobTitle || "-"}\nPerusahaan: ${form.company}\nLayanan: ${form.service}\n\nPesan:\n${form.message}`
+                        )}`}
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-white border border-rose-300 text-rose-800 font-semibold hover:bg-rose-100 transition-colors"
+                      >
+                        <Mail className="w-3.5 h-3.5" />
+                        <span>Kirim ke hendrawahyudi@outlook.com</span>
+                      </a>
+                      <a
+                        href={`https://wa.me/6281385808284?text=${encodeURIComponent(
+                          `Halo PT Daya Solusi Integra,\nNama: ${form.name}\nPerusahaan: ${form.company}\nEmail: ${form.email}\nJabatan: ${form.jobTitle || "-"}\nLayanan: ${form.service}\n\nPesan:\n${form.message}`
+                        )}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-emerald-600 text-white font-semibold hover:bg-emerald-700 transition-colors"
+                      >
+                        <Phone className="w-3.5 h-3.5" />
+                        <span>Kirim via WhatsApp</span>
+                      </a>
+                    </div>
                   </div>
                 )}
 

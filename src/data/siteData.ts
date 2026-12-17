@@ -79,15 +79,15 @@ export const SOLUTIONS_LIST: SolutionItem[] = [
   },
   {
     id: "digital-product",
-    title: "Pengembangan Produk Digital",
+    title: "Pengembangan Produk Digital & AI Aplikasi",
     shortDesc:
-      "Perancangan dan pembangunan aplikasi web serta solusi perangkat lunak modern yang disesuaikan dengan kebutuhan bisnis dan regulasi perusahaan.",
+      "Perancangan dan pembangunan aplikasi web, perangkat lunak modern, serta AI aplikasi cerdas yang disesuaikan dengan kebutuhan bisnis dan regulasi perusahaan.",
     detailDesc:
-      "Tim engineering berpengalaman membangun produk digital yang skalabel, aman, dan mudah dioperasikan untuk mempercepat layanan serta efisiensi internal.",
+      "Tim engineering berpengalaman membangun produk digital serta aplikasi berbasis kecerdasan buatan (AI Aplikasi) yang skalabel, aman, terintegrasi dengan alur kerja korporasi, dan mendukung efisiensi operasional internal.",
     highlights: [
-      "Custom Enterprise Web Application",
-      "Arsitektur Modern & Skalabel",
-      "Keamanan Data & Audit Trail"
+      "Custom Enterprise Web & AI Aplikasi",
+      "Asisten Cerdas & Otomasi Dokumen Korporasi",
+      "Arsitektur Modern, Keamanan Data & Audit Trail"
     ],
     iconName: "Cpu"
   },

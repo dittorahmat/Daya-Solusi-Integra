@@ -4,7 +4,7 @@
 Repositori ini adalah Single Page Application (SPA) berbasis **Vite + React + Tailwind CSS** (bukan Next.js App Router).
 - **Komponen Shell & Layout Global**: Header/Navbar di [`src/components/Header.tsx`](file:///C:/backup/Daya-Solusi-Integra/src/components/Header.tsx) dan Footer di [`src/components/Footer.tsx`](file:///C:/backup/Daya-Solusi-Integra/src/components/Footer.tsx).
 - **Halaman & Rute Aplikasi**: [`src/components/pages/`](file:///C:/backup/Daya-Solusi-Integra/src/components/pages/) (semua halaman pilar, kalkulator, dan katalog dimuat di sini).
-- **Glosarium & Defined Terms**: [`src/data/glossaryData.ts`](file:///C:/backup/Daya-Solusi-Integra/src/data/glossaryData.ts) (sumber data tunggal definisi, komparasi, FAQ, dan commercial bridges).
+- **Glosarium & Defined Terms**: [`src/data/glossaryData.ts`](file:///C:/backup/Daya-Solusi-Integra/src/data/glossaryData.ts) (sumber data tunggal definisi, komparasi, FAQ, dan commercial bridges; kunci unik tiap entri adalah `id:`, bukan `slug:`).
 - **Metadata & SEO Schema Engine**: [`scripts/seo/jsonld.ts`](file:///C:/backup/Daya-Solusi-Integra/scripts/seo/jsonld.ts) dan [`scripts/seo/semantic-body.ts`](file:///C:/backup/Daya-Solusi-Integra/scripts/seo/semantic-body.ts).
 - **Artikel Blog & Riset**: [`src/content/blog/*.md`](file:///C:/backup/Daya-Solusi-Integra/src/content/blog/) (koleksi file markdown frontmatter).
 - **Sitemap Resmi**: [`public/sitemap.xml`](file:///C:/backup/Daya-Solusi-Integra/public/sitemap.xml).
@@ -82,16 +82,16 @@ Setiap agen, subagen, atau pengembang yang melakukan **penambahan, perbaikan, re
 Setiap agen, subagen, atau pengembang yang melakukan **penambahan atau penyuntingan artikel/blog** di repositori ini (`src/content/blog/*.md`) **WAJIB** secara ketat memanggil dan menerapkan panduan skill [`copywriting`](file:///C:/backup/Daya-Solusi-Integra/.agents/skills/copywriting/SKILL.md) guna menjamin seluruh tulisan bebas dari AI slop, memiliki *voice* korporat yang berwibawa, serta mematuhi ketentuan editorial, visual, dan teknis SEO berikut:
 1. **Wajib Gambar Relevan & Berkualitas Tinggi (`coverImage`):**
    - Setiap artikel WAJIB memiliki properti `coverImage` pada frontmatter dengan gambar korporat beresolusi tinggi dan relevan langsung dengan tema artikel (misal: ruang dewan direksi, analitik data audit, pertemuan tata kelola B2B, atau ruang teknologi).
-   - Format URL gambar Unsplash wajib menyertakan parameter kompresi web modern: `?auto=format&fit=crop&w=1200&q=80`.
+   - Gunakan aset lokal di `public/images/blog/*.webp` (misal `/images/blog/u-photo-1454165804606-c3d57bc86b40-1200.webp`) sebagai prioritas utama agar performa loading dan konsistensi build terjaga. Jika memakai URL Unsplash eksternal, wajib sertakan parameter kompresi web modern: `?auto=format&fit=crop&w=1200&q=80`.
    - Dilarang menggunakan gambar abstrak tanpa makna, meme, atau ilustrasi bergaya kartun/vektor kasual yang menurunkan wibawa BUMN.
 2. **Optimasi SEO On-Page (Exact-Match & Semantic Sitelinks):**
    - **Target Keyword & Judul:** Judul artikel wajib memuat *target keyword* utama (misal: "Manfaat Aplikasi ICOFR", "Apa Itu ICOFR BUMN", "Tabel 22 Regulasi BUMN") di posisi awal secara alami.
    - **Struktur H2 Ber-Anchor & Daftar Isi:** Bagian awal artikel setelah pendahuluan wajib menyertakan blok *Daftar Isi* (`## Daftar Isi`) dengan tautan anchor markdown ke setiap judul `## H2` guna memicu fitur *Google sitelinks* di halaman hasil pencarian (SERP).
    - **Tabel Komparasi & Visual Data:** Setiap artikel pilar wajib menyertakan minimal 1 tabel perbandingan atau matriks terstruktur guna memperkuat *information gain* dan memicu Google Featured Snippet.
    - **Internal Linking Otomatis:** Di bagian penutup artikel wajib disematkan tautan internal (*anchor text* bermakna) menuju halaman silo layanan (`/layanan/icofr-bumn`), platform produk (`/platform/grc-integra`), atau aset interaktif (`/asesmen-maturitas`).
-3. **Pendaftaran Wajib di Sitemap XML:**
-   - Setiap artikel baru WAJIB langsung didaftarkan ke `public/sitemap.xml` dengan basis URL resmi `https://dsintegra.co.id/blog/<slug>`, `priority` minimal `0.9`, dan `changefreq` `weekly`.
-   - Node `<image:image>` di sitemap wajib menyertakan tag `<image:loc>` dan tag `<image:title>` yang sesuai dengan judul artikel guna memaksimalkan indexing Google Images.
+   - Saat menyunting `src/data/glossaryData.ts`, **wajib** menyertakan baris `id: "<slug>"` di dalam `Target` agar tidak mengenai entri lain yang memiliki `regulationRef` serupa dan tidak menimbulkan duplikasi `metaTitle`/`metaDescription`.
+3. **Pendaftaran & Verifikasi Sitemap XML:**
+   - Untuk artikel baru, pastikan slug terdaftar di output build sitemap/SSG (`npm run build`). Jika `public/sitemap.xml` dikelola manual (memuat daftar URL penuh), daftarkan `https://dsintegra.co.id/blog/<slug>` (`priority` minimal `0.9`, `changefreq` `weekly`, beserta `<image:image>`). Jika `public/sitemap.xml` hanya berisi root `/` karena digenerate saat build, jangan menulis entri manual yang bentrok dengan generator.
 4. **Larangan Keras Gaya Bahasa Slop & Penerapan Wajib Skill Copywriting:**
    - **Wajib Skill `copywriting`**: Penulisan draf dan perbaikan teks wajib mengikuti protokol penulisan skill `copywriting` (Clear over Clever, Specific over Vague, Active over Passive, Direct Declarative tanpa formula sintetis).
    - **Patuhi Zero Em-Dash (`—` / `–`)**: Dilarang keras menggunakan tanda pisah em-dash atau en-dash di dalam berkas markdown artikel. Gunakan titik dua (`:`), tanda kurung, atau titik koma.

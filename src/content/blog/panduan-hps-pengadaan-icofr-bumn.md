@@ -1,12 +1,12 @@
 ---
 id: "panduan-hps-pengadaan-icofr-bumn"
-title: "Panduan Menyusun HPS Pengadaan Konsultan ICOFR & Software GRC BUMN"
+title: "Panduan HPS Pengadaan Konsultan ICOFR & Software GRC BUMN 2026"
 slug: "panduan-hps-pengadaan-icofr-bumn"
-excerpt: "Metodologi estimasi Harga Perkiraan Sendiri (HPS) untuk pengadaan pendampingan ICOFR dan software GRC BUMN: komponen orang-bulan tenaga ahli, lisensi platform, serta jebakan underpricing yang memicu gagal lelang."
+excerpt: "Cara menyusun HPS pengadaan konsultan ICOFR dan software GRC BUMN 2026 (Rupiah/IDR): komponen orang-bulan tenaga ahli, biaya lisensi platform, tabel kerja estimasi, dan cara mencegah gagal lelang."
 category: "Pengadaan & Tender"
 author: "Humbul Kristiawan"
 authorRole: "Principal Partner & Senior GRC Advisor"
-date: "28 September 2026"
+date: "20 Desember 2026"
 readTime: "11 menit"
 coverImage: "/images/blog/u-photo-1551836022-d5d88e9218df-1200.webp"
 tags: ["HPS ICOFR", "Pengadaan BUMN", "KAK TOR", "Konsultan ICOFR", "SK-5 BUMN", "Harga Software GRC"]
@@ -30,7 +30,7 @@ featured: false
 
 [Harga Perkiraan Sendiri (HPS)](/glosarium/hps) adalah dokumen yang paling sering diremehkan dalam pengadaan jasa konsultan pengendalian internal BUMN, sekaligus yang paling sering dipersoalkan auditor. Polanya berulang: Panitia Pengadaan menyalin nilai kontrak tahun lalu, menaikkan sepuluh persen untuk inflasi, lalu menetapkannya sebagai pagu. Ketika tidak ada penyedia yang menawar: atau yang menang justru penyedia yang memangkas metodologi: barulah disadari bahwa angka tersebut tidak berbasis komponen biaya nyata.
 
-Akar masalahnya adalah jasa ICOFR bukan barang katalog. Ruang lingkupnya ditentukan oleh hasil scoping: berapa entitas anak yang material, berapa akun signifikan, berapa key control yang harus diuji, dan berapa sampel [pengujian TOE](/glosarium/toe) yang dituntut Tabel 22 untuk tiap frekuensi kontrol. Tanpa memecah kebutuhan menjadi komponen yang dapat dihitung, HPS hanyalah tebakan yang dibungkus format resmi: dan tebakan semacam itu tidak bertahan saat [SPI](/glosarium/spi) atau BPK meminta pertanggungjawaban metodologi.
+Jasa ICOFR memiliki ruang lingkup yang bergantung pada hasil scoping: berapa entitas anak yang material, berapa akun signifikan, berapa key control yang harus diuji, dan berapa sampel [pengujian TOE](/glosarium/toe) yang dituntut Tabel 22 untuk tiap frekuensi kontrol. Tanpa memecah kebutuhan menjadi komponen yang dapat dihitung, HPS hanya menjadi tebakan berformat resmi yang sulit dipertahankan saat [SPI](/glosarium/spi) atau BPK meminta dasar metodologinya. Sebelum menyusun HPS, Anda juga dapat mengukur kesiapan internal lewat [asesmen maturitas ICOFR](/asesmen-maturitas).
 
 ## Komponen 1: Tenaga Ahli per Orang-Bulan
 

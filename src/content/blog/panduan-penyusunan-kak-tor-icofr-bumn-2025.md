@@ -2,11 +2,11 @@
 id: "panduan-penyusunan-kak-tor-icofr-bumn-2025"
 title: "Panduan Menyusun KAK dan TOR Konsultan ICOFR BUMN 2026: Struktur, Bobot Teknis, dan Template"
 slug: "panduan-penyusunan-kak-tor-icofr-bumn-2025"
-excerpt: "Struktur Kerangka Acuan Kerja dan Term of Reference pengadaan konsultan ICOFR BUMN sesuai SK-5: anatomi dokumen, tabel bobot penilaian teknis 70/30 dengan kriteria knockout, checklist lampiran, dan perbandingan bundel jasa plus software."
+excerpt: "Template Kerangka Acuan Kerja (KAK) dan TOR pengadaan konsultan ICOFR BUMN 2026 sesuai SK-5: struktur 11 lampiran, bobot teknis 70/30, kriteria knockout, dan perbandingan lot jasa vs platform."
 category: "Pengadaan & Tender"
 author: "Humbul Kristiawan"
 authorRole: "Principal Partner & Senior GRC Advisor"
-date: "2 Oktober 2026"
+date: "20 Desember 2026"
 readTime: "13 menit"
 coverImage: "/images/blog/u-photo-1542744173-8e7e53415bb0-1200.webp"
 tags: ["KAK TOR ICOFR", "Pengadaan BUMN", "Konsultan ICOFR", "Evaluasi Teknis", "SK-5 BUMN", "HPS ICOFR"]
@@ -40,7 +40,7 @@ Kegagalan tender konsultan ICOFR jarang disebabkan pagu yang terlalu kecil. Peny
 
 Pertama, penyedia yang kompeten tidak menawar karena tidak dapat mengestimasi beban kerja secara wajar: berapa entitas anak yang masuk scoping, berapa key control yang harus diuji, berapa sampel per frekuensi kontrol. Kedua, penyedia yang menawar justru yang berniat memangkas metodologi: walkthrough dipercepat, sampel dikurangi, kertas kerja ditipiskan. Ketiga, [HPS](/glosarium/hps) yang disusun terpisah menjadi tidak sinkron dengan KAK, sehingga pagu tidak cukup menutup metodologi yang dituntut dokumen: pola yang kami bedah tuntas pada [panduan menyusun HPS pengadaan ICOFR](/blog/panduan-hps-pengadaan-icofr-bumn).
 
-KAK yang baik membalik logika itu: ia mengikat metodologi sebagai kewajiban kontrak sehingga harga yang dimenangkan adalah harga untuk pekerjaan yang benar, bukan harga untuk pekerjaan yang dipangkas. Artikel ini memberi struktur siap salin beserta tabel evaluasinya.
+KAK yang baik mengikat metodologi sebagai kewajiban kontrak, sehingga harga pemenang mencerminkan pekerjaan yang utuh sesuai tahapan SK-5. Artikel ini memuat struktur siap salin beserta tabel evaluasinya. Untuk perbandingan estimasi biaya per komponen, lihat [layanan implementasi ICOFR BUMN](/layanan/icofr-bumn).
 
 ## Anatomi KAK TOR ICOFR sesuai SK-5
 

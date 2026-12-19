@@ -36,7 +36,7 @@ Ketiadaan pengawasan internal yang memadai berisiko meloloskan defisiensi materi
 
 ## Pemisahan Tanggung Jawab Tiga Lini dalam Siklus ICOFR
 
-Implementasi [Model Tiga Lini (Three Lines Model)](/glosarium/three-lines-model) dari Institute of Internal Auditors (IIA) yang diadopsi Kementerian BUMN mensyaratkan pemisahan peran yang tegas:
+Implementasi [Model Tiga Lini (Three Lines Model)](/glosarium/three-lines-model) dari Institute of Internal Auditors (IIA) yang diadopsi Kementerian BUMN, serta prinsip kolaborasi pada [Model Tiga Lini Terintegrasi PMK 83 Tahun 2024](/blog/model-tiga-lini-terintegrasi-pmk-83-2024-bumn), mensyaratkan pemisahan peran yang tegas:
 
 1. **Lini 1 (Pemilik Proses & Kontrol)**: Departemen operasional, akuntansi, dan bisnis yang merancang, menjalankan, dan mendokumentasikan pengendalian harian.
 2. **Lini 2 (Manajemen Risiko & Kepatuhan)**: Unit independen yang memfasilitasi penetapan batas materialitas, menyusun Risk and Control Matrix ([RCM](/glosarium/rcm)), dan mengeksekusi uji rancang ([TOD](/glosarium/tod)).

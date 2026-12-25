@@ -57,11 +57,11 @@ export default function HeroSection({ onContactClick }: HeroSectionProps) {
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <div className="max-w-2xl space-y-6 text-left">
-          <h1 className="text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold text-white tracking-tight leading-[1.12] font-display drop-shadow-[0_1px_2px_rgba(12,74,110,0.22)]">
+          <h1 className="text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold text-black tracking-tight leading-[1.12] font-display">
             {HERO_CONTENT.headline}
           </h1>
 
-          <p className="text-base sm:text-lg text-white/95 font-normal leading-[1.75] drop-shadow-[0_1px_1px_rgba(12,74,110,0.16)]">
+          <p className="text-base sm:text-lg text-black font-normal leading-[1.75]">
             {HERO_CONTENT.subtitle}
           </p>
 

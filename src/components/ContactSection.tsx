@@ -86,35 +86,39 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
   return (
     <section
       id="contact-us"
-      className="relative py-24 bg-[#050C1B] text-white overflow-hidden scroll-mt-20"
+      className="relative py-24 text-white overflow-hidden scroll-mt-20"
+      style={{
+        background:
+          "linear-gradient(180deg, #5BA4EC 0%, #86C4FA 55%, #C6E5FE 100%)"
+      }}
     >
-      {/* Subtle Wireframe Mesh Glow */}
+      {/* Subtle Sky Horizon Glow */}
       <div
-        className="absolute inset-0 pointer-events-none opacity-20"
+        className="absolute inset-0 pointer-events-none opacity-35"
         style={{
           backgroundImage:
-            "radial-gradient(circle at 20% 25%, #0085f2 0%, transparent 45%), radial-gradient(circle at 80% 75%, #0972A4 0%, transparent 45%)"
+            "radial-gradient(circle at 20% 25%, #FFFFFF 0%, transparent 45%), radial-gradient(circle at 80% 75%, #FFFFFF 0%, transparent 45%)"
         }}
       />
 
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Centered Header */}
         <div className="text-center max-w-2xl mx-auto mb-14 space-y-3">
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight font-display">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight font-display drop-shadow-[0_1px_2px_rgba(12,74,110,0.25)]">
             Mari Wujudkan Transformasi IT Anda
           </h2>
-          <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
+          <p className="text-sm sm:text-base text-white/95 leading-relaxed drop-shadow-[0_1px_1px_rgba(12,74,110,0.16)]">
             Konsultasikan kebutuhan konsultasi IT, implementasi sistem aplikasi, serta solusi ERM &amp; ICOFR bersama tim praktisi senior PT Daya Solusi Integra.
           </p>
         </div>
 
-        {/* 2-Column Layout Matching jedi.id/en/ */}
+        {/* 2-Column Layout Matching Sky Blue Theme */}
         <div className="grid lg:grid-cols-12 gap-8 items-stretch">
           
-          {/* Left Column: Blue-Bordered Visual & Office Card */}
-          <div className="lg:col-span-5 rounded-2xl border-2 border-[#0972A4] bg-[#071124] p-7 flex flex-col justify-between space-y-8 shadow-2xl">
+          {/* Left Column: Vibrant Sky Azure Office Card */}
+          <div className="lg:col-span-5 rounded-2xl border-2 border-white/45 bg-[#1E72C8] p-7 flex flex-col justify-between space-y-8 shadow-xl">
             <div className="space-y-5 text-left">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0972A4]/20 border border-[#0972A4]/50 text-sky-300 text-xs font-semibold">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 border border-white/35 text-white text-xs font-semibold">
                 <ShieldCheck className="w-4 h-4" />
                 <span>Konsultasi Resmi DSI</span>
               </div>
@@ -123,51 +127,51 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                 {COMPANY_PROFILE.legalName}
               </h3>
 
-              <p className="text-sm text-slate-300 leading-relaxed">
+              <p className="text-sm text-sky-50 leading-relaxed">
                 Percayakan transformasi digital, manajemen risiko (ERM), dan implementasi ICOFR perusahaan Anda kepada mitra tepercaya dengan standar global.
               </p>
 
-              {/* Futuristic Mini Dashboard Illustration Box */}
-              <div className="rounded-xl bg-[#050C1B] border border-[#0972A4]/40 p-4 space-y-3">
-                <div className="flex items-center justify-between text-xs font-mono text-sky-300">
+              {/* Mini Advisory Desk Box */}
+              <div className="rounded-xl bg-[#1559A1] border border-white/25 p-4 space-y-3">
+                <div className="flex items-center justify-between text-xs font-mono text-sky-100">
                   <span>DSI ADVISORY DESK</span>
                   <span>ONLINE</span>
                 </div>
                 <div className="grid grid-cols-3 gap-2 text-center">
-                  <div className="p-2.5 rounded-lg bg-[#0972A4]/20 border border-[#0972A4]/30">
+                  <div className="p-2.5 rounded-lg bg-white/12 border border-white/20">
                     <div className="text-sm font-bold text-white font-display">IT</div>
-                    <div className="text-[10px] text-slate-300">Consulting</div>
+                    <div className="text-[10px] text-sky-100">Consulting</div>
                   </div>
-                  <div className="p-2.5 rounded-lg bg-[#0972A4]/20 border border-[#0972A4]/30">
+                  <div className="p-2.5 rounded-lg bg-white/12 border border-white/20">
                     <div className="text-sm font-bold text-white font-display">ERM</div>
-                    <div className="text-[10px] text-slate-300">GRC Integra</div>
+                    <div className="text-[10px] text-sky-100">GRC Integra</div>
                   </div>
-                  <div className="p-2.5 rounded-lg bg-[#0972A4]/20 border border-[#0972A4]/30">
+                  <div className="p-2.5 rounded-lg bg-white/12 border border-white/20">
                     <div className="text-sm font-bold text-white font-display">ICOFR</div>
-                    <div className="text-[10px] text-slate-300">Assurance</div>
+                    <div className="text-[10px] text-sky-100">Assurance</div>
                   </div>
                 </div>
               </div>
             </div>
 
-            <div className="space-y-3.5 pt-5 border-t border-white/10 text-left text-xs text-slate-300">
+            <div className="space-y-3.5 pt-5 border-t border-white/20 text-left text-xs text-sky-50">
               <div className="flex items-start gap-3">
-                <MapPin className="w-4 h-4 text-[#0085f2] shrink-0 mt-0.5" />
+                <MapPin className="w-4 h-4 text-sky-200 shrink-0 mt-0.5" />
                 <span>{COMPANY_PROFILE.streetAddress}, {COMPANY_PROFILE.addressLocality} {COMPANY_PROFILE.postalCode}</span>
               </div>
               <div className="flex items-center gap-3">
-                <Mail className="w-4 h-4 text-[#0085f2] shrink-0" />
+                <Mail className="w-4 h-4 text-sky-200 shrink-0" />
                 <span>{COMPANY_PROFILE.email}</span>
               </div>
               <div className="flex items-center gap-3">
-                <Phone className="w-4 h-4 text-[#0085f2] shrink-0" />
+                <Phone className="w-4 h-4 text-sky-200 shrink-0" />
                 <span>{COMPANY_PROFILE.phoneCanonical} ({COMPANY_PROFILE.phoneNote})</span>
               </div>
             </div>
           </div>
 
           {/* Right Column: Contact Form Card */}
-          <div className="lg:col-span-7 rounded-2xl bg-white text-[#1D2939] p-6 sm:p-8 shadow-2xl">
+          <div className="lg:col-span-7 rounded-2xl bg-white text-[#1D2939] border border-sky-200 p-6 sm:p-8 shadow-2xl">
             {submitted ? (
               <div className="h-full flex flex-col items-center justify-center text-center py-12 space-y-4">
                 <div className="w-16 h-16 rounded-full bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-600">
@@ -347,7 +351,7 @@ export default function ContactSection({ selectedService }: ContactSectionProps)
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-lg bg-[#0972A4] hover:bg-[#075982] text-white text-sm font-bold transition-colors cursor-pointer disabled:opacity-50"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-[#0B172A] hover:bg-[#0284C7] text-white text-sm font-bold transition-colors cursor-pointer disabled:opacity-50"
                   >
                     <span>{isSubmitting ? "Mengirim..." : "Kirim via WhatsApp"}</span>
                     <Send className="w-4 h-4" />

@@ -289,7 +289,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => handleConsultSolution(selectedSolution)}
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#0972A4] hover:bg-[#075982] text-white text-xs font-bold cursor-pointer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#0B172A] hover:bg-[#0284C7] text-white text-xs font-bold cursor-pointer"
               >
                 <span>Konsultasikan Layanan Ini</span>
                 <ArrowRight className="w-4 h-4" />
@@ -305,7 +305,7 @@ export default function App() {
           href={`mailto:${COMPANY_PROFILE.email}`}
           aria-label="Kirim Email ke Daya Solusi Integra"
           title={`Email: ${COMPANY_PROFILE.email}`}
-          className="w-12 h-12 rounded-full bg-[#0085f2] hover:bg-[#0972A4] text-white flex items-center justify-center shadow-lg transition-transform hover:scale-105"
+          className="w-12 h-12 rounded-full bg-[#3898E8] hover:bg-[#1D6FC2] text-white flex items-center justify-center shadow-lg transition-transform hover:scale-105"
         >
           <Mail className="w-5 h-5" />
         </a>

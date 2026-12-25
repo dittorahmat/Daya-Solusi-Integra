@@ -7,7 +7,7 @@ export default function MetricsBanner() {
       id="metrics"
       className="relative py-16 overflow-hidden text-white"
       style={{
-        background: "linear-gradient(90deg, #0085f2 0%, #0972A4 65%, #075982 100%)"
+        background: "linear-gradient(90deg, #3A8CE6 0%, #5BA8F2 55%, #7EC1FA 100%)"
       }}
     >
       {/* Left Abstract Tech HUD Graphic */}

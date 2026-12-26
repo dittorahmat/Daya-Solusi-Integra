@@ -2,12 +2,12 @@
 
 ## Arsitektur Repositori & Navigasi Cepat (Navigation Pointers)
 Repositori ini adalah Single Page Application (SPA) berbasis **Vite + React + Tailwind CSS** (bukan Next.js App Router).
-- **Komponen Shell & Layout Global**: Header/Navbar di [`src/components/Header.tsx`](file:///C:/backup/Daya-Solusi-Integra/src/components/Header.tsx) dan Footer di [`src/components/Footer.tsx`](file:///C:/backup/Daya-Solusi-Integra/src/components/Footer.tsx).
-- **Halaman & Rute Aplikasi**: [`src/components/pages/`](file:///C:/backup/Daya-Solusi-Integra/src/components/pages/) (semua halaman pilar, kalkulator, dan katalog dimuat di sini).
-- **Glosarium & Defined Terms**: [`src/data/glossaryData.ts`](file:///C:/backup/Daya-Solusi-Integra/src/data/glossaryData.ts) (sumber data tunggal definisi, komparasi, FAQ, dan commercial bridges; kunci unik tiap entri adalah `id:`, bukan `slug:`).
-- **Metadata & SEO Schema Engine**: [`scripts/seo/jsonld.ts`](file:///C:/backup/Daya-Solusi-Integra/scripts/seo/jsonld.ts) dan [`scripts/seo/semantic-body.ts`](file:///C:/backup/Daya-Solusi-Integra/scripts/seo/semantic-body.ts).
-- **Artikel Blog & Riset**: [`src/content/blog/*.md`](file:///C:/backup/Daya-Solusi-Integra/src/content/blog/) (koleksi file markdown frontmatter).
-- **Sitemap Resmi**: [`public/sitemap.xml`](file:///C:/backup/Daya-Solusi-Integra/public/sitemap.xml).
+- **Komponen Shell & Layout Global**: Header/Navbar di `src/components/Header.tsx` dan Footer di `src/components/Footer.tsx`.
+- **Halaman & Rute Aplikasi**: `src/components/pages/` (semua halaman pilar, kalkulator, dan katalog dimuat di sini).
+- **Glosarium & Defined Terms**: `src/data/glossaryData.ts` (sumber data tunggal definisi, komparasi, FAQ, dan commercial bridges; kunci unik tiap entri adalah `id:`, bukan `slug:`).
+- **Metadata & SEO Schema Engine**: `scripts/seo/jsonld.ts` dan `scripts/seo/semantic-body.ts`.
+- **Artikel Blog & Riset**: `src/content/blog/*.md` (koleksi file markdown frontmatter).
+- **Sitemap Resmi**: `public/sitemap.xml`.
 
 ## Design Context
 
@@ -39,7 +39,7 @@ This project has been set up with the Impeccable design system. Future developme
 - **Nama Produk Software:** `GRC Integra` (Platform Lifecycle ICOFR BUMN berbasis SK-5/DKU.MBU/11/2024).
 
 ## Mandat Wajib Frontend: Skill `design-taste-frontend` (Anti-AI Slop Keras & Layout Simpel)
-Setiap agen, subagen, atau pengembang yang melakukan **penambahan, perbaikan, refaktor, atau modifikasi komponen frontend** di repositori ini **WAJIB** secara ketat memanggil dan mematuhi aturan skill [`design-taste-frontend`](file:///C:/backup/Daya-Solusi-Integra/.agents/skills/design-taste-frontend/SKILL.md). Pelanggaran terhadap poin-poin di bawah ini dianggap sebagai cacat kode (*code defect*):
+Setiap agen, subagen, atau pengembang yang melakukan **penambahan, perbaikan, refaktor, atau modifikasi komponen frontend** di repositori ini **WAJIB** secara ketat memanggil dan mematuhi aturan skill `.agents/skills/design-taste-frontend/SKILL.md`. Pelanggaran terhadap poin-poin di bawah ini dianggap sebagai cacat kode (*code defect*):
 
 1. **Brief Inference & Dials Lock (Section 0 & 1):**
    - Wajib mendeklarasikan *Design Read*: `B2B Regulated Corporate & GRC Platform` dengan audience Kementerian BUMN, Holding BUMN, dan Direksi Perbankan.
@@ -79,7 +79,7 @@ Setiap agen, subagen, atau pengembang yang melakukan **penambahan, perbaikan, re
    - **Shell Execution & Tool Economy (Lingkungan Windows)**: Repositori dijalankan pada OS Windows PowerShell. Hindari utilitas CLI Linux Unix seperti `grep`, `sed`, `awk`, atau bash script inline yang rentan syntax error. Gunakan perintah PowerShell (`Select-String`), skrip TypeScript (`tsx scripts/...`), atau tool manipulasi berkas bawaan (`read_file`, `edit_file`, `write_file`).
 
 ## Mandat Wajib Konten Artikel / Blog (Image Relevan, Anti-Slop & Skill Copywriting)
-Setiap agen, subagen, atau pengembang yang melakukan **penambahan atau penyuntingan artikel/blog** di repositori ini (`src/content/blog/*.md`) **WAJIB** secara ketat memanggil dan menerapkan panduan skill [`copywriting`](file:///C:/backup/Daya-Solusi-Integra/.agents/skills/copywriting/SKILL.md) guna menjamin seluruh tulisan bebas dari AI slop, memiliki *voice* korporat yang berwibawa, serta mematuhi ketentuan editorial, visual, dan teknis SEO berikut:
+Setiap agen, subagen, atau pengembang yang melakukan **penambahan atau penyuntingan artikel/blog** di repositori ini (`src/content/blog/*.md`) **WAJIB** secara ketat memanggil dan menerapkan panduan skill `.agents/skills/copywriting/SKILL.md` guna menjamin seluruh tulisan bebas dari AI slop, memiliki *voice* korporat yang berwibawa, serta mematuhi ketentuan editorial, visual, dan teknis SEO berikut:
 1. **Wajib Gambar Relevan & Berkualitas Tinggi (`coverImage`):**
    - Setiap artikel WAJIB memiliki properti `coverImage` pada frontmatter dengan gambar korporat beresolusi tinggi dan relevan langsung dengan tema artikel (misal: ruang dewan direksi, analitik data audit, pertemuan tata kelola B2B, atau ruang teknologi).
    - Gunakan aset lokal di `public/images/blog/*.webp` (misal `/images/blog/u-photo-1454165804606-c3d57bc86b40-1200.webp`) sebagai prioritas utama agar performa loading dan konsistensi build terjaga. Jika memakai URL Unsplash eksternal, wajib sertakan parameter kompresi web modern: `?auto=format&fit=crop&w=1200&q=80`.
@@ -98,4 +98,19 @@ Setiap agen, subagen, atau pengembang yang melakukan **penambahan atau penyuntin
    - **Banned Contrast Reveals & Negation Lists**: Dilarang menggunakan pola pembuka klise AI seperti *"bukan sekadar X, melainkan Y"* (ganti dengan kalimat deklaratif lugas), daftar negasi berlebihan (*"tanpa X, tanpa Y, tanpa Z"*), atau stock openers (*"Di era digital yang pesat"*, *"Unlock the power"*, *"Game-changer"*).
    - Gunakan terminologi regulasi resmi Kementerian BUMN (`SK-5/DKU.MBU/11/2024`, `COSO Framework`, `Lini 1`, `Lini 2`, `Test of Design`, `Test of Operating Effectiveness`, `SPKN`).
 
-For detailed visual rules, typography scales, and interactive component definitions, refer to [DESIGN.md](file:///C:/backup/Daya-Solusi-Integra/DESIGN.md) dan [PRODUCT.md](file:///C:/backup/Daya-Solusi-Integra/PRODUCT.md).
+## Mandat Audit & Pencegahan Regresi SEO (Berbasis Temuan GSC)
+Untuk mencegah terulangnya temuan Google Search Console (GSC) pada rilis berikutnya, seluruh agen dan pengembang wajib mematuhi aturan berikut:
+1. **Konsistensi Trailing Slash & Canonical (Anti-Duplikasi URL):**
+   - Seluruh URL internal, tag `<link rel="canonical">`, sitemap, dan JSON-LD wajib menggunakan format **non-trailing slash** (kecuali root `/`).
+   - Pastikan middleware 301 redirect trailing slash dan `LEGACY_URL_REDIRECTS` di `server.ts` tetap aktif dan tidak terhapus saat refaktor server.
+2. **Konversi Trafik Aset PDF (`public/docs/*.pdf`):**
+   - File regulasi PDF (seperti `sk-5-dku-mbu-11-2024-icofr-bumn.pdf`) yang menarik mayoritas klik organik wajib selalu memiliki halaman HTML pendamping yang dioptimalkan (`/toolkit-regulasi` atau artikel pilar) dengan tautan silang dan CTA konversi yang jelas.
+   - Verifikasi tautan aktif di dalam PDF wajib menggunakan dekompresi anotasi (`pdf-lib`), bukan pencarian string mentah (`Select-String`/`grep`) yang dapat gagal membaca stream `FlateDecode`.
+3. **Standar CTR Metadata Glosarium (`src/data/glossaryData.ts`):**
+   - Untuk setiap entri glosarium berimpresi tinggi, `metaTitle` wajib memuat frasa definisi lugas (*"<Istilah> Adalah:"* atau *"<Istilah> Artinya:"*) di posisi awal.
+   - `metaDescription` wajib menyertakan definisi ringkas, rujukan regulasi resmi (`SK-5/DKU.MBU/11/2024` / `COSO`), dan nilai tambah konkret (*tabel*, *contoh*, *format*, atau *checklist*) untuk meningkatkan CTR desktop maupun mobile.
+4. **Prioritas Optimasi Kueri Komersial & Internal Linking:**
+   - Arahkan *internal link* dari halaman glosarium dan artikel blog bertrafik tinggi menuju halaman konversi utama: `/layanan/icofr-bumn`, `/platform/grc-integra`, `/layanan/enterprise-grc`, dan `/asesmen-maturitas`.
+   - Hindari menimpa judul artikel blog eksisting; perkuat *excerpt*, `metaDescription`, dan tautan internal bila CTR rendah.
+
+For detailed visual rules, typography scales, and interactive component definitions, refer to `DESIGN.md` dan `PRODUCT.md`.
